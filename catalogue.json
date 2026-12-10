@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "project": "Entropy Station",
+  "source": {
+    "gameCommit": "fec78b6c98a73dccdd9aba3788146ea461a96e4c",
+    "workflowCommit": "b9f3270137c21364241662732fbea82363d6d232",
+    "method": "ImageGen, four independent original generations; no reference image inputs or postprocessing"
+  },
+  "batches": {
+    "orbital-approach": "01 · Orbital approach & boarding",
+    "interior-districts": "02 · Interior districts"
+  },
+  "plates": [
+    {
+      "id": "es-001",
+      "title": "Chain of Dry Berths",
+      "batch": "orbital-approach",
+      "caption": "A broken drydock arc carries an amber service spine above an exposed shuttle approach.",
+      "tags": [
+        "open vacuum",
+        "long spine",
+        "ceramic",
+        "industrial archaeology",
+        "cold exterior"
+      ],
+      "review": "Lower enclosed tube and exposed berth approach read as different choices; the far-right breach reads as a break, not a route.",
+      "path": "batches/orbital-approach/es-001-chain-of-dry-berths.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "byteLength": 2468795,
+      "gitBlob": "2bc62fd2bc269ddc9de1390834b13eaa4c31c92a",
+      "stage": "concept-composite",
+      "prompt": "Original production concept art for ENTROPY STATION, an archaeological space survival game, no existing franchise or artist imitation. Single full-bleed landscape 3:2 widescreen environment plate, no montage or panels. Photoreal-leaning painted/pre-rendered game environment art, high-resolution material craft, legible big shapes, credible astronaut-scale passages inside colossal layered deep-time construction. Distinguish original machinery, later repairs, and contemporary salvage; use physically motivated limited emissives and deliberate negative space. Canonical level orthographic side-on or very shallow oblique only, no dramatic perspective, no text, no labels, no diagrams, no UI, no watermark. Cohesive values, not generic neon walls, not pixel art. An exterior survey plate, long wide framing: immense dismantled orbital shipyard arc, a river of empty rectangular berths, one surviving blue ceramic cradle with an amber inspection spine, and a tiny contemporary salvage shuttle for scale. One major breach cuts the silhouette. Sparse dark vacuum, tiny stars, varied attached structures; orbital mechanics read through the geometry, not spectacle. Depth: distant planet limb low in contrast, midground station and boarding route, dark near structural ribs only at the margins. A sheltered approach different from the exposed primary berth."
+    },
+    {
+      "id": "es-002",
+      "title": "The Buried Lock",
+      "batch": "orbital-approach",
+      "caption": "An EVA gantry crosses a frost-rimmed breach into a later pressure lock.",
+      "tags": [
+        "open vacuum",
+        "threshold",
+        "ceramic",
+        "industrial archaeology",
+        "warm refuge"
+      ],
+      "review": "Strong near/far break at the torn hull; the upper conduit is scenery until a genuine access point is authored.",
+      "path": "batches/orbital-approach/es-002-the-buried-lock.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "byteLength": 2607632,
+      "gitBlob": "241d033ebe60544202474afa8199f770c0c6ed74",
+      "stage": "concept-composite",
+      "prompt": "Original production concept art for ENTROPY STATION, an archaeological space survival game, no existing franchise or artist imitation. Single full-bleed landscape 3:2 widescreen environment plate, no montage or panels. Photoreal-leaning painted/pre-rendered game environment art, high-resolution material craft, legible big shapes, credible astronaut-scale passages inside colossal layered deep-time construction. Distinguish original machinery, later repairs, and contemporary salvage; use physically motivated limited emissives and deliberate negative space. Canonical level orthographic side-on or very shallow oblique only, no dramatic perspective, no text, no labels, no diagrams, no UI, no watermark. Cohesive values, not generic neon walls, not pixel art. A side-on, wide archaeological cutaway of an EVA boarding lock in a ruined orbital. An enormous older bronze ceramic pressure hull, a later riveted repair nest, and a tiny contemporary amber airlock patch. Main route: exterior gantry on left to breached maintenance entrance, into a chamber; alternate upper tether conduit joins from above. Show a broad dark void between remnants, solid silhouettes and narrow luminous edge highlights. Worn insulation, cable looms and frost exactly where a pressure loss would leave traces. Player scale readable."
+    },
+    {
+      "id": "es-003",
+      "title": "Thermal Choir",
+      "batch": "interior-districts",
+      "caption": "Two levels of catwalks cut across frost-covered radiator blades and an amber service lift.",
+      "tags": [
+        "parallel routes",
+        "vertical connector",
+        "industrial archaeology",
+        "cold exterior",
+        "warm refuge"
+      ],
+      "review": "Strongest route skeleton; the lift is a readable connector. Remove baked reference figures before making runtime plates.",
+      "path": "batches/interior-districts/es-003-thermal-choir.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "byteLength": 2908293,
+      "gitBlob": "262b588d8a682061802a83a6db727a8fc6a3b575",
+      "stage": "concept-composite",
+      "prompt": "Original production concept art for ENTROPY STATION, an archaeological space survival game, no existing franchise or artist imitation. Single full-bleed landscape 3:2 widescreen environment plate, no montage or panels. Photoreal-leaning painted/pre-rendered game environment art, high-resolution material craft, legible big shapes, credible astronaut-scale passages inside colossal layered deep-time construction. Distinguish original machinery, later repairs, and contemporary salvage; use physically motivated limited emissives and deliberate negative space. Canonical level orthographic side-on or very shallow oblique only, no dramatic perspective, no text, no labels, no diagrams, no UI, no watermark. Cohesive values, not generic neon walls, not pixel art. Wide side-on environment cutaway through a vast abandoned heat exchange district. A row of giant dark basalt/ceramic radiator blades forms the tower-scale silhouette behind a richly present service deck. Luminous intermittent orange heat paths inside exchanger veins, frost on dead sections, access paths between intermittent screen-depth crossing ribs. A clear low service corridor and a high route connected by a recognizable maintenance lift well. Foreground hardware frames but does not cover the route. Warm refuges under ice-dark layers."
+    },
+    {
+      "id": "es-004",
+      "title": "The Fossil Exchange",
+      "batch": "interior-districts",
+      "caption": "A patched greenhouse spans composite ribs above a sealed transit bridge.",
+      "tags": [
+        "parallel routes",
+        "suspended span",
+        "biomechanical",
+        "reclaimed habitat",
+        "warm refuge"
+      ],
+      "review": "Three distinct crossing silhouettes. The greenhouse gives the best sense of habitation; establish actual access at both ends before importing.",
+      "path": "batches/interior-districts/es-004-the-fossil-exchange.png",
+      "format": "png",
+      "width": 1536,
+      "height": 1024,
+      "byteLength": 2755343,
+      "gitBlob": "9c22fae5485a5a45710b3fd0bc0170c0da867886",
+      "stage": "concept-composite",
+      "prompt": "Original production concept art for ENTROPY STATION, an archaeological space survival game, no existing franchise or artist imitation. Single full-bleed landscape 3:2 widescreen environment plate, no montage or panels. Photoreal-leaning painted/pre-rendered game environment art, high-resolution material craft, legible big shapes, credible astronaut-scale passages inside colossal layered deep-time construction. Distinguish original machinery, later repairs, and contemporary salvage; use physically motivated limited emissives and deliberate negative space. Canonical level orthographic side-on or very shallow oblique only, no dramatic perspective, no text, no labels, no diagrams, no UI, no watermark. Cohesive values, not generic neon walls, not pixel art. Wide side-on cutaway of a station habitat built into the carcass of alien-seeming orbital utility architecture. Arches like eroded dark composite vertebrae, a patched green-lit greenhouse suspended between two, chalk ceramic and blackened retrofuturist machinery. A central open gap, lower sealed walkway, upper broken cable route with tether affordances implied. Tiny human-scale windows with cloth and uneven survivors' repair seams; no people necessary. Depth through staggered ribs, far hermetic chamber silhouettes, near sparse edge occlusion. Eerie and still, not gratuitously grotesque."
+    }
+  ]
+}

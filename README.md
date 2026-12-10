@@ -1,5 +1,45 @@
-# Entropy Station orbital atlas
+# Entropy Station · Orbital atlas
 
-A source library of original orbital environment concepts for [Entropy Station](https://github.com/techrote/ENTROPY-STATION). The game repository remains read-only for this art intake.
+Original orbital environment concepts for [Entropy Station](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/README.md). Four native-resolution PNG plates across two initial batches. These are visual studies for level authoring, **not** playable maps, separated layers, measured geometry or final lore.
 
-See the [owner-approved design](https://github.com/techrote/ENTROPY-STATION/blob/main/docs/design/ES-DESIGN-001.md) and [layered environment contract](https://github.com/techrote/ENTROPY-STATION/blob/main/docs/architecture/layered-environments.md). Concept plates are not playable maps, registered layers or measured geometry.
+[Browse the batches](#01--orbital-approach--boarding) · [Tagged catalogue](catalogue.json) · [Offline filterable gallery](gallery.html) · [Authoring workflow](WORKFLOW.md)
+
+## 01 · Orbital approach & boarding
+
+### ES-001 · Chain of Dry Berths
+
+[![A broken drydock arc carries an amber service spine above an exposed shuttle approach.](batches/orbital-approach/es-001-chain-of-dry-berths.png)](batches/orbital-approach/es-001-chain-of-dry-berths.png)
+
+A broken drydock arc carries an amber service spine above an exposed shuttle approach. Lower enclosed tube and exposed berth approach read as different choices; the far-right breach reads as a break, not a route.
+
+Tags: open vacuum · long spine · ceramic · industrial archaeology · cold exterior.
+
+### ES-002 · The Buried Lock
+
+[![An EVA gantry crosses a frost-rimmed breach into a later pressure lock.](batches/orbital-approach/es-002-the-buried-lock.png)](batches/orbital-approach/es-002-the-buried-lock.png)
+
+An EVA gantry crosses a frost-rimmed breach into a later pressure lock. Strong near/far break at the torn hull; the upper conduit is scenery until a genuine access point is authored.
+
+Tags: open vacuum · threshold · ceramic · industrial archaeology · warm refuge.
+
+## 02 · Interior districts
+
+### ES-003 · Thermal Choir
+
+[![Two levels of catwalks cut across frost-covered radiator blades and an amber service lift.](batches/interior-districts/es-003-thermal-choir.png)](batches/interior-districts/es-003-thermal-choir.png)
+
+Two levels of catwalks cut across frost-covered radiator blades and an amber service lift. Strongest route skeleton; the lift is a readable connector. Remove baked reference figures before making runtime plates.
+
+Tags: parallel routes · vertical connector · industrial archaeology · cold exterior · warm refuge.
+
+### ES-004 · The Fossil Exchange
+
+[![A patched greenhouse spans composite ribs above a sealed transit bridge.](batches/interior-districts/es-004-the-fossil-exchange.png)](batches/interior-districts/es-004-the-fossil-exchange.png)
+
+A patched greenhouse spans composite ribs above a sealed transit bridge. Three distinct crossing silhouettes. The greenhouse gives the best sense of habitation; establish actual access at both ends before importing.
+
+Tags: parallel routes · suspended span · biomechanical · reclaimed habitat · warm refuge.
+
+**Start here:** The Buried Lock is the strongest boarding candidate for the provisional Sepulchral Anchorage: the torn outer hull, small figure and lit pressure door make the usable route obvious. For the first layered interior experiment, use The Fossil Exchange; its lower bridge, greenhouse and distant ribs naturally separate in depth.
+
+[Design charter](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/design/ES-DESIGN-001.md) · [Layered environment contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md) · [Dotsandmaps gallery reference](https://github.com/techrote/dotsandmaps/tree/b9f3270137c21364241662732fbea82363d6d232/gallery)
