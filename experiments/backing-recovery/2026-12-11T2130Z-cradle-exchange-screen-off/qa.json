@@ -1,0 +1,103 @@
+{
+  "source": "98f186056567a72f9c016546bb2d8b7923ba0af4",
+  "fitted_input": "405934277b46bd81ff3e4a9e686da28792dcbbf0",
+  "crop_origin": [
+    86,
+    382
+  ],
+  "crop_size": [
+    408,
+    454
+  ],
+  "changed_pixels": 60226,
+  "changed_outside_mask": 0,
+  "stationary_test_coords_crop": [
+    [
+      64,
+      94
+    ],
+    [
+      115,
+      121
+    ],
+    [
+      165,
+      142
+    ],
+    [
+      224,
+      158
+    ],
+    [
+      21,
+      157
+    ],
+    [
+      180,
+      354
+    ],
+    [
+      354,
+      55
+    ]
+  ],
+  "stationary_test_points_unchanged": true,
+  "assets": {
+    "backing-donor.png": {
+      "blob": "06b2080cc9e109c4a1862a2fe2bd106927431886",
+      "bytes": 2441642,
+      "size": [
+        1189,
+        1323
+      ]
+    },
+    "backing-crop.png": {
+      "blob": "2bc831beb7c629a19f3ea16d42f8b2d81e11469e",
+      "bytes": 288740,
+      "size": [
+        408,
+        454
+      ]
+    },
+    "coverage.png": {
+      "blob": "d6b72c030e6bb3c2c4d0696f727003443583432b",
+      "bytes": 7837,
+      "size": [
+        408,
+        454
+      ]
+    },
+    "screen-off-preview.png": {
+      "blob": "595d0635f0f4e36495d4806929b286fc0751636c",
+      "bytes": 2473486,
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "comparison.jpg": {
+      "blob": "337669822f9ebc97323a70bcf42f29b9ff1fea16",
+      "bytes": 240077,
+      "size": [
+        1224,
+        454
+      ]
+    },
+    "edge-witness.jpg": {
+      "blob": "0c58f9d1f74dece53b8f83e1440a3f632dc44eaa",
+      "bytes": 23104,
+      "size": [
+        664,
+        208
+      ]
+    },
+    "register.sh": {
+      "blob": "ca25baf3f9578c65954b9fbf74c082fe8215b905",
+      "bytes": 1272
+    },
+    "mask.mvg": {
+      "blob": "aad6e28706a72c20c2f010e1c11be2fd6fc63bfd",
+      "bytes": 486
+    }
+  }
+}
