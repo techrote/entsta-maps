@@ -1,0 +1,81 @@
+{
+  "native_dimensions": [
+    1536,
+    1024
+  ],
+  "alpha_ge128": 54550,
+  "alpha_zero": 1517239,
+  "alpha_changed": 0,
+  "grip_swap_changed_pixels": 4879,
+  "grip_change_bounds_xyxy": [
+    1029,
+    529,
+    1112,
+    601
+  ],
+  "outside_lid_changed_pixels": 0,
+  "seven_state_outputs_repeat_exactly": true,
+  "coordinate_checks": 20,
+  "viewport_checks": [
+    {
+      "viewport": [
+        480,
+        320
+      ],
+      "scene_fit": [
+        480,
+        320
+      ],
+      "grip_width_height_approx": [
+        18.8,
+        13.8
+      ],
+      "changed_pixels_over_12_levels": 187
+    },
+    {
+      "viewport": [
+        960,
+        540
+      ],
+      "scene_fit": [
+        810,
+        540
+      ],
+      "grip_width_height_approx": [
+        31.6,
+        23.2
+      ],
+      "changed_pixels_over_12_levels": 515
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "scene_fit": [
+        1080,
+        720
+      ],
+      "grip_width_height_approx": [
+        42.2,
+        30.9
+      ],
+      "changed_pixels_over_12_levels": 890
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scene_fit": [
+        1620,
+        1080
+      ],
+      "grip_width_height_approx": [
+        63.3,
+        46.4
+      ],
+      "changed_pixels_over_12_levels": 2032
+    }
+  ]
+}
