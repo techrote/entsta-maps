@@ -1,0 +1,43 @@
+{
+  "exact_published_rgb": true,
+  "changed": 38204,
+  "protected_changed": 0,
+  "twice_mismatches": 6630,
+  "shifted_mismatches": 28261,
+  "shifted_outside_expected_support": 147,
+  "alpha_zero": 100618,
+  "alpha_full": 24510,
+  "alpha_partial": 16720,
+  "illustrative_32x24_boxes": [
+    {
+      "center": [
+        920,
+        249
+      ],
+      "bright_rgb_mean_gt36": [
+        447,
+        0
+      ]
+    },
+    {
+      "center": [
+        950,
+        249
+      ],
+      "bright_rgb_mean_gt36": [
+        758,
+        0
+      ]
+    },
+    {
+      "center": [
+        980,
+        249
+      ],
+      "bright_rgb_mean_gt36": [
+        664,
+        0
+      ]
+    }
+  ]
+}
