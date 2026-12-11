@@ -1,0 +1,88 @@
+{
+  "source_size": [
+    1536,
+    1024
+  ],
+  "donor_size": [
+    1536,
+    1024
+  ],
+  "mask_polygon_source_xy": [
+    [
+      671,
+      235
+    ],
+    [
+      706,
+      238
+    ],
+    [
+      741,
+      239
+    ],
+    [
+      780,
+      237
+    ],
+    [
+      818,
+      232
+    ],
+    [
+      844,
+      230
+    ],
+    [
+      846,
+      248
+    ],
+    [
+      817,
+      263
+    ],
+    [
+      805,
+      307
+    ],
+    [
+      769,
+      317
+    ],
+    [
+      716,
+      317
+    ],
+    [
+      696,
+      307
+    ],
+    [
+      687,
+      270
+    ],
+    [
+      671,
+      255
+    ]
+  ],
+  "inward_feather_px": 3,
+  "mask_area_px": 10715,
+  "raw_changed_pixels_outside_mask": 1541159,
+  "raw_outside_mean_abs_rgb_255": 4.3977,
+  "bounded_changed_pixels_outside_mask": 0,
+  "bounded_changed_pixels_inside_mask": 10351,
+  "preserved_reference_anchors_xy": [
+    [
+      656,
+      240
+    ],
+    [
+      863,
+      237
+    ],
+    [
+      1143,
+      165
+    ]
+  ]
+}
