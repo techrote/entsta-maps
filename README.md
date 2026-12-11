@@ -1,5 +1,13 @@
 # Entropy Station · Orbital atlas
 
+## Active playable art direction — ES-DESIGN-002
+
+[Art direction](ART-DIRECTION.md) · [Eight owner perspective references](LEVEL-REFERENCES.md) · [Reference classification data](level-references.json) · [Corrected game design](https://github.com/techrote/ENTROPY-STATION/blob/311f93d0b6f4f21e3edda274fb336af55080b301/docs/design/ES-DESIGN-002.md)
+
+Side-on 2D gameplay; compose for spacecraft, indoor drones, rolling/wheeled vehicles and other selectable physical actors. Rich scenic depth is welcome, but routes requiring a third navigation axis are not direct level bases. Positive source concepts still require runtime qualification.
+
+## Original atlas batches (historical)
+
 Original orbital environment concepts for [Entropy Station](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/README.md). Four native-resolution PNG plates across two initial batches. These are visual studies for level authoring, **not** playable maps, separated layers, measured geometry or final lore.
 
 [Browse the batches](#01--orbital-approach--boarding) · [Tagged catalogue](catalogue.json) · [Offline filterable gallery](gallery.html) · [Authoring workflow](WORKFLOW.md)
@@ -42,4 +50,4 @@ Tags: parallel routes · suspended span · biomechanical · reclaimed habitat ·
 
 **Start here:** The Buried Lock is the strongest boarding candidate for the provisional Sepulchral Anchorage: the torn outer hull, small figure and lit pressure door make the usable route obvious. For the first layered interior experiment, use The Fossil Exchange; its lower bridge, greenhouse and distant ribs naturally separate in depth.
 
-[Design charter](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/design/ES-DESIGN-001.md) · [Layered environment contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md) · [Dotsandmaps gallery reference](https://github.com/techrote/dotsandmaps/tree/b9f3270137c21364241662732fbea82363d6d232/gallery)
+[Current design charter](https://github.com/techrote/ENTROPY-STATION/blob/311f93d0b6f4f21e3edda274fb336af55080b301/docs/design/ES-DESIGN-002.md) · [Layered environment contract](https://github.com/techrote/ENTROPY-STATION/blob/311f93d0b6f4f21e3edda274fb336af55080b301/docs/architecture/layered-environments.md) · [Dotsandmaps gallery reference](https://github.com/techrote/dotsandmaps/tree/b9f3270137c21364241662732fbea82363d6d232/gallery)

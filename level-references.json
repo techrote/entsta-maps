@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "decision_date": "2026-12-11",
+  "design_commit": "311f93d0b6f4f21e3edda274fb336af55080b301",
+  "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+  "classification_authority": "owner",
+  "dimension_provenance": "owner supplied",
+  "default_classification": "unreviewed",
+  "scope": "ENTROPY STATION direct level-basis perspective, not art quality or unrelated projects",
+  "references": [
+    {
+      "name": "The Buried Lock",
+      "path": "batches/orbital-approach/es-002-the-buried-lock.png",
+      "git_blob": "241d033ebe60544202474afa8199f770c0c6ed74",
+      "width": 1536,
+      "height": 1024,
+      "classification": "owner_level_basis_candidate",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/orbital-approach/es-002-the-buried-lock.png",
+      "runtime_qualified": false
+    },
+    {
+      "name": "The Fossil Exchange",
+      "path": "batches/interior-districts/es-004-the-fossil-exchange.png",
+      "git_blob": "9c22fae5485a5a45710b3fd0bc0170c0da867886",
+      "width": 1536,
+      "height": 1024,
+      "classification": "owner_level_basis_candidate",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/interior-districts/es-004-the-fossil-exchange.png",
+      "runtime_qualified": false
+    },
+    {
+      "name": "The Glass Sluice",
+      "path": "batches/ongoing-concepts/2026-12-11T1900Z-glass-sluice/the-glass-sluice.png",
+      "git_blob": "114efabea64150548087dc6d336d11d2ee3a8a1b",
+      "width": 1774,
+      "height": 887,
+      "classification": "owner_level_basis_candidate",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1900Z-glass-sluice/the-glass-sluice.png",
+      "runtime_qualified": false
+    },
+    {
+      "name": "The Mooring Loom",
+      "path": "batches/ongoing-concepts/2026-12-11T1800Z-mooring-loom/the-mooring-loom.png",
+      "git_blob": "773cd836a5cd1ee960858a5bb5d655070385cd49",
+      "width": 1774,
+      "height": 887,
+      "classification": "owner_level_basis_candidate",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1800Z-mooring-loom/the-mooring-loom.png",
+      "runtime_qualified": false
+    },
+    {
+      "name": "The Inversion Clinic",
+      "path": "batches/ongoing-concepts/2026-12-11T1410Z-inversion-clinic/the-inversion-clinic.png",
+      "git_blob": "1b77763c839a7edd6a709c40c604e9565d3abcde",
+      "width": 1536,
+      "height": 1024,
+      "classification": "not_direct_level_basis",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1410Z-inversion-clinic/the-inversion-clinic.png",
+      "runtime_qualified": false
+    },
+    {
+      "name": "The White Keel Yard",
+      "path": "batches/ongoing-concepts/2026-12-11T1300Z-white-keel-yard/es-018-the-white-keel-yard.png",
+      "git_blob": "4e15aa33b17e7414382ae316daa03446d3fdb475",
+      "width": 1672,
+      "height": 941,
+      "classification": "not_direct_level_basis",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1300Z-white-keel-yard/es-018-the-white-keel-yard.png",
+      "runtime_qualified": false
+    },
+    {
+      "name": "The Brine Conservatory",
+      "path": "batches/ongoing-concepts/2026-12-11T1100Z-brine-conservatory/es-016-the-brine-conservatory.png",
+      "git_blob": "8a386f227353ff4cfb8044ccb775edaa4f2bc5f4",
+      "width": 1536,
+      "height": 1024,
+      "classification": "not_direct_level_basis",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1100Z-brine-conservatory/es-016-the-brine-conservatory.png",
+      "runtime_qualified": false
+    },
+    {
+      "name": "The Violet Weir",
+      "path": "batches/ongoing-concepts/2026-12-11T1400Z-violet-weir/es-019-the-violet-weir.png",
+      "git_blob": "319679415ce7e3208cd941895b65325a61201b39",
+      "width": 1672,
+      "height": 941,
+      "classification": "not_direct_level_basis",
+      "source_commit": "f3444f32bd0faa855bf49df677c2a8a22b5f9a86",
+      "url": "https://raw.githubusercontent.com/techrote/entsta-maps/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1400Z-violet-weir/es-019-the-violet-weir.png",
+      "runtime_qualified": false
+    }
+  ]
+}
