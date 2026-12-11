@@ -1,0 +1,89 @@
+{
+  "sizes": [
+    [
+      1672,
+      941
+    ],
+    [
+      1672,
+      941
+    ],
+    [
+      1672,
+      941
+    ]
+  ],
+  "alpha_zero": 1453159,
+  "thresholds": {
+    "1": {
+      "count": 120193,
+      "box_xyxy": [
+        31,
+        23,
+        1497,
+        909
+      ]
+    },
+    "128": {
+      "count": 62430,
+      "box_xyxy": [
+        415,
+        527,
+        946,
+        864
+      ]
+    },
+    "250": {
+      "count": 33382,
+      "box_xyxy": [
+        417,
+        528,
+        945,
+        863
+      ]
+    },
+    "255": {
+      "count": 354,
+      "box_xyxy": [
+        436,
+        529,
+        945,
+        862
+      ]
+    }
+  },
+  "backing_review_window_xyxy": [
+    403,
+    510,
+    960,
+    872
+  ],
+  "backing_changed_outside": 1370577,
+  "backing_mae_outside_255": 8.685050911824929,
+  "regional_qa": {
+    "mesh_center": {
+      "region_xyxy": [
+        535,
+        615,
+        790,
+        730
+      ],
+      "exact_zero": 5347,
+      "at_least_128": 5476,
+      "at_least_250": 44,
+      "enclosed_zero_alpha_components_area_5_plus": 54
+    },
+    "top_frame": {
+      "region_xyxy": [
+        535,
+        562,
+        750,
+        579
+      ],
+      "exact_zero": 37,
+      "at_least_128": 2962,
+      "at_least_250": 1768,
+      "enclosed_zero_alpha_components_area_5_plus": 0
+    }
+  }
+}
