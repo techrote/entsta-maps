@@ -1,0 +1,93 @@
+{
+  "source_size": [
+    1536,
+    1024
+  ],
+  "polygon_source_xy": [
+    [
+      748,
+      402
+    ],
+    [
+      786,
+      415
+    ],
+    [
+      831,
+      424
+    ],
+    [
+      873,
+      430
+    ],
+    [
+      915,
+      427
+    ],
+    [
+      951,
+      419
+    ],
+    [
+      973,
+      463
+    ],
+    [
+      984,
+      525
+    ],
+    [
+      969,
+      562
+    ],
+    [
+      829,
+      566
+    ],
+    [
+      786,
+      538
+    ],
+    [
+      755,
+      478
+    ]
+  ],
+  "inward_feather_px": 8,
+  "raw_changed_outside": 1508934,
+  "raw_outside_mae_255": 3.9753103214179757,
+  "bounded_changed_outside": 0,
+  "bounded_changed_inside": 28027,
+  "witnesses_xyxy": {
+    "upper_canopy": [
+      0,
+      0,
+      1536,
+      360
+    ],
+    "stair_rail": [
+      200,
+      305,
+      720,
+      675
+    ],
+    "ladder": [
+      1400,
+      115,
+      1510,
+      870
+    ],
+    "basin_glint": [
+      780,
+      662,
+      1190,
+      730
+    ]
+  },
+  "witnesses_pixel_exact": {
+    "upper_canopy": true,
+    "stair_rail": true,
+    "ladder": true,
+    "basin_glint": true
+  }
+}
