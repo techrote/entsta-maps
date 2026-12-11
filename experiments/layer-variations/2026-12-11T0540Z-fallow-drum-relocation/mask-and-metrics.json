@@ -1,0 +1,32 @@
+{
+  "polygon": [
+    [
+      626,
+      319
+    ],
+    [
+      918,
+      319
+    ],
+    [
+      918,
+      368
+    ],
+    [
+      1058,
+      368
+    ],
+    [
+      1058,
+      688
+    ],
+    [
+      626,
+      688
+    ]
+  ],
+  "feather_sigma": 4,
+  "raw_changes_outside": 1228733,
+  "preview_changes_outside": 0,
+  "preview_changes": 138937
+}
