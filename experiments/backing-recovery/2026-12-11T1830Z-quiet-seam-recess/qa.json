@@ -1,0 +1,39 @@
+{
+  "crop": [
+    882,
+    323,
+    1210,
+    712
+  ],
+  "crop_size": [
+    328,
+    389
+  ],
+  "raw_donor_size": [
+    1152,
+    1366
+  ],
+  "support_bounds": [
+    55,
+    33,
+    281,
+    367
+  ],
+  "changed_pixels": 74591,
+  "outside_pixels": 53001,
+  "outside_changes": 0,
+  "feather_pixels": 1381,
+  "core_pixels": 73210,
+  "floor_rgb": [
+    42.63,
+    42.43,
+    42.27
+  ],
+  "upper_recess_rgb": [
+    8.87,
+    12.14,
+    14.62
+  ],
+  "inspection_shift": 26,
+  "caveat": "The shift is a diagnostic, not a motion/occlusion model. Same-pose previous donor leaf still has grip mismatch."
+}
