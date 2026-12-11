@@ -1,0 +1,75 @@
+{
+  "source_size": [
+    1774,
+    887
+  ],
+  "crop_origin": [
+    72,
+    9
+  ],
+  "patch_size": [
+    305,
+    312
+  ],
+  "changed": 18558,
+  "pixels_changed_outside_nonzero_alpha": 0,
+  "zero_alpha": 76217,
+  "intermediate_alpha": 18943,
+  "max_alpha": 196,
+  "hole_centres_crop": [
+    [
+      93,
+      192
+    ],
+    [
+      116,
+      129
+    ],
+    [
+      176,
+      193
+    ]
+  ],
+  "assets": {
+    "frost-donor.png": {
+      "blob": "b2864c2ed86d3a004e2d6b7dc34a8f18b208b45d",
+      "bytes": 2218312,
+      "size": [
+        1240,
+        1269
+      ]
+    },
+    "frost-insert.png": {
+      "blob": "9a6e715f471a34116d3357f3a566bd16a4c5c287",
+      "bytes": 183534,
+      "size": [
+        305,
+        312
+      ]
+    },
+    "frost-preview.png": {
+      "blob": "efcfd0ec0f0a7e78c697d9398417a877cb80e456",
+      "bytes": 2145144,
+      "size": [
+        1774,
+        887
+      ]
+    },
+    "comparison.jpg": {
+      "blob": "a1da7582ebbcf92a543caddb25e28c9077530f4e",
+      "bytes": 84735,
+      "size": [
+        610,
+        312
+      ]
+    },
+    "fit.sh": {
+      "blob": "439a0bdec6748d198d05402bb13b417bf2a07b6d",
+      "bytes": 1253
+    },
+    "prompt.txt": {
+      "blob": "816cbea0a64f897b30b11cdb09c5cf1923cb4ea1",
+      "bytes": 988
+    }
+  }
+}
