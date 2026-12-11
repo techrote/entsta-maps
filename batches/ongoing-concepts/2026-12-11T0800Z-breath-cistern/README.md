@@ -1,0 +1,19 @@
+# ES-013 · The Breath Cistern
+
+[![A tarnished hanging pressure membrane overlooks stair terraces and a separate hooped ladder](./es-013-the-breath-cistern.png)](./es-013-the-breath-cistern.png)
+
+**Concept composite · 1536 × 1024 RGB PNG · 2,580,998 bytes.** Original built-in ImageGen with no reference input or postprocessing. Git blob: `1a6a284befced3a431f6ebadcaf2a28e76cc3a30`. [Atlas](../../../catalogue.json) · [Layered environment contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md).
+
+Tags: pressure infrastructure · ceramic terraces · translucent membrane · lined chamber · ruined continuity · vertical connector · warm refuge · low-key amber.
+
+**What reads:** The amber hatch and the three filters are clear departure and arrival landmarks. Stairs descend from the hatch across two broad turns, making the descent more legible than a stack of catwalks. The ladder is an independently readable exit from the filter floor to the upper-right landing. The membrane appears translucent at thin panels and visibly pierced along the bottom hem.
+
+**What needs work:** The descent reaches a higher shelf with a broken edge above the filter floor. The step down needs an explicit safe connector (or a clearly authored one-way drop). The ladder's upper landing reads as an endpoint, not a proven route back to the hatch. Tiled foreground and background curves make some surfaces ambiguous in close crop; don't infer collision, water, air volumes or material transmission from this plate.
+
+**Next:** split a small lower torn flap first. Keep left stair handrails and right ladder in the backing. Compare opaque seams, transmitting fabric and transparent perforation on dark and neutral mattes before attempting to separate the whole, top-clipped membrane.
+
+## Exact ImageGen prompt
+
+```
+Original ENTROPY STATION architectural environment plate, THE BREATH CISTERN. Landscape 3:2, side-on sectional composition as if a broad cross section of an ancient orbital pressure accumulator was visible, no fisheye. Not an ice shaft, catwalk bridge, mirror field or greenhouse. The dominant shape is a huge hanging slack membrane, layered translucent topaz rubber and bronze silk, whose ragged curled lower edge partly hides a deep black oval chamber. It once separated pressure zones. Three broad terraced basalt ceramic kneewalls trace a clear descending dry route from an occupied upper-left circular hatch to a low right inspection alcove with three ceramic filters on it. Open floor widths enough to pass, recognisable stair silhouettes with bannisters and broken shortcuts shown as gaps; dry ledges stay distinct from the black basin. Opposite the terraces a narrow fixed maintenance ladder with hoops ascends from the right alcove to a distinct upper service landing; show the landings so both endpoints read but do not make this a symmetrical chamber. A few low lukewarm recessed lamps on the ledges, no glowing membrane edges. Flat dark cool gray air voids, an acid-green reflected rim far below from an unknown source, weathered blue-black tiles, genuine amber only where lit. A tiny practical contemporary survey case and braided handrail repair distinguish current explorers from later brass riveted patches and the monumental original molded ceramic. Show spatial layers with the hanging membrane in front of the black chamber and a small friendly occupied nook with a cloth seat in silhouette behind the upper-left hatch. On the membrane keep fabric tagless, show gray ribbing through thin spots, opaque stitched edges, granular scaled abrasion. Preserve negative space, avoid a wall of details everywhere. Painted photoreal prerender, material-first, no people needed. No lettering, arrows, labels, UI, watermark or montage.
+```
