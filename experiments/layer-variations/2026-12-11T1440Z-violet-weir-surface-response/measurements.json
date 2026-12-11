@@ -1,0 +1,31 @@
+{
+  "crop_xyxy": [
+    965,
+    422,
+    1396,
+    666
+  ],
+  "donor_size": [
+    1667,
+    944
+  ],
+  "donor_crop_xyxy": [
+    260,
+    607,
+    535,
+    752
+  ],
+  "response_origin_in_crop": [
+    184,
+    152
+  ],
+  "response_patch_dimensions": [
+    103,
+    57
+  ],
+  "outside_support_changed": 0,
+  "retained_support": 1069,
+  "changed_composite": 750,
+  "max_alpha": 138,
+  "alpha_ge_64": 131
+}
