@@ -1,0 +1,59 @@
+{
+  "source_blobs": {
+    "source.png": "1644c94caeee51c40e76edd00ad586854de862fa",
+    "released-crop.png": "1396b23ef88a4830d18ea9c40da48a73c414d586",
+    "local-mask.png": "b45fc5ef3fea2ae352920b1606e87261473f31ff"
+  },
+  "plate_dimensions_px": [
+    1536,
+    1024
+  ],
+  "origin_px": [
+    730,
+    275
+  ],
+  "replacement_dimensions_px": [
+    385,
+    328
+  ],
+  "format": "RGBA, replace already-composited pixels",
+  "opaque_pixels": 22282,
+  "transparent_pixels": 103998,
+  "partial_alpha_pixels": 0,
+  "registered_comparison_errors": 0,
+  "outside_mask_changes": 0,
+  "full_plate_changed_pixels": 22282,
+  "change_bbox_crop_half_open": [
+    91,
+    98,
+    236,
+    260
+  ],
+  "duplicate_feather_mismatch_pixels": 5923,
+  "fixed_witness_rectangles": {
+    "top_bolt": [
+      124,
+      4,
+      209,
+      63
+    ],
+    "iron_upright": [
+      291,
+      83,
+      337,
+      256
+    ],
+    "lower_textile": [
+      19,
+      270,
+      223,
+      304
+    ]
+  },
+  "changed_fixed_witness_pixels": {
+    "top_bolt": 0,
+    "iron_upright": 0,
+    "lower_textile": 0
+  },
+  "visual_review": "Fixed iron frame, shoe gap and clothing read consistently. Released bellows silhouette is narrower; not an interpolable physical animation."
+}
