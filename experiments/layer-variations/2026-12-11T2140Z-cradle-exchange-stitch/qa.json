@@ -1,0 +1,54 @@
+{
+  "source": "405934277b46bd81ff3e4a9e686da28792dcbbf0",
+  "backing": "2bc831beb7c629a19f3ea16d42f8b2d81e11469e",
+  "swatch_origin": [
+    158,
+    178
+  ],
+  "swatch_size": [
+    151,
+    149
+  ],
+  "alpha_diff": 0,
+  "changed_outside_coverage": 0,
+  "changed_nonopaque": 0,
+  "rgb_changed": 3485,
+  "assets": {
+    "donor.png": {
+      "blob": "df067642c2897568c083b8cbc5d69e89629a9d24",
+      "bytes": 1878482,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "coverage.png": {
+      "blob": "4cc3989278a41cfd32a04053f4a03bec5f4e588c",
+      "bytes": 2419,
+      "size": [
+        408,
+        454
+      ]
+    },
+    "repaired-screen.rgba.png": {
+      "blob": "15fa0e88a5c6562da47791dd45896e4e855802fa",
+      "bytes": 103282,
+      "size": [
+        408,
+        454
+      ]
+    },
+    "comparison.jpg": {
+      "blob": "2f44bf661fda04166fc86041d61f67ec417d1cab",
+      "bytes": 188112,
+      "size": [
+        1118,
+        454
+      ]
+    },
+    "mix.sh": {
+      "blob": "ef3d0f313fcadd9eceb5f0c3fc6529a77bf2c064",
+      "bytes": 1140
+    }
+  }
+}
