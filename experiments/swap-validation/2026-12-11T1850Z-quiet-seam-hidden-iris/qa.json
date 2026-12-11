@@ -1,0 +1,38 @@
+{
+  "source_blob": {
+    "recess.png": "60360a09ac015d705759146e57d7fcdb03c18115",
+    "iris.png": "76539d5002358a89c50a2efca09c59be1d7c7bfe",
+    "iris-mask.png": "9198d3f6facd2db4096b20502e7da9df9c195c5b",
+    "leaf.png": "da4160cbaff923aa19ae13ba8d6bf2a6fd5e8f24"
+  },
+  "origin": [
+    882,
+    323
+  ],
+  "native_size": [
+    328,
+    389
+  ],
+  "preview_size": [
+    164,
+    195
+  ],
+  "visible_iris_changes": 10175,
+  "visible_changes_outside_mask": 0,
+  "coverage_over_changed_iris": {
+    "minimum_alpha": 255,
+    "nonopaque_pixels": 0
+  },
+  "covered_change_pixels": 0,
+  "preview_covered_change_pixels": 0,
+  "preview_visible_change_pixels": 2623,
+  "visible_iris_rgb_mae": 10.847600327600327,
+  "wrong_order_change_pixels": 10707,
+  "repeat_states": 7,
+  "native_pixel_sha256": {
+    "(0, 0)": "6382ccd4ce5d3d4e7af887a83c15cfb872162c8ff96847d36b41a233a1c42e63",
+    "(0, 1)": "814ea221e97c2cfe63aa60b7205092e5ddf6502f7186d0a2c057383251442cc4",
+    "(1, 0)": "143bcff10b234a8a674a84aaac1f1e9e2359b06d9e62290678d8d2adba8c55f4",
+    "(1, 1)": "814ea221e97c2cfe63aa60b7205092e5ddf6502f7186d0a2c057383251442cc4"
+  }
+}
