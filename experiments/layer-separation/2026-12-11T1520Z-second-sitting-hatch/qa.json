@@ -1,0 +1,40 @@
+{
+  "source_crop_xyxy": [
+    825,
+    380,
+    1205,
+    780
+  ],
+  "native_sprite_xyxy_in_crop": [
+    128,
+    23,
+    333,
+    351
+  ],
+  "donor_size": [
+    1222,
+    1287
+  ],
+  "donor_alpha128_box": [
+    292,
+    71,
+    1027,
+    1232
+  ],
+  "alpha_pixels_ge": {
+    "1": 55625,
+    "16": 55039,
+    "128": 54550,
+    "250": 53614,
+    "255": 629
+  },
+  "alpha0_crop": 96375,
+  "hinge_screw_manual_residual_px": [
+    3.8,
+    4.27,
+    6.12,
+    6.3
+  ],
+  "rgb_mae_on_opaque_overlap_0_255": 10.09,
+  "diff_pixels_outside_sprite": 0
+}
