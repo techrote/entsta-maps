@@ -1,0 +1,17 @@
+# The Wickhouse
+
+11 December 2026 · 19:10 UTC slot · Human-scale side-on orbital interior.
+
+[Open the original](the-wickhouse.png) · 1672 × 941 PNG · 2826440 bytes · Git blob `6e7378b4e8cd8a6419271aaf3bbc54502b56d2b5`. Built-in ImageGen directly from text, no imported input image or postprocessing. [Pinned art contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md).
+
+**Tags:** side-on · habitation pocket · water recovery · curved stone stair · textile · woven cutout · glazed ceramic · living capillary wall · shallow water.
+
+**What works:** The left door, cobble strip and right stair make a clear lower-to-upper traversal sequence that doesn't need catwalks. The two closed thresholds give it endpoints without suggesting adjoining rooms. The right stair is intentionally wide. The submerged steps are a visually separate branch only; there is no drowning, flow, collision or door evidence. The pool and lantern reflection are painted, not fluid or dynamic lighting.
+
+**Next:** Separate the ragged weave at upper left on the original frame, distinguish its opaque rails from the fine partially covered fibers and genuine holes, and regenerate a small dark recess behind it. The pool surface and its occluding stone rim form a separate, later layer experiment. No calibrated depth, doors or gameplay qualification.
+
+<details><summary>Exact generation prompt</summary>
+
+One original side-scrolling game environment concept for Entropy Station: The Wickhouse. Landscape 16:9. Strict orthographic side section like a rich game level, cut away the near wall, no camera vanishing point. Human-scale inhabited water-recovery chamber inside a ruined rotating orbital habitat. NOT a wide space flight map, cavern temple, metal catwalk scene, corridor, or airlock. A humble old keeper's shelter on the lower left left and a practical shelf of ceramic catch bowls, woven windbreak and foot-worn flooring. One beautifully engineered reed-and-clay capillary wall dominates upper-middle in richly carved ochre ceramic and mottled green living matter, nourished by a narrow thread of condensate, not a waterfall. Behind a clean opening on the upper right is one small shelter with a deep teal doorway and low bench. Make a legible left-to-right walking route on dry brick cobbles with a broad tread stair curling gradually up and right around the rear of a sunken pool; the stair and entrance must clearly meet at the same level, with separate stone silhouettes, not a bridge over a gap. Ground floor left exit and upper right exit both terminate in doors, no fabricated visible adjacent room. One slim hinged woven screen with frayed edges and many authentic holes as a near occlusion layer, placed against a dark upper-left wall rather than across the obvious dry route. Remains of old glazed ceramic, milky mineral bloom and humble cloth repairs at human scale, small pitcher scale witness. One small cream lantern on the submerged-side wall, cool slate shadow and a subdued moss palette. Strong tonal planes, cozy quiet care rather than majestic science fiction, crisp readable silhouette from across the room. Bare dark ceiling negative space, no giant glowing pipes. This is a production game concept plate, natural materials and restrained cinematic pre-rendered art. No text, numerals, signs, HUD, panel borders, people, watermark or existing franchise references.
+
+</details>
