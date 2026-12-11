@@ -1,0 +1,31 @@
+{
+  "source_size": [
+    1536,
+    1024
+  ],
+  "layer_size": [
+    1536,
+    1024
+  ],
+  "backing_size": [
+    1536,
+    1024
+  ],
+  "alpha_zero": 1538724,
+  "alpha_partial": 34140,
+  "alpha_opaque": 0,
+  "alpha128_bbox_xyxy": [
+    637,
+    344,
+    938,
+    588
+  ],
+  "source_target_review_xyxy": [
+    685,
+    300,
+    977,
+    565
+  ],
+  "backing_changed_outside": 1463784,
+  "backing_outside_mae_255": 4.828182492535304
+}
