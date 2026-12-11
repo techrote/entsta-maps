@@ -1,0 +1,242 @@
+{
+  "canvas": [
+    1774,
+    887
+  ],
+  "crop": [
+    845,
+    105,
+    220,
+    225
+  ],
+  "sweep_x_centres_inclusive": [
+    880,
+    1030
+  ],
+  "probe_center_y": 264,
+  "profile_note": "Manual conservative art silhouette only. Box footprints are hypothetical native-pixel diagnostics.",
+  "extended": {
+    "trace_vertices_crop": [
+      [
+        0,
+        0
+      ],
+      [
+        219,
+        0
+      ],
+      [
+        219,
+        37
+      ],
+      [
+        208,
+        49
+      ],
+      [
+        188,
+        52
+      ],
+      [
+        170,
+        64
+      ],
+      [
+        158,
+        77
+      ],
+      [
+        158,
+        88
+      ],
+      [
+        168,
+        111
+      ],
+      [
+        164,
+        130
+      ],
+      [
+        160,
+        144
+      ],
+      [
+        154,
+        150
+      ],
+      [
+        153,
+        163
+      ],
+      [
+        149,
+        173
+      ],
+      [
+        79,
+        174
+      ],
+      [
+        77,
+        163
+      ],
+      [
+        66,
+        159
+      ],
+      [
+        64,
+        152
+      ],
+      [
+        65,
+        141
+      ],
+      [
+        56,
+        113
+      ],
+      [
+        43,
+        93
+      ],
+      [
+        39,
+        71
+      ],
+      [
+        23,
+        62
+      ],
+      [
+        12,
+        53
+      ],
+      [
+        0,
+        52
+      ]
+    ],
+    "peak_profile_y": 279,
+    "footprints": {
+      "16x16": {
+        "minimum_clear_y_full_sweep_from_hopper_only": 288,
+        "centres_contact_at_probe_y": 106,
+        "tested_centres": 151
+      },
+      "32x24": {
+        "minimum_clear_y_full_sweep_from_hopper_only": 292,
+        "centres_contact_at_probe_y": 125,
+        "tested_centres": 151
+      },
+      "48x32": {
+        "minimum_clear_y_full_sweep_from_hopper_only": 296,
+        "centres_contact_at_probe_y": 144,
+        "tested_centres": 151
+      }
+    }
+  },
+  "retracted": {
+    "trace_vertices_crop": [
+      [
+        0,
+        0
+      ],
+      [
+        219,
+        0
+      ],
+      [
+        219,
+        37
+      ],
+      [
+        208,
+        49
+      ],
+      [
+        188,
+        52
+      ],
+      [
+        173,
+        64
+      ],
+      [
+        155,
+        81
+      ],
+      [
+        154,
+        94
+      ],
+      [
+        164,
+        103
+      ],
+      [
+        156,
+        113
+      ],
+      [
+        152,
+        124
+      ],
+      [
+        78,
+        125
+      ],
+      [
+        73,
+        118
+      ],
+      [
+        71,
+        108
+      ],
+      [
+        62,
+        104
+      ],
+      [
+        57,
+        94
+      ],
+      [
+        38,
+        79
+      ],
+      [
+        21,
+        73
+      ],
+      [
+        13,
+        63
+      ],
+      [
+        0,
+        57
+      ]
+    ],
+    "peak_profile_y": 230,
+    "footprints": {
+      "16x16": {
+        "minimum_clear_y_full_sweep_from_hopper_only": 239,
+        "centres_contact_at_probe_y": 0,
+        "tested_centres": 151
+      },
+      "32x24": {
+        "minimum_clear_y_full_sweep_from_hopper_only": 243,
+        "centres_contact_at_probe_y": 0,
+        "tested_centres": 151
+      },
+      "48x32": {
+        "minimum_clear_y_full_sweep_from_hopper_only": 247,
+        "centres_contact_at_probe_y": 0,
+        "tested_centres": 151
+      }
+    }
+  }
+}
