@@ -1,0 +1,13 @@
+# Violet Weir: couple a fall to its pool response
+
+ES-019 · 14:50 UTC · Tags: dependent layer, fixed-view switch, round-trip, staggered fade, negative control.
+
+[View the animated crop](transition.gif) or [compare the states and the rejected control](comparison.jpg). This offline study restarts the thin centre-right fall from a common repaired backing. The fall fades in first; its small separate reflection/foam follows. During shutoff the surface highlights fade first. The persistent left waterfall is a fixed comparison, not part of the switch.
+
+- [Backing crop (431×244 at native x=965, y=422)](https://github.com/techrote/entsta-maps/blob/de03e4013c390813c01916961d2ea1fb96bfb29d/experiments/backing-recovery/2026-12-11T1430Z-violet-weir-fall-off/fall-off-crop.png), `3fd3884dbb885e54710bf419840850fd61f08828`.
+- [Fall (1672×941)](https://github.com/techrote/entsta-maps/blob/b869b974a8019cb95cbaee1d43e79c7a55f35321/experiments/layer-separation/2026-12-11T1420Z-violet-weir-condensate/condensate.rgba.png), `776c15409797c72a1d97535d2d81dd18422140d3`.
+- [Surface response (1672×941)](https://github.com/techrote/entsta-maps/blob/983ada351e8b60c03d1874a4fad2d7a2acc1298b/experiments/layer-variations/2026-12-11T1440Z-violet-weir-surface-response/surface-response.rgba.png), `e695ec5c1218b0f214dc211dade5a6ca69d303c2`. [Exact originating ImageGen prompt](https://github.com/techrote/entsta-maps/blob/983ada351e8b60c03d1874a4fad2d7a2acc1298b/experiments/layer-variations/2026-12-11T1440Z-violet-weir-surface-response/README.md); no new generation for this check.
+
+**21 full-colour samples checked.** Zero changes outside the union of the two sprites, zero in the protected neighbour region, and zero between initial and final off states. The negative control independently enables pool response while flow is off: 750 altered pixels form visibly orphaned highlights. Each valid sample uses opacity (smoothstep((flow-t)/(1-t))) for the response, with (t=0.30) while opening and (t=0.15) while closing. These are art-demo thresholds for this camera, not a universal engine rule or a water solver. For a live switch that can reverse mid-fade, adapt the envelope with continuous state; this fixed sequence does not test interruption or simulation.
+
+GIF uses a quantized palette; numeric evidence is from underlying unquantized composites before encoding. The art itself does not change position or geometry over time. No Godot, subpixel parallax or physical shadow/reflection calibration. See [trace](measurements.json). Reproduce using `python check.py fall-off-crop.png condensate.rgba.png surface-response.rgba.png output-dir` (Pillow, NumPy).

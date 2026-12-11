@@ -1,0 +1,162 @@
+{
+  "native_crop": [
+    965,
+    422,
+    1396,
+    666
+  ],
+  "rgb_samples": 21,
+  "outside_support_max_changes": 0,
+  "protected_neighbour_max_changes": 0,
+  "off_round_trip_changes": 0,
+  "rejected_orphan_reflection_pixels": 750,
+  "trace": [
+    {
+      "flow": 0.0,
+      "surface": 0.0,
+      "opening": true,
+      "changed": 0,
+      "response": 0
+    },
+    {
+      "flow": 0.1,
+      "surface": 0.0,
+      "opening": true,
+      "changed": 4549,
+      "response": 0
+    },
+    {
+      "flow": 0.2,
+      "surface": 0.0,
+      "opening": true,
+      "changed": 4950,
+      "response": 0
+    },
+    {
+      "flow": 0.3,
+      "surface": 0.0,
+      "opening": true,
+      "changed": 5169,
+      "response": 0
+    },
+    {
+      "flow": 0.4,
+      "surface": 0.05539358600583094,
+      "opening": true,
+      "changed": 5496,
+      "response": 304
+    },
+    {
+      "flow": 0.5,
+      "surface": 0.1982507288629738,
+      "opening": true,
+      "changed": 5750,
+      "response": 488
+    },
+    {
+      "flow": 0.6,
+      "surface": 0.39358600583090386,
+      "opening": true,
+      "changed": 6042,
+      "response": 574
+    },
+    {
+      "flow": 0.7,
+      "surface": 0.6064139941690961,
+      "opening": true,
+      "changed": 6094,
+      "response": 623
+    },
+    {
+      "flow": 0.8,
+      "surface": 0.8017492711370262,
+      "opening": true,
+      "changed": 6274,
+      "response": 747
+    },
+    {
+      "flow": 0.9,
+      "surface": 0.9446064139941692,
+      "opening": true,
+      "changed": 6280,
+      "response": 750
+    },
+    {
+      "flow": 1.0,
+      "surface": 1.0,
+      "opening": true,
+      "changed": 6280,
+      "response": 750
+    },
+    {
+      "flow": 0.9,
+      "surface": 0.9617341746387136,
+      "opening": false,
+      "changed": 6280,
+      "response": 750
+    },
+    {
+      "flow": 0.8,
+      "surface": 0.8599633625076328,
+      "opening": false,
+      "changed": 6276,
+      "response": 749
+    },
+    {
+      "flow": 0.7,
+      "surface": 0.714227559535925,
+      "opening": false,
+      "changed": 6094,
+      "response": 623
+    },
+    {
+      "flow": 0.6,
+      "surface": 0.544066761652758,
+      "opening": false,
+      "changed": 6088,
+      "response": 622
+    },
+    {
+      "flow": 0.5,
+      "surface": 0.369020964787299,
+      "opening": false,
+      "changed": 5809,
+      "response": 551
+    },
+    {
+      "flow": 0.4,
+      "surface": 0.20863016486871566,
+      "opening": false,
+      "changed": 5667,
+      "response": 488
+    },
+    {
+      "flow": 0.3,
+      "surface": 0.08243435782617546,
+      "opening": false,
+      "changed": 5500,
+      "response": 369
+    },
+    {
+      "flow": 0.2,
+      "surface": 0.009973539588845925,
+      "opening": false,
+      "changed": 5054,
+      "response": 110
+    },
+    {
+      "flow": 0.1,
+      "surface": 0.0,
+      "opening": false,
+      "changed": 4549,
+      "response": 0
+    },
+    {
+      "flow": 0.0,
+      "surface": 0.0,
+      "opening": false,
+      "changed": 0,
+      "response": 0
+    }
+  ]
+}
