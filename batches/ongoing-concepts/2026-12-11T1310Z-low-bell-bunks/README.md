@@ -1,0 +1,17 @@
+# The Low-Bell Bunks
+
+[![A warm bunkroom built into the charcoal shell of the orbital](./the-low-bell-bunks.png)](./the-low-bell-bunks.png)
+
+**Concept composite · 1774 × 887 RGB PNG · 2,648,008 bytes.** Native built-in ImageGen, no reference input or postprocessing. Git blob: `fb77a361dc2f1bff569caa848b27f284df9863d4`. [Atlas workflow](../../../WORKFLOW.md) · [Layered environments contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md)
+
+**Tags:** interior · lived-in pocket · clear stairs · domestic archaeology · textile occluder · terracotta · retrofit galley · warm light well.
+
+**Spatial beat:** From the pressure hatch, climb the deliberate diagonal to the upper bunk or stay at floor level to reach the galley and lower bunk. The furnishings make it believable without choking either route. Treat the narrow ladder as a service/storage affordance: its top exit is not clear. Despite the brief, the image reads as two main floors, not three. No traversability, gravity or physical scale inferred.
+
+**Layer seam worth developing:** The lower-right canvas, rod and eyelet are legible separately from the rear bunk, floor and furniture. The right edge clips the canvas; try a fixed-view near layer before promising horizontal parallax. Track the several true holes separately from frayed edges and preserve the eyelet-foot-floor contact. A clean backing must reconstruct the hidden tiles and join the visible lower bunk, not replace the whole background. Keep the upstage skylight fabrics separate.
+
+## Exact ImageGen prompt
+
+```
+Original ENTROPY STATION concept plate: THE LOW-BELL BUNKS. Wide shallow-oblique cutaway into a compact three-tier inhabited nook in a huge ancient orbital. A domestic room, not a vast palace, not an aircraft hangar. Low gravity is suggested by two textile hems and soft clip-secured furnishings, never by floating furniture. Diagonal full-width warm timberlike treads advance from an old lower-left pressure door through a small central galley to an upper-right sleeping tier with welded two-rail banister. Clear treads and separate landings; bare floor continues between door, sink and stair. The near right ground-level foreground is a single canvas privacy hanging on a visible thin rod and rings, clipped to a floor eyelet. Leave room beneath and to its sides; several small distinct tears reveal only the tile directly behind and one table leg, no human silhouette. Offset the curtain out of the primary walking line. Behind, an open bunk cubby with small crumpled claret quilt, tethered tea cups, folds of felt and patched personal bags, evidence of people without crowding. An optional narrow ladder behind the galley rises to a shelf with storage, clearly not the primary route. Original ancient smooth charcoal mineral hull cuts taper behind much later terracotta ceramic lining; obvious recently drilled repairs, small blankets and crochet. Misty apricot daylight redirected through a high narrow light well, indirect cream practicals, muted persimmon, plum and jade. Rich domestic details confined to small pockets, broad quiet shapes and believable floor seams elsewhere. No typographic detail of any kind, no screens, lab equipment, neon, huge planet, strong perspective vanishing point, watermark, fake title or HUD. Architecturally plausible side-on playable-reference layout, dramatic clarity rather than saturation.
+```
