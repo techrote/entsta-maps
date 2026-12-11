@@ -1,0 +1,81 @@
+{
+  "source_dimensions": [
+    1672,
+    941
+  ],
+  "polygon_source_xy": [
+    [
+      608,
+      10
+    ],
+    [
+      669,
+      10
+    ],
+    [
+      903,
+      167
+    ],
+    [
+      1021,
+      399
+    ],
+    [
+      1008,
+      432
+    ],
+    [
+      803,
+      424
+    ],
+    [
+      744,
+      386
+    ],
+    [
+      711,
+      353
+    ],
+    [
+      699,
+      326
+    ],
+    [
+      682,
+      299
+    ],
+    [
+      677,
+      277
+    ],
+    [
+      646,
+      256
+    ],
+    [
+      618,
+      209
+    ],
+    [
+      603,
+      85
+    ]
+  ],
+  "inward_feather_px": 5,
+  "mask_px": 102533,
+  "raw_changed_outside": 1448283,
+  "raw_outside_mae_255": 5.385007491291133,
+  "bounded_changed_outside": 0,
+  "bounded_changed_inside": 102336,
+  "pivot_center_reference_xy": [
+    658,
+    323
+  ],
+  "pivot_roi_xyxy": [
+    630,
+    301,
+    672,
+    350
+  ],
+  "pivot_central_roi_pixel_exact": true
+}
