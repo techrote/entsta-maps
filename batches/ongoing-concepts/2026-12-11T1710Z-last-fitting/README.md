@@ -1,0 +1,18 @@
+# The Last Fitting
+
+11 December 2026 · 17:10 UTC slot · Original concept plate, not a playable room.
+
+[Open the full plate](the-last-fitting.png) · 1536 × 1024 RGB PNG · Git blob `1644c94caeee51c40e76edd00ad586854de862fa`. Original built-in ImageGen, no input image or postprocessing. [Pinned layered-environment contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md).
+
+**Tags:** orbital interior · workshop · side-on · matte textile · machine close-up · bellows · two thresholds · horizontal circulation.
+
+Two contrasting arches open at the same level onto an unobstructed rubber floor, with the working bench set back. The red bellows is distinct both at full scale and as a local interaction landmark; the mended sleeve under its bronze shoe makes the machine's purpose legible without a label. The exposed side-on view is a composition, not a first-person camera path. Door destinations, working clearance and foot access around the bench remain untested.
+
+**Layer seam:** Keep the iron C-frame and head fixed. Separate red bellows from moving shoe and visible sleeve; preserve both contact witnesses. For an alternate compressed pose, change the pleat profile and move the shoe with it rather than squeezing the whole machine. The unoccluded clay wall just behind is a plausible local clean-backing reference. Add state-dependent contact shadow separately and do not animate the garment unless its deformation is authored. No moving art, geometry, physical cycle or runtime has been tested.
+
+<details>
+<summary>Exact generation prompt</summary>
+
+Create ONE original Entropy Station interior game plate called The Last Fitting. A human-scale pressure garment repair and testing shop nested inside an ancient drum section, seen side-on as an open wall cross-section with slight shallow depth, **not** a first-person corridor, big hall, medical bay, main machinery space or galley. Landscape 3:2, intimate transverse room, matte accents, grounded real materials. On left at floor level is small rust-red irregular hatch with visible sill open to brown passage; on right another open pale blue hatch at SAME floor level with threshold, a single unbroken straight quiet strip of dark charcoal rubber tile connects them across bottom-middle (no stairs, pipes across floor, benches or open lid blocking the route). A compact work alcove in centre is set farther back, its wide work counter under a pale muted apricot work light. On the bench sits one unusually beautiful short compact repair press constructed from a dark fixed iron C-frame and one squashable many-pleated dark vermilion bellows, small bright bronze shoe below it and a folded sleeve of patchwork pressure textile beneath. Bellows sits vertically between clearly fixed head and shoe, with clean solid ridged silhouette against a plain clay-gray wall gap; not stitched to the wall, no cables crossing it, usable as an isolated mechanical moving layer. A partly repaired pressure garment and large rounded utility patches hanging left of the bench, spare batting above, two tiny hand tools only, green bench legs and perforated wood shelf. Subdued dusty pink insulating ceramics, absinthe green enamel repairs, warming terracotta, dull blue shadows, no high contrast on the distant wall. Imagined professional workshop with quiet evidence of repeated human care, not messy greeble or fake text. Show exactly two ground-level thresholds with breathing room and spare floor beyond the work area. No humans, signage, lettering, numbers, callouts, borders, franchise or real logos, no cutaway annotations. Wide single map-like art plate.
+
+</details>
