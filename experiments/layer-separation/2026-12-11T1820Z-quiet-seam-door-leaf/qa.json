@@ -1,0 +1,65 @@
+{
+  "plate_size": [
+    1672,
+    941
+  ],
+  "crop_box": [
+    882,
+    323,
+    1210,
+    712
+  ],
+  "fit_box_crop_coordinates": [
+    56,
+    34,
+    280,
+    365
+  ],
+  "donor_size": [
+    724,
+    2172
+  ],
+  "donor_bbox_alpha_gt16": [
+    18,
+    532,
+    706,
+    1578
+  ],
+  "donor_alpha": {
+    "transparent": 858194,
+    "partial": 714079,
+    "opaque": 255
+  },
+  "layer_alpha": {
+    "transparent": 1500275,
+    "partial": 1072,
+    "opaque": 72005
+  },
+  "handle_witnesses": [
+    {
+      "source": [
+        245.37755645844177,
+        127.72745973912976
+      ],
+      "overlaid": [
+        252.85081254420368,
+        126.52795129958851
+      ],
+      "shift_px": 7.568908575211356
+    },
+    {
+      "source": [
+        243.50557274799087,
+        245.9085186517932
+      ],
+      "overlaid": [
+        252.02494511177682,
+        245.72615509216342
+      ],
+      "shift_px": 8.52132395468689
+    }
+  ],
+  "interior_rgb_mae": 12.228229521098072,
+  "changed_pixels_outside_mask": 0,
+  "comparison": "Overlay over original baked door only; no separate clean backing or seal claim."
+}
