@@ -1,0 +1,26 @@
+{
+  "size": [
+    360,
+    745
+  ],
+  "donor_size": [
+    871,
+    1806
+  ],
+  "changed_pixels": 51296,
+  "native_change_box_in_crop": [
+    109,
+    176,
+    276,
+    529
+  ],
+  "outside_patch_changes": 0,
+  "screen_reused_unchanged": true,
+  "outer_feather_rgb_mae": 0.089,
+  "tube_luma_srgb_proxy_0_255": {
+    "lit_screen_off": 222.02,
+    "standby_screen_off": 64.55,
+    "lit_screen_on": 168.19,
+    "standby_screen_on": 66.73
+  }
+}
