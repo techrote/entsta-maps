@@ -1,0 +1,27 @@
+{
+  "sprite_size": [
+    1671,
+    941
+  ],
+  "raw_size": [
+    1670,
+    941
+  ],
+  "base_begin_row": 786,
+  "raw_base_changed_pixels": 33864,
+  "candidate_base_changed_pixels": 0,
+  "extended_support": [
+    51,
+    505,
+    786,
+    918
+  ],
+  "folded_support": [
+    51,
+    515,
+    539,
+    918
+  ],
+  "changed_sprite_pixels": 90301,
+  "plate_base_witness_changed": 0
+}
