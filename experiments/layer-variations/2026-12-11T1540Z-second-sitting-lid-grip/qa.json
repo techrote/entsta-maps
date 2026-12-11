@@ -1,0 +1,31 @@
+{
+  "source_crop_xyxy": [
+    825,
+    380,
+    1205,
+    780
+  ],
+  "donor_dimensions": [
+    1222,
+    1287
+  ],
+  "output_dimensions": [
+    1536,
+    1024
+  ],
+  "alpha_changes": 0,
+  "changed_composite_pixels": 4879,
+  "off_patch_changes": 0,
+  "composite_diff_xyxy_crop": [
+    204,
+    149,
+    287,
+    221
+  ],
+  "feather_rgb_mae": 0.093,
+  "paint_match_rgb_offset": [
+    8.0,
+    5.0,
+    6.0
+  ]
+}
