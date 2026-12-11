@@ -1,0 +1,47 @@
+{
+  "crop_xyxy": [
+    825,
+    380,
+    1205,
+    780
+  ],
+  "donor_dimensions": [
+    1222,
+    1287
+  ],
+  "fixed_regions_xyxy_crop": [
+    [
+      332,
+      93,
+      354,
+      145
+    ],
+    [
+      331,
+      213,
+      356,
+      271
+    ],
+    [
+      48,
+      140,
+      101,
+      255
+    ],
+    [
+      0,
+      0,
+      106,
+      64
+    ]
+  ],
+  "changed_pixels": 80036,
+  "outside_mask_changed": 0,
+  "protected_changed": 0,
+  "outer_feather_rgb_mae": 0.259,
+  "floor_match_rgb_offset": [
+    -5.0,
+    3.0,
+    9.0
+  ]
+}
