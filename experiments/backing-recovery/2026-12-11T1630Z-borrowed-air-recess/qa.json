@@ -1,0 +1,48 @@
+{
+  "crop_in_scene_xyxy": [
+    1115,
+    15,
+    1475,
+    760
+  ],
+  "donor_dimensions": [
+    871,
+    1806
+  ],
+  "protected_rects_xyxy": [
+    [
+      291,
+      80,
+      322,
+      219
+    ],
+    [
+      291,
+      510,
+      324,
+      651
+    ],
+    [
+      0,
+      0,
+      15,
+      745
+    ],
+    [
+      0,
+      730,
+      360,
+      745
+    ]
+  ],
+  "changed_pixels": 176764,
+  "outside_patch_changes": 0,
+  "fixed_witness_changes": 0,
+  "overlay_changes_where_screen_alpha_zero": 0,
+  "outer_feather_rgb_mae": 0.327,
+  "tube_green_vertical_second_difference": {
+    "source": 50.76,
+    "off_clean": 2.08,
+    "screen_fitted": 50.12
+  }
+}
