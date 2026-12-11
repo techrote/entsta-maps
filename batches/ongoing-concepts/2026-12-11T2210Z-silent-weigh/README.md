@@ -1,0 +1,17 @@
+# The Silent Weigh
+
+11 December 2026 · 22:10 UTC slot · Entropy Station interior flight broadside.
+
+[Original plate](the-silent-weigh.png) · 1774×887 RGB PNG · 2413357 bytes · Git blob `815cbc281f4a3f8b63172321780449849c7fbff9`. Built-in ImageGen, direct from text; no donor input or postprocessing. [Environment contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md).
+
+**Tags:** side elevation · interior flight · weighing depot · brass arm · gypsum wedge · uninterrupted channel · cropped slatted occluder.
+
+The low-contrast blue panels read as a far wall, and the balance-arm fracture and hanging slate weights still register at thumbnail scale. A broad channel crosses left to right above the gypsum wedge; toward the right, the counterweights tighten it, but never reach the wedge. Small ladders supply scale without a baked player craft. This is a single straight-through span, not a complete level on its own. The background's repeating lit seams get somewhat prominent at player scale and may compete with foreground cues.
+
+**Next:** start with the near lower-right deflector; split the slats from painted shadow, verify whether the gaps are actually open, and restore only the revealed wall. For an adjacent candidate, pin the right aperture and introduce a bend or fork before adding more straight corridor. No collision, occlusion or playtest validation.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Create one original environment for Entropy Station, working title The Silent Weigh, as a 2D side-scrolling spacecraft flight stage open through the INTERIOR of an orbital megastructure. Wide landscape 2:1. Direct orthographic side ELEVATION / cutaway: no vanishing points, ceiling and floor seen only in profile, no looking down from above, no looking along inside a 3D tunnel. Human ladders in the walls less than 1/30 of the height, no human figures or ship drawn. Story: an ancient mass-balancing train depot repurposed as a harvest bay; one single huge off-centre broken cast-iron balance arm above the flight plane and a hanging stack of square slate counterweights to one side, muted brass wear; old purple-brown cork lining and a low gypsum-white retaining wedge; a restrained muted ice-blue far bulkhead with vertical joints and sleepy reflections; three low honey maintenance lamps on the bottom shell. Compose the major playable-looking void as a broad, bright-dark clean open gap starting already open at left frame at 54% height, gently rises between upper balance arm and lower retaining wedge around x=60%, then passes OPEN out the right frame at 42% height. Do not put cables or a gate or platform across that airway. Everything behind that gap is DIM low-contrast distant wall, not scenery masquerading as obstacles. Use worn upright structures and profile cross-sections, not natural windows into space, not endless catwalks, not metropolitan vista. Distinct near slatted inspection deflector cropped in bottom-right corner outside the route; true open gaps visually separated from the shell behind. Keep the outline readable as a thumbnail. Convincing pre-rendered, lightly grime-stained material craft, much room to turn, softly lit dark enclosed roof, vivid silhouette. No text, symbols, overlays, labels, graphic framing, or franchise references. One landscape game plate.
+
+</details>
