@@ -1,0 +1,36 @@
+{
+  "canvas": [
+    1754,
+    897
+  ],
+  "donor_canvas": [
+    1754,
+    896
+  ],
+  "patch": [
+    1520,
+    564,
+    1568,
+    606
+  ],
+  "unchanged_outside": 1571498,
+  "changed": 1840,
+  "changed_outside": 0,
+  "source_core_alpha": {
+    "min": 252,
+    "median": 253.0,
+    "max": 253
+  },
+  "raw_donor_core_alpha": {
+    "min": 252,
+    "median": 253.0,
+    "max": 253
+  },
+  "variant_core_alpha": {
+    "min": 118,
+    "median": 123.0,
+    "max": 128
+  },
+  "ring_clear_samples": 864,
+  "hub_opaque_samples": 220
+}
