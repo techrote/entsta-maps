@@ -1,0 +1,23 @@
+{
+  "crop_global_xyxy": [
+    965,
+    422,
+    1396,
+    666
+  ],
+  "donor_size": [
+    1667,
+    944
+  ],
+  "changed": 23356,
+  "outside_mask": 0,
+  "protected_left_changes": 0,
+  "protected_right_changes": 0,
+  "wall_column_gradient_p95_rgb": {
+    "original": 51.0,
+    "repaired": 10.0,
+    "proxy_on": 35.67
+  },
+  "outer_feather_rgb_abs_mean": 0.5454161385720321,
+  "last_row_changes": 0
+}
