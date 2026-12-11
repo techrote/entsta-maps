@@ -1,0 +1,17 @@
+# The Inverted Reservoir
+
+11 December 2026 · 22:00 UTC slot · Exterior orbital flight concept.
+
+[Open original](the-inverted-reservoir.png) · 1774 × 887 RGB PNG · 2070329 bytes · Git blob `2f13655d2b162187318d86c19634a80ec0e6ee8a`. Built-in ImageGen, direct from text; no donor or postprocessing. [Environment contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md).
+
+**Tags:** orthographic broadside · exterior flight · inverted cistern · ceramic laminates · frozen garnet · open vacuum · isolated foreground sling.
+
+The hanging bellows and central debris preserve a clear side-on main passage. At a small viewing size, the white sled lamp distinguishes the entry and the channel reads through to the right edge. The lower scoops look like separate descent pockets: the debris meets the ceramic floor in this projection, so the requested lower loop **does not** read as continuous. Do not market it as an alternate route.
+
+**Next experiment:** separate the small red sling as straight RGBA while retaining the open loop and both fixed tabs; reconstruct the occluded ceramic/far field only under that silhouette. The sled and light cone are baked scale cues and would need removal before an active vehicle occupies the scene. No collision, clearance, parallax or runtime qualification.
+
+<details><summary>Exact generation prompt</summary>
+
+Create one original wide landscape concept image for the Entropy Station orbital archaeology side-scrolling flight game, titled internally The Inverted Reservoir (no text on the artwork). Strict flat orthographic BROADSIDE, camera perpendicular to flight plane, platformer level cross section with absolutely no perspective corridor, image plane horizontal, broad cinematic 2:1 crop. Fill a genuine atlas gap: outside access under a floating orbital's inverted water-storage galleries. One monumental laminated bone ceramic shell, angular lobe on each outer edge, cut away flat and front-on: a line of five old hanging hydrostatic bellows like flat-sided teardrops, three destroyed and ending as jagged open silhouettes, one swollen with a dark garnet frozen backing, one taut and wrapped in pale green repair sleeves. Central playable negative space is an unbroken left-to-right black channel spanning full width through the middle of the image, generous clearance around a small uncrewed inspection sled at left (scale about 1/25 image width), exits freely at frame right. Give a distinct optional lower dipping route with clear mouth and return around a single charcoal structural island, readable even in a thumbnail; make middle of the lower route visibly open, not a tunnel entrance in depth. Everything scenic behind those routes dimmer than foreground obstacle silhouettes. Cold charcoal, silted maroon glass, gray-green reinforcement tapes, one crisp off-white floodlight, restrained microdetail and chipped layered strata. In the lower-left edge only, add one small near cut-off hanging rust-red slack sling with a clearly open inner loop and two simple hard attachment tabs, spatially distinct from the structural island and not obscuring flight. No big windows, walkways, doors as objectives, cockpit perspective, gridded lit strips, glowing rails, arrows, lettering, graphics, borders or characters, no existing franchise. Cohesive pre-rendered environment plate with stable clean silhouettes, strong value hierarchy, surfaces more tactile than shiny.
+
+</details>
