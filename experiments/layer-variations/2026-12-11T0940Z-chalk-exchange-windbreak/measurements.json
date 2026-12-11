@@ -1,0 +1,113 @@
+{
+  "plate_dimensions": [
+    1672,
+    941
+  ],
+  "donor_dimensions": [
+    1671,
+    941
+  ],
+  "source_crop_half_open": [
+    434,
+    535,
+    910,
+    789
+  ],
+  "raw_nonzero_samples_outside_crop": 127,
+  "maximum_removed_alpha": 1,
+  "inverse_affine": [
+    1.1299435028248588,
+    0,
+    -82.16384180790958,
+    0.057838983050847455,
+    1.5625,
+    -358.8932616525424
+  ],
+  "registered_alpha": {
+    "1": {
+      "count": 46860,
+      "bounds_half_open": [
+        457,
+        541,
+        874,
+        714
+      ]
+    },
+    "16": {
+      "count": 45535,
+      "bounds_half_open": [
+        462,
+        545,
+        872,
+        713
+      ]
+    },
+    "128": {
+      "count": 44882,
+      "bounds_half_open": [
+        463,
+        545,
+        871,
+        712
+      ]
+    },
+    "250": {
+      "count": 42892,
+      "bounds_half_open": [
+        466,
+        546,
+        870,
+        711
+      ]
+    },
+    "255": {
+      "count": 357,
+      "bounds_half_open": [
+        466,
+        546,
+        870,
+        710
+      ]
+    }
+  },
+  "changed_pixels": 46470,
+  "changed_at_alpha_zero": 0,
+  "regions": {
+    "open lower mesh window": {
+      "box_half_open": [
+        510,
+        716,
+        834,
+        743
+      ],
+      "changed": 0
+    },
+    "left foot": {
+      "box_half_open": [
+        418,
+        804,
+        524,
+        859
+      ],
+      "changed": 0
+    },
+    "right foot": {
+      "box_half_open": [
+        849,
+        780,
+        949,
+        829
+      ],
+      "changed": 0
+    },
+    "bowls": {
+      "box_half_open": [
+        906,
+        685,
+        1018,
+        767
+      ],
+      "changed": 0
+    }
+  }
+}
