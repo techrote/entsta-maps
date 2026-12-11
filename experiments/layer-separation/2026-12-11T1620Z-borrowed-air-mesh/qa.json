@@ -1,0 +1,95 @@
+{
+  "inside_mesh": {
+    "N": 62550,
+    "alpha0": 894,
+    "alpha_le16": 18914,
+    "alpha_ge250": 6,
+    "mean_transmission_pct": 63.31
+  },
+  "solid_left_frame": {
+    "N": 2716,
+    "alpha0": 0,
+    "alpha_le16": 0,
+    "alpha_ge250": 2716,
+    "mean_transmission_pct": 1.29
+  },
+  "outside_at_right": {
+    "N": 7616,
+    "alpha0": 7585,
+    "alpha_le16": 7616,
+    "alpha_ge250": 0,
+    "mean_transmission_pct": 100.0
+  },
+  "mesh_reduction": {
+    "1": {
+      "mean_transmission_pct": 63.31,
+      "alpha_std": 83.48
+    },
+    "0.5": {
+      "mean_transmission_pct": 63.16,
+      "alpha_std": 67.25
+    },
+    "0.25": {
+      "mean_transmission_pct": 63.28,
+      "alpha_std": 38.45
+    }
+  },
+  "raw_alpha_counts": {
+    "1": 953820,
+    "16": 770897,
+    "128": 589377,
+    "250": 343273,
+    "255": 464
+  },
+  "fit_corner_witnesses": {
+    "donor_xy": [
+      [
+        112,
+        190
+      ],
+      [
+        689,
+        8
+      ],
+      [
+        705,
+        1720
+      ],
+      [
+        111,
+        1590
+      ]
+    ],
+    "crop_xy": [
+      [
+        50,
+        79
+      ],
+      [
+        283,
+        6
+      ],
+      [
+        294,
+        708
+      ],
+      [
+        52,
+        649
+      ]
+    ]
+  },
+  "donor_size": [
+    871,
+    1805
+  ],
+  "crop_size": [
+    360,
+    745
+  ],
+  "location_on_source": [
+    1115,
+    15
+  ],
+  "fit_note": "Four hand-picked corners are constraints, not independent accuracy witnesses."
+}
