@@ -1,0 +1,57 @@
+{
+  "polygon": [
+    [
+      929,
+      683
+    ],
+    [
+      992,
+      663
+    ],
+    [
+      1047,
+      630
+    ],
+    [
+      1096,
+      636
+    ],
+    [
+      1110,
+      663
+    ],
+    [
+      1199,
+      668
+    ],
+    [
+      1251,
+      651
+    ],
+    [
+      1288,
+      678
+    ],
+    [
+      1292,
+      738
+    ],
+    [
+      1244,
+      774
+    ],
+    [
+      981,
+      774
+    ],
+    [
+      921,
+      734
+    ]
+  ],
+  "feather_sigma": 9,
+  "operation": "opaque RGB variant blended inside polygon only",
+  "raw_differences_outside": 1522567,
+  "preview_changed": 40690,
+  "preview_differences_outside": 0
+}
