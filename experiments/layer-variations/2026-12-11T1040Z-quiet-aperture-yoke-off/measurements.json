@@ -1,0 +1,53 @@
+{
+  "dimensions": [
+    1774,
+    887
+  ],
+  "mask_bounds_half_open": [
+    157,
+    580,
+    751,
+    887
+  ],
+  "mask_nonzero": 117370,
+  "rgb_changed": 115796,
+  "changed_outside_mask": 0,
+  "regions": {
+    "left lamp and ladder above lower deck": {
+      "box_half_open": [
+        78,
+        317,
+        344,
+        580
+      ],
+      "changed": 0
+    },
+    "right hut": {
+      "box_half_open": [
+        1498,
+        419,
+        1774,
+        600
+      ],
+      "changed": 0
+    },
+    "central main walkway": {
+      "box_half_open": [
+        773,
+        558,
+        1478,
+        679
+      ],
+      "changed": 0
+    },
+    "planet": {
+      "box_half_open": [
+        1350,
+        0,
+        1774,
+        208
+      ],
+      "changed": 0
+    }
+  }
+}
