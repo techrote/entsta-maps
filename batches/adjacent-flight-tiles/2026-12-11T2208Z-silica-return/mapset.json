@@ -1,0 +1,89 @@
+{
+  "set_id": "glass-sluice-east",
+  "status": "visual-adjacency-study",
+  "axis": "east",
+  "native_height_px": 887,
+  "parent": {
+    "grid": [
+      0,
+      0
+    ],
+    "origin_px": [
+      0,
+      0
+    ],
+    "size_px": [
+      1774,
+      887
+    ],
+    "url": "https://github.com/techrote/entsta-maps/blob/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1900Z-glass-sluice/the-glass-sluice.png",
+    "git_blob": "114efabea64150548087dc6d336d11d2ee3a8a1b"
+  },
+  "extension": {
+    "grid_candidate": [
+      1,
+      0
+    ],
+    "raw_size_px": [
+      1774,
+      887
+    ],
+    "file": "the-silica-return.png",
+    "git_blob": "d7c2ac414bbe46d2bc42947dfb1e3c3b1f51fe3d",
+    "preview_slice_x": [
+      340,
+      1774
+    ],
+    "preview_world_origin_px": [
+      1774,
+      0
+    ],
+    "preview_width_px": 1434
+  },
+  "reference": {
+    "file": "east-anchor.png",
+    "crop_xywh": [
+      1414,
+      0,
+      360,
+      887
+    ],
+    "git_blob": "df9f4b4fdb05ce34f3526cd9d2367a3d16a8fa57"
+  },
+  "join": {
+    "world_x": 1774,
+    "edge_orientation": "parent east to candidate west",
+    "shared_y_origin": 0,
+    "aperture_y_half_open": [
+      218,
+      325
+    ],
+    "anchors": [
+      "upper fractured amber lip",
+      "lower oxide shelf crest",
+      "olive-black far vacuum"
+    ],
+    "qa": {
+      "edge_mae_rgb_raw": 23.715,
+      "edge_mae_rgb_preview": 21.279,
+      "aperture_mae_rgb_raw": 3.763,
+      "aperture_mae_rgb_preview": 5.134
+    },
+    "passes_runtime": false,
+    "ready_for_grid": false
+  },
+  "evidence": [
+    {
+      "name": "registered-seam-study.png",
+      "sha": "e57fb381a03e8a7565631d6eb018ad6a8c7268d8",
+      "expected": "e57fb381a03e8a7565631d6eb018ad6a8c7268d8",
+      "exact": true
+    },
+    {
+      "name": "fitted-preview.jpg",
+      "sha": "17da6495d3eb3e45d159d1f1e944da22487e2976",
+      "expected": "17da6495d3eb3e45d159d1f1e944da22487e2976",
+      "exact": true
+    }
+  ]
+}
