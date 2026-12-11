@@ -1,0 +1,16 @@
+{
+  "size": [
+    800,
+    376
+  ],
+  "outside_both_sprites": 247807,
+  "changed_outside_both": 0,
+  "unchanged_base_from_y": 281,
+  "exact_shared_opaque": 222,
+  "shared_opaque_wrong_double_alpha": 220,
+  "shared_opaque_wrong_baked_blend": 0,
+  "extended_only_solid": 7757,
+  "folded_only_solid": 7378,
+  "comparison_blob": "f3007af425a0cc144d2a602c13e164e7b86c26b2",
+  "script_blob": "7c1ab4aa4199ad75897c2bac0ffd2fe5c8ff7f5b"
+}
