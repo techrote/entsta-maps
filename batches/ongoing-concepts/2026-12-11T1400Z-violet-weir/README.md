@@ -1,0 +1,17 @@
+# ES-019 · The Violet Weir
+
+[![Wide stairs climb beside the purple ceramic terraces of an old water-recovery chamber](./es-019-the-violet-weir.png)](./es-019-the-violet-weir.png)
+
+**Concept composite · 1672 × 941 RGB PNG · 3,054,340 bytes.** Original built-in ImageGen, no reference images or postprocessing. Git blob: `319679415ce7e3208cd941895b65325a61201b39`. [Atlas workflow](../../../WORKFLOW.md) · [Layered environments contract](https://github.com/techrote/ENTROPY-STATION/blob/fec78b6c98a73dccdd9aba3788146ea461a96e4c/docs/architecture/layered-environments.md)
+
+**Tags:** interior · water recovery · terraced ceramics · violet · high-water route · thin condensate curtains · handwheel · contact shadow.
+
+**What reads:** The left hatch opens onto a broad inspection floor. The illuminated treads clearly climb above the catchment at the foot of the staggered filter slabs. The far upper path reaches a recess, but the lower right landing/exit is off-frame; this is not proof of a full loop, safe depth or walkability. Mineral bands, old fossil-like shapes, later pipes and handheld maintenance cases break up the scale.
+
+**Useful layer split:** Test one thin condensate sheet with warm/dark ceramic visible behind; keep its reflection and foam as separate fixed-view effects. The foredeck control stand is another candidate, but the gaps between wheel spokes reveal its own opaque panel, not the room. The slot between its two legs is the cleaner true-alpha aperture. If isolating the stand, do not pick up the left-cast shadow or bake it into a movable visual state.
+
+## Exact ImageGen prompt
+
+```
+Original ENTROPY STATION environment plate, THE VIOLET WEIR. Single widescreen landscape shallow oblique cross-sectional view through an ancient orbital water-recovery station, clearly a mechanical quiet place rather than a fantasy temple. Main graphic shape is an immense stepped bank of dark plum ceramic filter slabs like a folded geological fault, off center to the right, with very thin curtains of pale falling condensate into a single shallow lilac-grey catchment. Large still surfaces, cold violet shadows, occasional soft cyan filtered daylight, limited natural green corrosion, and just two warm indicator lamps no lettering. A wide low inspection floor connects the left pressure hatch to a dry manganese maintenance landing on the right: there is one obvious cut in the low floor with an L-shaped broad handrailed staircase shearing into the structure and passing ABOVE the flood line to reconnect beyond the basin. No generic chains of suspended shiny catwalks: the high path is carved into the thick slab and both of its landings are visible. Side-lit water edge, floor seams and step shadows keep the playable-reference paths readable. Far ceramic foundations with fossils and abrasions, later huge mineral pipes, recent human-size gasket plates and field kit. At lower center-left: a small rectangular waist-high spill-control manual station, two bolted legs, one tarnished ochre handwheel with four spokes and true gaps, waterline well behind it. Clear space around its outline and contact shadow, away from the route. Contrast domestic scale with enormous patient resilient infrastructure. No moon disks, sci-fi rings, crowds, fog across all depths, overlong bridges, oversaturated neon, text, symbols, watermark or HUD. Believable detailed rich material, no photographic bokeh.
+```
