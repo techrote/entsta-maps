@@ -1,0 +1,27 @@
+{
+  "crop_origin": [
+    882,
+    323
+  ],
+  "crop_dimensions": [
+    328,
+    389
+  ],
+  "donor_dimensions": [
+    1152,
+    1366
+  ],
+  "patch_center": [
+    164,
+    192
+  ],
+  "patch_ellipse_radii": [
+    57,
+    60
+  ],
+  "changed_pixels": 10175,
+  "outside_patch_changes": 0,
+  "outside_parent_aperture_changes": 0,
+  "changed_pixels_floor_y312_plus": 0,
+  "variant": "closed inspection iris, decorative alternate backing, no open iris or motion"
+}
