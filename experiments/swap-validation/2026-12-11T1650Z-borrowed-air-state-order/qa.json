@@ -1,0 +1,15 @@
+{
+  "fixed_crop_size": [
+    360,
+    745
+  ],
+  "power_and_cover_commute": true,
+  "exact_reset_sequences": 7,
+  "outside_power_patch_changed": 0,
+  "intact_clear_alpha_pixels": 112436,
+  "intact_opaque_alpha_pixels": 361,
+  "max_per_channel_error_vs_expected_8bit_alpha": 0.9961,
+  "source_tube_state_delta_srgb_luma": 157.47,
+  "through_mesh_tube_state_delta_srgb_luma": 101.46,
+  "negative_control_tube_rgb_mae_levels": 52.98
+}
