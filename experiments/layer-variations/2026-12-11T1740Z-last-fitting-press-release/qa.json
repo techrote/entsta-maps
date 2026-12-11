@@ -1,0 +1,28 @@
+{
+  "source_crop_xyxy": [
+    730,
+    275,
+    1115,
+    603
+  ],
+  "source_crop_dimensions": [
+    385,
+    328
+  ],
+  "donor_dimensions": [
+    1359,
+    1158
+  ],
+  "changed_pixels": 22282,
+  "changed_bounds_xyxy_local": [
+    91,
+    98,
+    236,
+    260
+  ],
+  "outside_mask_changed": 0,
+  "lower_sleeve_rows_260_onward_changed": 0,
+  "fixed_top_rows_below_98_changed": 0,
+  "fixed_right_column_245_onward_changed": 0,
+  "outer_feather_mean_rgb_error": 0.217
+}
