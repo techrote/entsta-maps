@@ -1,0 +1,79 @@
+{
+  "source_blob": "98f186056567a72f9c016546bb2d8b7923ba0af4",
+  "source_crop": [
+    86,
+    382,
+    408,
+    454
+  ],
+  "assets": {
+    "donor.png": {
+      "bytes": 1028383,
+      "blob": "5180454c76da5b639766cfab9695d6702415fb66",
+      "size": [
+        1189,
+        1323
+      ],
+      "zero": 1060110,
+      "partial": 512897,
+      "opaque": 40,
+      "bounds_alpha128": [
+        130,
+        243,
+        1120,
+        1284
+      ]
+    },
+    "screen-crop.rgba.png": {
+      "bytes": 103193,
+      "blob": "405934277b46bd81ff3e4a9e686da28792dcbbf0",
+      "size": [
+        408,
+        454
+      ],
+      "zero": 130718,
+      "partial": 3087,
+      "opaque": 51427,
+      "bounds_alpha128": [
+        49,
+        90,
+        380,
+        421
+      ]
+    },
+    "screen-native-frame.rgba.png": {
+      "bytes": 118812,
+      "blob": "a2db37aa270043400671ac051677170e671128b6",
+      "size": [
+        1536,
+        1024
+      ],
+      "zero": 1518350,
+      "partial": 3087,
+      "opaque": 51427,
+      "bounds_alpha128": [
+        135,
+        472,
+        466,
+        803
+      ]
+    },
+    "proof.jpg": {
+      "bytes": 221186,
+      "blob": "4ebea95283ccefa7770c35efaf7f0949a65c9af7",
+      "size": [
+        1632,
+        454
+      ]
+    },
+    "fit.sh": {
+      "bytes": 761,
+      "blob": "f0e1bc8a4db5e839bb49c2f623833c34d07f5c05"
+    }
+  },
+  "clip_gap_witness_crop": [
+    342,
+    152
+  ],
+  "clip_gap_witness_alpha": 0
+}
