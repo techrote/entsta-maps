@@ -1,0 +1,13 @@
+{
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "source_alpha_differences": 0,
+  "donor_alpha_differences_vs_source": 66876,
+  "donor_vs_source_alpha_ge_128_IoU": 0.7103401917231704,
+  "rgb_changed_total": 26614,
+  "rgb_changed_y_at_least_798": 0,
+  "rgb_changed_alpha_lt_16": 0,
+  "left_column_alpha_differences": 0
+}
