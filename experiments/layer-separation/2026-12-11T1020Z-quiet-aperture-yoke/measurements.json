@@ -1,0 +1,104 @@
+{
+  "native_sizes": [
+    [
+      1774,
+      887
+    ],
+    [
+      1774,
+      887
+    ],
+    [
+      1774,
+      887
+    ]
+  ],
+  "native_alpha_thresholds_count_and_half_open_bbox": {
+    "1": [
+      54189,
+      [
+        0,
+        0,
+        1639,
+        859
+      ]
+    ],
+    "16": [
+      49679,
+      [
+        285,
+        603,
+        721,
+        855
+      ]
+    ],
+    "128": [
+      48344,
+      [
+        285,
+        604,
+        721,
+        854
+      ]
+    ],
+    "250": [
+      44166,
+      [
+        288,
+        605,
+        719,
+        853
+      ]
+    ],
+    "255": [
+      294,
+      [
+        289,
+        620,
+        717,
+        853
+      ]
+    ]
+  },
+  "comparison_resampled": false,
+  "registration_regions_on_source_canvas": {
+    "main opening": {
+      "box_half_open": [
+        435,
+        656,
+        578,
+        726
+      ],
+      "zero": 10000,
+      "at_least_250": 0
+    },
+    "between shoes": {
+      "box_half_open": [
+        422,
+        806,
+        585,
+        824
+      ],
+      "zero": 2934,
+      "at_least_250": 0
+    },
+    "centre metal crossbar": {
+      "box_half_open": [
+        423,
+        756,
+        578,
+        769
+      ],
+      "zero": 0,
+      "at_least_250": 2015
+    }
+  },
+  "edit_window_half_open": [
+    260,
+    594,
+    737,
+    887
+  ],
+  "backing_changed_outside_window": 1414690,
+  "backing_MAE_outside_window": 5.435884380904422
+}
