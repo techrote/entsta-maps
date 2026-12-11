@@ -1,0 +1,48 @@
+{
+  "polygon": [
+    [
+      963,
+      249
+    ],
+    [
+      1019,
+      213
+    ],
+    [
+      1098,
+      151
+    ],
+    [
+      1125,
+      152
+    ],
+    [
+      1194,
+      179
+    ],
+    [
+      1170,
+      206
+    ],
+    [
+      1081,
+      276
+    ],
+    [
+      1041,
+      312
+    ],
+    [
+      1002,
+      291
+    ]
+  ],
+  "feather_sigma": 4,
+  "minimum_alpha_both": 240,
+  "origin": "top-left",
+  "raw_pixels_changed_outside_polygon": 96257,
+  "raw_alpha_pixels_changed": 70598,
+  "preview_pixels_changed": 17172,
+  "preview_pixels_changed_outside_polygon": 0,
+  "preview_alpha_pixels_changed": 0
+}
