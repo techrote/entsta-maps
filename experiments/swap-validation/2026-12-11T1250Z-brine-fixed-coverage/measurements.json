@@ -1,0 +1,38 @@
+{
+  "canvas": [
+    1536,
+    1024
+  ],
+  "clip_box": [
+    0,
+    578,
+    340,
+    930
+  ],
+  "alpha_difference_pixels": 0,
+  "rgb_changes": 26614,
+  "protected_rows_rgb_changes": 0,
+  "coverage_drop_max": 0.24804306036139945,
+  "alpha_sample_253_correct": 0.9921568627450981,
+  "alpha_sample_253_stacked": 0.7460630526720492,
+  "matte_test": [
+    {
+      "matte": [
+        19,
+        31,
+        38
+      ],
+      "pixels_differ": 40076,
+      "max_channel_error": 27
+    },
+    {
+      "matte": [
+        224,
+        220,
+        204
+      ],
+      "pixels_differ": 41523,
+      "max_channel_error": 95
+    }
+  ]
+}
