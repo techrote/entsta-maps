@@ -1,0 +1,89 @@
+{
+  "layer_size": [
+    1774,
+    887
+  ],
+  "source_crop": [
+    72,
+    9,
+    377,
+    321
+  ],
+  "donor_size": [
+    1240,
+    1269
+  ],
+  "donor_alpha_bounds": [
+    162,
+    32,
+    1100,
+    1240
+  ],
+  "fit_box": [
+    49,
+    19,
+    242,
+    278
+  ],
+  "alpha_zero": 73822,
+  "alpha_partial": 20585,
+  "alpha_opaque": 753,
+  "transmitting_core_32to224": 1397,
+  "isolated_clear_holes_over_40px": [
+    [
+      1554,
+      [
+        88.16473616473617,
+        182.02574002574002
+      ]
+    ],
+    [
+      230,
+      [
+        162.05652173913043,
+        180.59565217391304
+      ]
+    ],
+    [
+      197,
+      [
+        194.68527918781726,
+        225.23350253807106
+      ]
+    ],
+    [
+      144,
+      [
+        109.60416666666667,
+        240.31944444444446
+      ]
+    ],
+    [
+      135,
+      [
+        110.17777777777778,
+        122.64444444444445
+      ]
+    ]
+  ],
+  "source_hole_witnesses_approx": [
+    [
+      85,
+      195
+    ],
+    [
+      114,
+      127
+    ],
+    [
+      177,
+      196
+    ]
+  ],
+  "nearest_clear_centroid_drift_px": [
+    13.354661241382109,
+    5.794846582402354,
+    21.46162795503061
+  ],
+  "comparison_boundary": "Rightmost overlay on baked source is a diagnostic, not a clean reconstruction."
+}
