@@ -1,0 +1,62 @@
+{
+  "inputs": {
+    "cloth.png": "405934277b46bd81ff3e4a9e686da28792dcbbf0",
+    "repaired.png": "15fa0e88a5c6562da47791dd45896e4e855802fa",
+    "backing-crop.png": "2bc831beb7c629a19f3ea16d42f8b2d81e11469e",
+    "coverage.png": "d6b72c030e6bb3c2c4d0696f727003443583432b"
+  },
+  "crop_size": [
+    408,
+    454
+  ],
+  "scene_origin": [
+    86,
+    382
+  ],
+  "unmasked_changes_outside_allowed": 353,
+  "guarded_changes_outside_allowed": 0,
+  "guarded_CLIP_hole_alpha": 0,
+  "fixed_witness_coords": [
+    [
+      64,
+      94
+    ],
+    [
+      115,
+      121
+    ],
+    [
+      165,
+      142
+    ],
+    [
+      224,
+      158
+    ],
+    [
+      21,
+      157
+    ],
+    [
+      180,
+      354
+    ],
+    [
+      354,
+      55
+    ]
+  ],
+  "unguarded_vs_guarded_changed": 1041,
+  "permitted_pixels": 60439,
+  "guard_removed_opaque_pixels": 1072,
+  "rgb_changed_in_repair": 3485,
+  "alpha_zero": 131072,
+  "alpha_partial": 3805,
+  "alpha_opaque": 50355,
+  "output_blobs": {
+    "mounted.rgba.png": "06e6c7c2bef313d915ea6c7425225c3dff74ce99",
+    "mounted-repaired.rgba.png": "c757542c1157c6c70bedbc0424022a1a7263ed73",
+    "comparison.jpg": "7436b0ef47ec6e06cd48bdbb0bbbe0899b1dd55f",
+    "validate.py": "b637fa0e0dd4436ad50b870073f2136f9b952a97"
+  }
+}
