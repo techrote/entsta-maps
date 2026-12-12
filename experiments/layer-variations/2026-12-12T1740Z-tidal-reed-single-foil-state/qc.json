@@ -1,0 +1,13 @@
+{
+  "origin": [
+    340,
+    771
+  ],
+  "partial_count": 88,
+  "opaque_count": 509,
+  "component_support": 597,
+  "opaque_replay_mae": 0.0,
+  "partial_replay_mae": 38.59090909090909,
+  "max_partial": 135,
+  "outside_changes": 0
+}
