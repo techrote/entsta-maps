@@ -1,0 +1,55 @@
+{
+  "source_crop": [
+    550,
+    0,
+    1195,
+    304
+  ],
+  "output_native": [
+    1827,
+    861
+  ],
+  "alpha_zero": 1267345,
+  "alpha_partial": 305331,
+  "alpha_opaque": 371,
+  "anchors": [
+    {
+      "named_source_crop_xy": [
+        179,
+        136
+      ],
+      "best_shift_dxdy": [
+        1,
+        1
+      ],
+      "match": 0.7445962827788611,
+      "raw_patch_mae": 31.539242843951985
+    },
+    {
+      "named_source_crop_xy": [
+        224,
+        145
+      ],
+      "best_shift_dxdy": [
+        -7,
+        -10
+      ],
+      "match": 0.6036483721497423,
+      "raw_patch_mae": 52.42099192618224
+    },
+    {
+      "named_source_crop_xy": [
+        105,
+        118
+      ],
+      "best_shift_dxdy": [
+        1,
+        1
+      ],
+      "match": 0.7873372826687145,
+      "raw_patch_mae": 42.55709342560554
+    }
+  ],
+  "removed_alpha_support_far_right": 24083,
+  "remaining_far_right_support": 1
+}
