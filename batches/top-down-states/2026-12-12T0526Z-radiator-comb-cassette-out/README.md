@@ -1,0 +1,11 @@
+# Radiator Comb · middle cassette removed
+
+05:26 UTC · [Installed cassette](https://github.com/techrote/entsta-maps/blob/a66781ad270b242b8a452d5c0c7a4cbeeee6cef8/batches/top-down-modules/2026-12-12T0503Z-radiator-comb/radiator-comb.png), native 1774×887 and source blob `4bb63d9185fa83247c08df35834c5c4a1c7b6f49`. Same full source as ImageGen reference. [Untouched alternate output](cassette-out.png) `f1551eb8eeecbb8cce707a3d81e8c92ba2c402fc`, straight RGBA 1774×887 at identical origin. [Same-light matte pair](pair.jpg) `bf41bcffaafd9c4bd7369cfac4b7c090289a1686`.
+
+The middle cassette is absent and two small supports remain. Same two end couplers read at nominal (125,185),(1653,185); both samples remain zero-alpha. Inside central ROI x=[750,1020), y=[304,630), alpha≥16 support fell from 46,047 to 13,677 px; 31,842 previously substantial pixels become genuinely clear. Total alternate 1,044,117 clear/792 opaque. But 19,417 threshold changes and 579,443 RGBA changes occur outside the ROI, including partly transparent edge/material redraw, so **do not replace the complete module in a fixed-view swap**. Native camera/canvas match is not asset registration. Need isolate just cassette/mount support and freeze the original exterior, inspect both mounting pins and backing/same-light edge cleanup. No simulated motion or gameplay claim. Tags: `top-down` `radiator` `detached module` `RGBA` `registration hold`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+An alternate state of this very same orbital radiator comb, from the exact same straight-down 90-degree camera. Preserve the horizontal bronze-and-indigo spine and circular end couplers, left and right outer fin modules and fixed mounting anchors as closely as possible. Make one functional change only: the short central radiator cassette is detached, exposing the two small fixed ivory locating pins underneath its mount. No new tubes or fins, no change in module handedness or useful left/right outlines. Real straight RGBA transparent vacuum everywhere not occupied by material, through the two socket rings and lattice and under the newly removed middle panel. No background matte, stars, shadows, text or checkerboard. Same fixture, no camera shift; this is a clearly different cassette-out maintenance state.
+
+</details>
