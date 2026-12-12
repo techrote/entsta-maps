@@ -1,0 +1,16 @@
+{
+  "foil_fractional_roi_count": 37127,
+  "gantry_opaque_roi_count": 5964,
+  "gantry_delta": [
+    28.592275877487147,
+    0.04532752067963335
+  ],
+  "foil_delta": [
+    24.94555624388361,
+    23.652561927079123
+  ],
+  "alpha_mismatch": [
+    0,
+    0
+  ]
+}
