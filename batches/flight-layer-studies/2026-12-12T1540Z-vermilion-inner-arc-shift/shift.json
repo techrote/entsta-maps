@@ -1,0 +1,15 @@
+{
+  "components": 7,
+  "offset": [
+    8,
+    -4
+  ],
+  "source_support": 913,
+  "destination_support": 913,
+  "destination_background_samples": 621,
+  "destination_background_peak": 62,
+  "changed": 1533,
+  "changed_outside_support": 0,
+  "changed_at_or_below_y153": 0,
+  "nonselected_strip_support_touched": 0
+}

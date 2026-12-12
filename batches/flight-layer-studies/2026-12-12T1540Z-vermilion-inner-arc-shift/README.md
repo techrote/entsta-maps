@@ -1,0 +1,9 @@
+# Vermilion Float · isolate motion to seven inner radiator shards
+
+A one-frame, offline replacement; not a flight obstacle, collision or parallax qualification. [Vermilion Float source](https://github.com/techrote/entsta-maps/commit/23b685ccc676143b322b09ff7924cd4f4cabc85b) `faccfc1989fe4af08f0c288437d0164333ba4808`; [native RGBA strip](https://github.com/techrote/entsta-maps/commit/9c84d379b6abdd552d1e9449d5d8d20cf94ed970) `68908949ab3ee9bbff1aa42785029e97b7fb364d`, 1774×153 at (0,0); [provisional backing](https://github.com/techrote/entsta-maps/commit/74aa98a04471a06e407208dbbc8fd7c67ca22d52) `84ae4e96a26a4ff692fe0059b24fba6886180bf8`.
+
+Exact [transformation](shift.py): select 8-connected alpha islands over ten pixels wholly inside x=650–1123, y=25–148; restore their old support from the pinned backing, composite the subset +8 px right and −4 px up; leave all outer arc islands fixed. Seven islands cover 913 native pixels; 1,533 pixels change, zero unrelated and zero at/below y=153. All flight-plane pixels, the ship and the ore carrier therefore remain exact. No non-selected strip support was touched. The 621 destination-only pixels include values as high as 62 in the original plate, so this is not a certified empty-vacuum motion zone.
+
+[Native 1774×887 result](shifted.png) `e97195c5eed2592f74f9095eacac87bb6abc01dc` · [native crop, before above/after below](comparison.png) `2b94129a5415411685f2e5788d497bb7f8e7459a` · [measurements](shift.json). At thumbnail size the carrier and main arc still read as one composition; the crop reveals a slightly more broken-looking middle sag rather than movement of the whole station. Hold larger travel and continuous motion pending bright-point and edge/fan-out checks on the same islands.
+
+Tags: side-on, orbital-radiator, scenic-only, bounded-transform, offline.
