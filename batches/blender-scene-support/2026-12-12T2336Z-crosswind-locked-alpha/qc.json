@@ -1,0 +1,11 @@
+{
+  "size": [
+    640,
+    400
+  ],
+  "altered": 26659,
+  "alpha_mismatches": 0,
+  "rgb_mae_on_gated": 2.227336899985139,
+  "unguarded_pixels": 26916,
+  "unchanged_outside": true
+}
