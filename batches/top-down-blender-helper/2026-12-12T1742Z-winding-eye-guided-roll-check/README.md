@@ -1,0 +1,7 @@
+# Winding Eye · compound-angle inspection margin
+
+Exact [guided withdrawal and reseat model](https://github.com/techrote/entsta-maps/commit/291fc6f6a0432e40f11f05e0f504326d24877caf), blend Git blob `dd6b25707ae2d4a73486bcbb23db6052cd889b80`; preserve as pin.blend in scratch. Run `blender -b pin.blend -t 6 --python-exit-code 9 --python perturb.py` (4.3.2). Use the actual action on the shaft and two handle meshes, apply a second world X rotation about each pose's world pin origin to their evaluated triangles (no scene saved), optionally add a lateral world Y offset. The moving assembly is still the single authored removable branch. Inspect against 51 fixed mesh/curve surfaces at 0.5-frame intervals.
+
+**Nine cases, 2,169 sampled poses.** Original path clear; additional ±1.5° and ±3° roll clear; +3°/+20mm and −3°/−20mm clear. Both ±8° positive-overlap controls hit in 47 unique samples each, with only original shaft vs surviving anchor eye. These two paired offset examples are not all combinations of signs and cannot be expanded into an independent-axis guarantee. This result supports a subtle staging variation around the pinned 4.5° authored yaw, not physical tolerance, continuous sweep, fabrication or gameplay. Use the existing 4.5° nominal art path first. If adding rolled input in an engine, test a separately exported path, stationary overlap controls, take-up and extreme joint permutations before changing rig defaults. No published parent edit.
+ 
+[Exact corner cases and frame lists](qc.json) · [reproducer](perturb.py).
