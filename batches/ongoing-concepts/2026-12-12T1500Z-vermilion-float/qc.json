@@ -1,0 +1,24 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "mode": "RGB",
+  "ship_bright_bound": [
+    1250,
+    375,
+    1311,
+    388
+  ],
+  "dark_measurement_band": [
+    146,
+    452
+  ],
+  "area_bright_pixels_except_ship": 289,
+  "rows_with_over_5_bright_except_ship": 7,
+  "strict_run_y": [
+    153,
+    454
+  ],
+  "strict_run_remaining_highlights": 14
+}
