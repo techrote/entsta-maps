@@ -1,0 +1,12 @@
+{
+  "hero": {
+    "both_visible": 2850,
+    "limb_visible_under_partial_foreground": 490,
+    "unoccupied_pixels": 222743
+  },
+  "watch": {
+    "both_visible": 0,
+    "limb_visible_under_partial_foreground": 0,
+    "unoccupied_pixels": 262763
+  }
+}
