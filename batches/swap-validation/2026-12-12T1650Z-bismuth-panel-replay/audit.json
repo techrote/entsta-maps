@@ -1,0 +1,50 @@
+{
+  "dims": [
+    1774,
+    887
+  ],
+  "removed_cells": 2580,
+  "outside_gate_changed": 0,
+  "held_exact_witnesses": [
+    [
+      1348,
+      35
+    ],
+    [
+      1405,
+      27
+    ],
+    [
+      1326,
+      126
+    ],
+    [
+      1459,
+      109
+    ]
+  ],
+  "added_cells": 0,
+  "remaining_bright_adjacent": 739,
+  "odd_opaque_remnants_in_only_3px_rim": 509,
+  "edited_world_bbox_xyxy": [
+    1296,
+    35,
+    1395,
+    109
+  ],
+  "all_rig_right_top_remains_frame_truncated": true,
+  "native_replays": [
+    {
+      "inside_selected_max": 3,
+      "inside_selected_mae": 0.02454780361757106,
+      "full_source_mean": 0.0010388479125808634,
+      "in_flight_max": 0
+    },
+    {
+      "inside_selected_max": 0,
+      "inside_selected_mae": 0.0,
+      "full_source_mean": 0.0009985989110738562,
+      "in_flight_max": 0
+    }
+  ]
+}
