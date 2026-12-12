@@ -1,0 +1,7 @@
+# Bismuth Cradle · overhead sail ribs
+
+[Exact 1774×887 plate](https://github.com/techrote/entsta-maps/commit/8fe165f4fbdc0e53958e0c785504286242e2d291) `5e7c9584203b4652350adaa03af449a8e1f222e1`; an independently positioned **990×152 RGBA** far scenic strip at (784,0), bounds x=[784,1774), y=[0,152). [Untouched native pixels' straight-alpha derivative](sail-rib.png) `a4bb8a81a1370bbe698cb766671cc1e871dab7ff`. [Dark thumbnail](full-0.jpg) and [native light crop](crop-1.jpg) show distinct truss, isolated strips, fine rigging and holes. No aircraft, terrain or main flight-space modifications.
+
+Deterministic [trace](trace.py): nine seed islands chosen by connected >34 RGB peak with area >25, locally expand two cells while rejecting peak≤10. Recover straight RGB against a measured dark-vacuum estimate (4,4,5) and map brightness to inferred fractional coverage; opaque source cells match their source color. [QC](qc.json): 12,779 opaque, 14,841 fractional, 122,860 zero; largest enclosed exact-zero openings 5,261 and 1,564 pixels. Replay on the estimated flat backing has .0903 mean RGB-code error in support, but that does not validate color or physical foil opacity across arbitrary backing. Edge support top/right/bottom counts 116/75/18. **Hold independent movement**: get a clean registered source backing and extend the top and right beyond frame; examine the 18 bottom tail pixels before choosing a seam or overscan. No collision, depth inference or runtime admission.
+
+Tags: side-on, torn-sail, far-scenic, native-registered, inferred-alpha.

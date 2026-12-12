@@ -1,0 +1,43 @@
+{
+  "origin": [
+    784,
+    0
+  ],
+  "crop_box": [
+    784,
+    0,
+    1774,
+    152
+  ],
+  "source_size": [
+    1774,
+    887
+  ],
+  "rgb_background": [
+    4.0,
+    4.0,
+    5.0
+  ],
+  "alpha_opaque": 12779,
+  "alpha_partial": 14841,
+  "alpha_zero": 122860,
+  "edge_support": [
+    116,
+    75,
+    18,
+    0
+  ],
+  "holes_alpha0_interior_areas": [
+    5261,
+    1564,
+    1011,
+    897,
+    782,
+    255,
+    239,
+    222
+  ],
+  "component_seed_count": 9,
+  "source_support_mae": 0.09029717028013225,
+  "native_partial_only_mae": 0.16804850368150748
+}
