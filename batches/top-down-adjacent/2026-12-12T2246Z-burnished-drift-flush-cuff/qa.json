@@ -1,0 +1,22 @@
+{
+  "replacement_rect_east_xyxy": [
+    0,
+    409,
+    36,
+    437
+  ],
+  "pixels_changed": 931,
+  "east_a64_original_left24": 509,
+  "east_a64_after_left24": 0,
+  "west_anchor_overlap_a64": 310,
+  "east_anchor_overlap_a64": 733,
+  "east_anchor_connected_to_west_through_cuff_a64": 733,
+  "empty_aperture_full_strip_xyxy": [
+    1750,
+    510,
+    1798,
+    609
+  ],
+  "changed_outside_replacement": 0,
+  "parent_files_changed": 0
+}
