@@ -1,0 +1,88 @@
+{
+  "id": "porcelain-weft-study",
+  "tileSize": [
+    1774,
+    887
+  ],
+  "tiles": [
+    {
+      "id": "weft",
+      "grid": [
+        0,
+        0
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "commit": "661e46beb52af1a8b39f64b3813b49a1d334720c",
+      "repoPath": "batches/ongoing-concepts/2026-12-12T0500Z-porcelain-weft/the-porcelain-weft.png"
+    },
+    {
+      "id": "weft-east",
+      "grid": [
+        1,
+        0
+      ],
+      "origin": [
+        1774,
+        0
+      ],
+      "path": "porcelain-east.png"
+    }
+  ],
+  "links": [
+    {
+      "from": "weft",
+      "direction": "east",
+      "to": "weft-east",
+      "visualClearY": [
+        340,
+        500
+      ],
+      "review": "hold"
+    }
+  ],
+  "previewRoute": [
+    [
+      0,
+      426
+    ],
+    [
+      130,
+      425
+    ],
+    [
+      230,
+      425
+    ],
+    [
+      1774,
+      415
+    ],
+    [
+      2204,
+      420
+    ],
+    [
+      2424,
+      390
+    ],
+    [
+      2624,
+      320
+    ],
+    [
+      2764,
+      200
+    ],
+    [
+      3174,
+      169
+    ],
+    [
+      3547,
+      169
+    ]
+  ]
+}
