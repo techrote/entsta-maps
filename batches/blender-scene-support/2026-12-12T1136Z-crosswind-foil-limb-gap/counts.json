@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "size": [
+      728,
+      442
+    ],
+    "foil_bbox_alpha_gt16": [
+      181,
+      24,
+      635,
+      307
+    ],
+    "alpha_zero": 286519,
+    "alpha_1_to_254": 35257,
+    "alpha_255": 0,
+    "foil_support_over_limb": 0,
+    "partial_foil_alpha_17_to_254_over_limb": 0,
+    "limb_support": 48414,
+    "median_foil_alpha_on_overlap": null,
+    "closest_support_px": 72.0,
+    "closest_foil_pixel_xy": [
+      632,
+      234
+    ]
+  },
+  "watch": {
+    "size": [
+      728,
+      442
+    ],
+    "foil_bbox_alpha_gt16": [
+      150,
+      35,
+      610,
+      298
+    ],
+    "alpha_zero": 297740,
+    "alpha_1_to_254": 24036,
+    "alpha_255": 0,
+    "foil_support_over_limb": 0,
+    "partial_foil_alpha_17_to_254_over_limb": 0,
+    "limb_support": 19266,
+    "median_foil_alpha_on_overlap": null,
+    "closest_support_px": 192.59,
+    "closest_foil_pixel_xy": [
+      297,
+      297
+    ]
+  }
+}
