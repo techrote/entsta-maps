@@ -1,0 +1,26 @@
+{
+  "native": [
+    2172,
+    724
+  ],
+  "removed": 23411,
+  "opaque_removed": 11,
+  "partial_removed": 23400,
+  "foil_origin": [
+    1210,
+    485
+  ],
+  "fixed_anchor_centres": [
+    [
+      1280,
+      531
+    ],
+    [
+      1762,
+      532
+    ]
+  ],
+  "exact_fixed_witness_patches": 242,
+  "exact_rgba_replay": true,
+  "changed_outer_background": 0
+}
