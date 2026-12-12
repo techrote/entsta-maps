@@ -1,0 +1,180 @@
+{
+  "size": [
+    1350,
+    675
+  ],
+  "concept_size": [
+    1774,
+    887
+  ],
+  "alpha_threshold": 40,
+  "roi_xyxy_half_open": [
+    970,
+    314,
+    1285,
+    435
+  ],
+  "plates": {
+    "concept": {
+      "tail_support_bounds_inclusive": [
+        970,
+        328,
+        1268,
+        415
+      ],
+      "bands": [
+        {
+          "x": [
+            1000,
+            1050
+          ],
+          "sampled_pixels": 2622,
+          "y_inclusive": [
+            338,
+            393
+          ],
+          "median_covered_y_pixels_per_column": 53.5
+        },
+        {
+          "x": [
+            1075,
+            1125
+          ],
+          "sampled_pixels": 2428,
+          "y_inclusive": [
+            342,
+            391
+          ],
+          "median_covered_y_pixels_per_column": 49.0
+        },
+        {
+          "x": [
+            1150,
+            1190
+          ],
+          "sampled_pixels": 2363,
+          "y_inclusive": [
+            336,
+            401
+          ],
+          "median_covered_y_pixels_per_column": 58.5
+        },
+        {
+          "x": [
+            1190,
+            1220
+          ],
+          "sampled_pixels": 1980,
+          "y_inclusive": [
+            332,
+            415
+          ],
+          "median_covered_y_pixels_per_column": 66.5
+        },
+        {
+          "x": [
+            1220,
+            1250
+          ],
+          "sampled_pixels": 825,
+          "y_inclusive": [
+            328,
+            411
+          ],
+          "median_covered_y_pixels_per_column": 23.0
+        },
+        {
+          "x": [
+            1250,
+            1285
+          ],
+          "sampled_pixels": 293,
+          "y_inclusive": [
+            331,
+            354
+          ],
+          "median_covered_y_pixels_per_column": 5.0
+        }
+      ]
+    },
+    "model": {
+      "tail_support_bounds_inclusive": [
+        970,
+        333,
+        1245,
+        400
+      ],
+      "bands": [
+        {
+          "x": [
+            1000,
+            1050
+          ],
+          "sampled_pixels": 1779,
+          "y_inclusive": [
+            343,
+            394
+          ],
+          "median_covered_y_pixels_per_column": 36.5
+        },
+        {
+          "x": [
+            1075,
+            1125
+          ],
+          "sampled_pixels": 1484,
+          "y_inclusive": [
+            346,
+            391
+          ],
+          "median_covered_y_pixels_per_column": 30.0
+        },
+        {
+          "x": [
+            1150,
+            1190
+          ],
+          "sampled_pixels": 1743,
+          "y_inclusive": [
+            343,
+            394
+          ],
+          "median_covered_y_pixels_per_column": 48.0
+        },
+        {
+          "x": [
+            1190,
+            1220
+          ],
+          "sampled_pixels": 463,
+          "y_inclusive": [
+            339,
+            393
+          ],
+          "median_covered_y_pixels_per_column": 14.0
+        },
+        {
+          "x": [
+            1220,
+            1250
+          ],
+          "sampled_pixels": 500,
+          "y_inclusive": [
+            333,
+            400
+          ],
+          "median_covered_y_pixels_per_column": 18.0
+        },
+        {
+          "x": [
+            1250,
+            1285
+          ],
+          "sampled_pixels": 0,
+          "y_inclusive": null,
+          "median_covered_y_pixels_per_column": 0.0
+        }
+      ]
+    }
+  }
+}
