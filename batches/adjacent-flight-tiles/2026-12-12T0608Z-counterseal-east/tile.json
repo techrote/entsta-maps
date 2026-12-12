@@ -1,0 +1,33 @@
+{
+  "world": "last-counterseal",
+  "native": [
+    1774,
+    887
+  ],
+  "tiles": [
+    {
+      "id": "counterseal-west",
+      "grid": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "counterseal-towworks-east",
+      "grid": [
+        1,
+        0
+      ],
+      "pixelOrigin": [
+        1774,
+        0
+      ],
+      "west": "counterseal-west"
+    }
+  ],
+  "sharedDarkYHalfOpen": [
+    248,
+    589
+  ],
+  "status": "hold: repeated entry motifs and upper anchor mismatch"
+}

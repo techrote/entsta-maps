@@ -1,0 +1,15 @@
+# The Last Counterseal · east towworks
+
+[Unmodified 1774×887 RGB tile](counterseal-east.png) · [Join thumbnail and source-scale seam crop](join.jpg) · [Draft adjacency manifest](tile.json) · [QA transform](compare.py).
+
+[Parent plate](https://github.com/techrote/entsta-maps/blob/b3af82fe4093784cadf90b06c9a154b5849a1705/batches/ongoing-concepts/2026-12-12T0600Z-last-counterseal/last-counterseal.png), native 1774×887, blob `132992108f9da40f79e4ec3c09d561fe75c91974`, kept unchanged. Reference input exact crop (1454,0)–(1774,887), blob `d2d15edd64ae2c0411c3ed24a4108846c4bb7dcd`. Intended east neighbor at x=1774, y=0, neither tile rescaled. Keep the upper perforated blue frame, plain dark flight band, lower porcelain rim and brass contact cues; sequester distant structural silhouette into a later scenic layer. No new horizon.
+
+**HOLD for actual join.** The two 16-pixel edge strips share an uninterrupted 341 px dark band (y=[248,589), max RGB≤22), visually clear at thumbnail and near seam, but two native structure witnesses differ: strongest upper strip gradient y=213→245, lower band y=763→764. ImageGen copied the context silhouette into the start of the new tile (porcelain disc and reel appear twice). The lower matched y alone does not qualify a join. The far-right narrow tow frame is a useful unique composition. Next remove repeated entry motifs by fitting a narrow locally authored connector between the preserved edge and the new tile body, then recheck both anchors, renderer layer registration and real actor clearance separately.
+
+Tile blob `fd1e878a0991462bdfcdfd4d7a6ac85f3efb5448`, comparison `55801037600ac116dd0c7cf67ec95ea842bc2472`. Tags: side-on, tiling draft, counterseal, tow frame, clear aperture, duplication hold. No collision or runtime claim.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Make only a NEW eastern adjacent 2:1 landscape tile attached to the RIGHT edge of the supplied very narrow native vertical boundary crop. Do not repeat that crop; it is the western tile's right edge. Strict orthographic side elevation, no vanishing point. At the new tile's extreme left edge continue the clipped upper dark blue perforated frame from top to approximately y=28%, central dark navy vacuum y=32–60%, and at y=78–90% continue the bronze structure and porcelain footing line from the reference. Maintain matching relative heights, scale, black-indigo air and warm facing side near the seam, continuing the railing at 86%, ledge top at 91% if visible. Do not add a seam wall. After the first fifth, grow a distinct elongated exposed counterseal tow frame and a smaller ruined dark porcelain tension plate above, while below add alternating reel stages and a cut fossil-blue pressure truss. Preserve full-width unobstructed vacuum band y=32–60% even all the way to the new east edge. Not an interior, no ships, no foreground through the central band, text or signage. Same oxidized copper rim, chipped white cobalt ceramics, sparse dark distant silhouettes and subtle warm lamplight on contact edges. Native wide framing, deliberately different silhouette away from the join.
+
+</details>
