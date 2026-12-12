@@ -1,0 +1,43 @@
+{
+  "crop_origin": [
+    760,
+    40
+  ],
+  "crop_size": [
+    500,
+    357
+  ],
+  "off_rgb_modified": 84789,
+  "on_rgb_modified_from_off": 85995,
+  "same_flight_band_pixels": 211106,
+  "changed_outside_authorized_support": 0,
+  "full_alpha_zero": 1487383,
+  "mostly_opaque": 83783,
+  "parallax_witness": [
+    {
+      "x_shift_px": 0,
+      "bright_uncovered_pixels": 615,
+      "uncovered_original_layer_footprint": 0
+    },
+    {
+      "x_shift_px": 5,
+      "bright_uncovered_pixels": 682,
+      "uncovered_original_layer_footprint": 1663
+    },
+    {
+      "x_shift_px": 10,
+      "bright_uncovered_pixels": 689,
+      "uncovered_original_layer_footprint": 3306
+    },
+    {
+      "x_shift_px": -5,
+      "bright_uncovered_pixels": 1130,
+      "uncovered_original_layer_footprint": 1663
+    },
+    {
+      "x_shift_px": -10,
+      "bright_uncovered_pixels": 1124,
+      "uncovered_original_layer_footprint": 3306
+    }
+  ]
+}
