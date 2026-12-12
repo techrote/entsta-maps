@@ -1,0 +1,193 @@
+{
+  "width": 1672,
+  "height": 941,
+  "native_registration_xy": [
+    1672,
+    0
+  ],
+  "near_alpha_cutoff": 24,
+  "safety_distance": 4,
+  "allowed_y": [
+    790,
+    900
+  ],
+  "baseline": {
+    "radius": 4,
+    "source_dist": 86.31338250816034,
+    "destination_dist": 4.242640687119285
+  },
+  "threshold_trials": [
+    {
+      "max_alpha": 1,
+      "removed": 733,
+      "radius": 44,
+      "source_dist": 86.31338250816034,
+      "destination_dist": 44.01136216933077
+    },
+    {
+      "max_alpha": 2,
+      "removed": 733,
+      "radius": 44,
+      "source_dist": 86.31338250816034,
+      "destination_dist": 44.01136216933077
+    },
+    {
+      "max_alpha": 4,
+      "removed": 733,
+      "radius": 44,
+      "source_dist": 86.31338250816034,
+      "destination_dist": 44.01136216933077
+    },
+    {
+      "max_alpha": 8,
+      "removed": 733,
+      "radius": 44,
+      "source_dist": 86.31338250816034,
+      "destination_dist": 44.01136216933077
+    },
+    {
+      "max_alpha": 16,
+      "removed": 733,
+      "radius": 44,
+      "source_dist": 86.31338250816034,
+      "destination_dist": 44.01136216933077
+    },
+    {
+      "max_alpha": 23,
+      "removed": 733,
+      "radius": 44,
+      "source_dist": 86.31338250816034,
+      "destination_dist": 44.01136216933077
+    }
+  ],
+  "chosen": {
+    "max_alpha": 1,
+    "removed": 733,
+    "radius": 44,
+    "source_dist": 86.31338250816034,
+    "destination_dist": 44.01136216933077
+  },
+  "exact_other_pixels": true,
+  "strict_seam_spans": [
+    [
+      0,
+      46
+    ],
+    [
+      47,
+      48
+    ],
+    [
+      49,
+      72
+    ],
+    [
+      73,
+      117
+    ],
+    [
+      118,
+      121
+    ],
+    [
+      122,
+      127
+    ],
+    [
+      129,
+      161
+    ],
+    [
+      172,
+      179
+    ],
+    [
+      183,
+      184
+    ],
+    [
+      187,
+      194
+    ],
+    [
+      399,
+      405
+    ],
+    [
+      406,
+      409
+    ],
+    [
+      414,
+      415
+    ],
+    [
+      416,
+      417
+    ],
+    [
+      418,
+      419
+    ],
+    [
+      438,
+      442
+    ],
+    [
+      444,
+      445
+    ],
+    [
+      456,
+      457
+    ],
+    [
+      458,
+      459
+    ],
+    [
+      460,
+      461
+    ],
+    [
+      462,
+      463
+    ],
+    [
+      471,
+      502
+    ],
+    [
+      505,
+      506
+    ],
+    [
+      507,
+      510
+    ],
+    [
+      511,
+      538
+    ],
+    [
+      540,
+      745
+    ],
+    [
+      746,
+      748
+    ],
+    [
+      752,
+      753
+    ],
+    [
+      761,
+      788
+    ],
+    [
+      789,
+      941
+    ]
+  ]
+}
