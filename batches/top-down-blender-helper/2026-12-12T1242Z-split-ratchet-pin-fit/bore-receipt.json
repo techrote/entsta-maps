@@ -1,0 +1,144 @@
+[
+  {
+    "socket": 0,
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "origin_m": [
+      5.170000076293945,
+      2.880000114440918,
+      0.17000000178813934
+    ],
+    "ring_rays": [
+      {
+        "radius_m": 0,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.025,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.04,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.06,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.075,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.085,
+        "hit_samples": 2,
+        "hit_objects": [
+          "Fork 0 outer taper rail",
+          "Fork 0 outer taper rail.001"
+        ]
+      },
+      {
+        "radius_m": 0.09,
+        "hit_samples": 6,
+        "hit_objects": [
+          "Fork 0 outer taper rail",
+          "Fork 0 outer taper rail.001"
+        ]
+      },
+      {
+        "radius_m": 0.1,
+        "hit_samples": 72,
+        "hit_objects": [
+          "Bolt-through eyelet 0",
+          "Fork 0 outer taper rail",
+          "Fork 0 outer taper rail.001"
+        ]
+      },
+      {
+        "radius_m": 0.12,
+        "hit_samples": 72,
+        "hit_objects": [
+          "Bolt-through eyelet 0",
+          "Fork 0 outer taper rail",
+          "Fork 0 outer taper rail.001"
+        ]
+      }
+    ]
+  },
+  {
+    "socket": 1,
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "origin_m": [
+      5.150000095367432,
+      -1.4700000286102295,
+      -0.11999999731779099
+    ],
+    "ring_rays": [
+      {
+        "radius_m": 0,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.025,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.04,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.06,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.075,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.085,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.09,
+        "hit_samples": 0,
+        "hit_objects": []
+      },
+      {
+        "radius_m": 0.1,
+        "hit_samples": 72,
+        "hit_objects": [
+          "Bolt-through eyelet 1",
+          "Fork 1 outer taper rail",
+          "Fork 1 outer taper rail.001"
+        ]
+      },
+      {
+        "radius_m": 0.12,
+        "hit_samples": 72,
+        "hit_objects": [
+          "Bolt-through eyelet 1",
+          "Fork 1 outer taper rail",
+          "Fork 1 outer taper rail.001"
+        ]
+      }
+    ]
+  }
+]
