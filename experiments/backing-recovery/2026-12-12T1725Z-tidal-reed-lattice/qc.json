@@ -1,0 +1,77 @@
+{
+  "fit_witnesses": [
+    {
+      "anchor": [
+        86,
+        49
+      ],
+      "dx": 0,
+      "dy": 0,
+      "quality": 0.9213
+    },
+    {
+      "anchor": [
+        308,
+        70
+      ],
+      "dx": 0,
+      "dy": -1,
+      "quality": 0.7786
+    },
+    {
+      "anchor": [
+        326,
+        93
+      ],
+      "dx": 1,
+      "dy": -1,
+      "quality": 0.9282
+    },
+    {
+      "anchor": [
+        339,
+        56
+      ],
+      "dx": 0,
+      "dy": 0,
+      "quality": 0.9423
+    },
+    {
+      "anchor": [
+        85,
+        99
+      ],
+      "dx": -8,
+      "dy": 15,
+      "quality": 0.694
+    }
+  ],
+  "offset_applied_px": [
+    0,
+    0
+  ],
+  "source_crop": [
+    [
+      255,
+      706
+    ],
+    [
+      380,
+      180
+    ]
+  ],
+  "donor_native": [
+    1821,
+    864
+  ],
+  "native_gate_origin": [
+    340,
+    771
+  ],
+  "native_gate_size": [
+    190,
+    65
+  ],
+  "changed_pixels": 6842,
+  "outside_support_changes": 0
+}
