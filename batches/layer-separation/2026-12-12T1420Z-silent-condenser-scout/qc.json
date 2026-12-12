@@ -1,0 +1,26 @@
+{
+  "origin": [
+    1320,
+    420
+  ],
+  "dimensions": [
+    110,
+    46
+  ],
+  "body_reference_px": [
+    1375,
+    444
+  ],
+  "plume_seam_x": 1389,
+  "nonzero": 1236,
+  "opaque": 733,
+  "partial": 503,
+  "replay_mae_mask": 0.0,
+  "opaque_exact": true,
+  "coverage_box": [
+    14,
+    12,
+    101,
+    34
+  ]
+}
