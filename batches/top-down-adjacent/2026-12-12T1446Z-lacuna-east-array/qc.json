@@ -1,0 +1,85 @@
+{
+  "grid": [
+    1,
+    0
+  ],
+  "east_origin": [
+    1774,
+    0
+  ],
+  "size": [
+    1774,
+    887
+  ],
+  "zero": 1012030,
+  "partial": 561195,
+  "opaque": 313,
+  "run_24_guards": [
+    [
+      0,
+      23
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      26,
+      122
+    ],
+    [
+      123,
+      124
+    ],
+    [
+      125,
+      126
+    ],
+    [
+      127,
+      170
+    ],
+    [
+      171,
+      172
+    ],
+    [
+      173,
+      229
+    ],
+    [
+      327,
+      417
+    ],
+    [
+      855,
+      886
+    ]
+  ],
+  "witnesses": [
+    {
+      "part": "boom",
+      "west_support_rows": 34,
+      "east_support_rows": 0,
+      "joint_support_rows": 0,
+      "west_alpha_centroid": 272.5172244697805,
+      "east_alpha_centroid": null
+    },
+    {
+      "part": "upper foil",
+      "west_support_rows": 40,
+      "east_support_rows": 3,
+      "joint_support_rows": 0,
+      "west_alpha_centroid": 551.1857411649214,
+      "east_alpha_centroid": 535.0114220445458
+    },
+    {
+      "part": "lower foil",
+      "west_support_rows": 70,
+      "east_support_rows": 0,
+      "joint_support_rows": 0,
+      "west_alpha_centroid": 705.3386692048109,
+      "east_alpha_centroid": 717.4695652173913
+    }
+  ]
+}
