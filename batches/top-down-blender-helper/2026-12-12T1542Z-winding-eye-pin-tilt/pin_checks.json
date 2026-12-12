@@ -1,0 +1,589 @@
+{
+  "sampling_m": 0.005,
+  "moving_object": "Captive eye pin (optional)",
+  "fixed_count": 51,
+  "runs": [
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": -0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": 0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": -0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": 0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": -0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": 0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": -0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": 0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": -0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": 0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": -0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": 0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": -0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 0,
+      "offset_m": 0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": -0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 0,
+      "offset_m": 0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -2,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 2,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -2,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 2,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -2,
+      "offset_m": -0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 2,
+      "offset_m": 0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -2,
+      "offset_m": -0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 2,
+      "offset_m": 0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -2,
+      "offset_m": -0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 2,
+      "offset_m": 0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -2,
+      "offset_m": -0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 2,
+      "offset_m": 0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -2,
+      "offset_m": -0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 2,
+      "offset_m": 0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -2,
+      "offset_m": -0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 2,
+      "offset_m": 0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -2,
+      "offset_m": -0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 2,
+      "offset_m": 0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -2,
+      "offset_m": -0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 2,
+      "offset_m": 0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "offset_m": 0,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "offset_m": -0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "offset_m": 0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "offset_m": -0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "offset_m": 0.01,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "offset_m": -0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "offset_m": 0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "offset_m": -0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "offset_m": 0.02,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "offset_m": -0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "offset_m": 0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "offset_m": -0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "offset_m": 0.03,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -5,
+      "offset_m": -0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": 5,
+      "offset_m": 0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -5,
+      "offset_m": -0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 5,
+      "offset_m": 0.04,
+      "overlaps": {}
+    },
+    {
+      "axis": "X",
+      "angle_deg": -8,
+      "offset_m": 0,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": 8,
+      "offset_m": 0,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -8,
+      "offset_m": 0,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 8,
+      "offset_m": 0,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": -8,
+      "offset_m": -0.01,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": 8,
+      "offset_m": 0.01,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -8,
+      "offset_m": -0.01,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 8,
+      "offset_m": 0.01,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": -8,
+      "offset_m": -0.02,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": 8,
+      "offset_m": 0.02,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -8,
+      "offset_m": -0.02,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 8,
+      "offset_m": 0.02,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": -8,
+      "offset_m": -0.03,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": 8,
+      "offset_m": 0.03,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -8,
+      "offset_m": -0.03,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 8,
+      "offset_m": 0.03,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 2,
+          "first_m": 0.0,
+          "last_m": 0.005
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": -8,
+      "offset_m": -0.04,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 130,
+          "first_m": 0.0,
+          "last_m": 0.645
+        }
+      }
+    },
+    {
+      "axis": "X",
+      "angle_deg": 8,
+      "offset_m": 0.04,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 130,
+          "first_m": 0.0,
+          "last_m": 0.645
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": -8,
+      "offset_m": -0.04,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 8,
+          "first_m": 0.0,
+          "last_m": 0.035
+        }
+      }
+    },
+    {
+      "axis": "Y",
+      "angle_deg": 8,
+      "offset_m": 0.04,
+      "overlaps": {
+        "Separate surviving anchor eye": {
+          "count": 8,
+          "first_m": 0.0,
+          "last_m": 0.035
+        }
+      }
+    }
+  ]
+}
