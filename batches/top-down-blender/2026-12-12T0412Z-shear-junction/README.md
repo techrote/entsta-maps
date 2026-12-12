@@ -1,0 +1,14 @@
+# Shear Junction · editable Blender model
+
+04:12 UTC · First modeled version of the [transparent overhead study](https://github.com/techrote/entsta-maps/blob/637c85e24f377eb522f4c9b6004a3ad082efe7d3/batches/top-down-modules/2026-12-12T0403Z-shear-junction/junction.png) (1536×1024, Git blob `17c28a3676294b37153b5337766fbdff54b50ec7`). This is an interpretation of a generated view: thickness, underside gussets, bolt pattern, actual hole profiles and the cable path in depth were authored, not inferred as fact.
+
+- [Editable .blend](shear-junction.blend) (`1e325219bcd0334d95b2589232d86dc4e8f3ab6b`).
+- [1536×1024 transparent nadir](nadir.png) (`db38fbfa39f67c883e2e3b2a60c52c1b048bf7b1`).
+- [1536×1024 three-quarter inspection](inspection.png) (`8b9a6f88a3bbe9095e38a208edef20398fe7f84f`).
+- [Deterministic modeling and render script](model.py) (blob `612c4165ea01eb3e6157deae489ad0313193fca4`).
+
+Two open ribbed socket collars, stepped under-ring tracks, 12 captive fasteners per collar, ceramic isolators, underside gussets, a broken branch and raised tension cables are independently editable. The lightly warped triangulated foil has two actual apertures, irregular edges and finite sheet thickness. Brightness variation, metal color, wear and bump are procedural Blender materials, no bitmap planes or linked files. In the first polish pass the dock braces intruded into both socket mouths; they now end at the collar perimeter. The foil was also de-regularized and the square-bay corner braces connected to both structural chords.
+
+**Registration and export:** 100 source px/m for a convenient relative scale, not canonical size. Origin at source (669,391); +X right on plate, +Y up, +Z above its nominal chord plane. The three named empties project to (94,392), (1451,390), and (669,391) in the saved nadir camera (matched to the approximate source witnesses, not a subpixel fit of all edges). Both sockets, centre bay, empty right bay and the two tested torn foil points show actual zero alpha. In top view the near chord reads a little more orderly than the donor; the far mast and torn-leg silhouette are approximate. Both light and dark backgrounds reviewed. The film-transparent native nadir includes 1,390,098 clear pixels and 150,198 completely opaque pixels. Native Blender 4.3.2 reopened headless; 200 objects, 185 meshes, 7 curves, 6 materials and no external images. Reproduce: `blender -b -t 6 --python model.py -- /tmp/shear-junction`. GLB intentionally deferred: the unbaked procedural texture graph would not carry faithfully. Not a game performance, optical transmission or metric mechanical qualification.
+
+**Next polish:** differentiate underside materials and work in wear around each mating track. If a game/export pass is desired, bake reusable materials and validate a GLB against these two source views rather than silently dropping wear.
