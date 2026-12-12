@@ -1,0 +1,11 @@
+# Salt Meridian · lower chain vacuum patch
+
+[Original 1774×887 plate](https://github.com/techrote/entsta-maps/blob/33c1ffdb716211501900762dec5fd87f9b26e306/batches/ongoing-concepts/2026-12-12T0400Z-salt-meridian/the-salt-meridian.png) `f5c617e8eb99a53f02f60556a54ca98053139a0f`; first composite [native backing](https://github.com/techrote/entsta-maps/blob/158a72bef2912c6c2077353989ef59efdf613578/experiments/backing-recovery/2026-12-12T0425Z-salt-frost-vacuum/frost-reveal.rgba.png) `e4c4d47c072d9f5bc01aa9d5179b309976e9e5ef` at (916,425), then take the 280×174 crop at (830,500) and save as root.png. ImageGen exact input crop `b7c42679679f09067e1319ff581ca5c1026a76a8`. Independent from the [upper-contact cleanup](https://github.com/techrote/entsta-maps/tree/84c6f6ce7331f06308d9725cc470278e0dbfe921/experiments/backing-recovery/2026-12-12T0525Z-salt-chain-contact).
+
+[Original donor](donor.png) `0b994ee52c463af585f935c91059ef0132656308` (1591×989 native); [local RGBA patch](lower-vacuum.rgba.png) `e05d8fcc34339fbc8a9c5b6d7c85403d7ac11855` at same source crop origin; [2× proof](compare.jpg) `308374ef6420e40d64394b42646f004f9d729fd4`. [Transform](patch.py) samples only empty donor rows and matches black field with RGB offset (+3,+4,+2). Conservative hand mask above the lower link line with right-edge fade. Changes 2,756 of 3,288 supported pixels; zero beyond mask. Selected >40 RGB flecks reduced 286→112 whilst fixed links are left out of support. Faint near-root and far-right frost and backing overscan remain **HOLD**. This patch is not the fully off state. Next evaluate patch set together with exact hardware matte before a combined recheck. No runtime/parallax/physical vegetation or collision claim.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Restore the original empty black-violet vacuum just in the thin band of airborne frost over and immediately beside the right-hand half of the copper chain. Match pure existing background, no stars, no new glow, no text. Do not erase the warm chain, left anchor, lower metal panel, or their horizon and silhouettes. Same framing. This is only a plain backing color donor; preserve exact chain silhouette and leave the lower half alone.
+
+</details>
