@@ -1,0 +1,10 @@
+{
+  "before": {
+    "radius": 14,
+    "exact_clear": 634634
+  },
+  "after": {
+    "radius": 36,
+    "exact_clear": 634749
+  }
+}

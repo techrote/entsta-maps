@@ -1,0 +1,5 @@
+PASS 108 objects, linked stage open, far layer restored
+Blender 4.3.2
+Read blend: "/tmp/cross0806/crosswind-open-gantry.blend"
+
+Blender quit
