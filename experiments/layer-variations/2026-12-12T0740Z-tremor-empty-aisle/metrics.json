@@ -1,0 +1,14 @@
+{
+  "donor_dimensions": [
+    2170,
+    725
+  ],
+  "origin": [
+    285,
+    400
+  ],
+  "support": 49078,
+  "changed": 47774,
+  "protected_rail_pixels": 8376,
+  "changed_outside_support": 0
+}
