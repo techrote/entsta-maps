@@ -1,0 +1,17 @@
+# Vesper Spindle · east Winding Shoes
+
+Outdoor overhead pair study, not a side-on gameplay map, continuous prop seam, or collision-qualified tile. West is [Vesper Spindle](https://github.com/techrote/entsta-maps/commit/a135b33fbb7d36b34c9756cc5f427d141c031bd8), native 1774×887 RGBA, [pinned image](https://github.com/techrote/entsta-maps/blob/a135b33fbb7d36b34c9756cc5f427d141c031bd8/batches/top-down-concepts/2026-12-12T1230Z-vesper-spindle/vesper-spindle.png). ImageGen got only its exact right 360 px crop, from x=1414 at y=0. Keep east's native 1774×887 at integer origin (1774,0) with no blend/overlap.
+
+**Vacuum seam works as a visual study:** y=[387,686) is 299 consecutive all-alpha-zero rows across the 80 px seam strip. With open alpha ≤16 and >8 px clearance, the west pocket (1040,350), seam (1774,460) and east exit (3547,460) share a four-connected component. It is intentionally a vacuum crossing, not a claim that metal carries across the boundary. The upper-west spar witness reaches x=1757; the east receiver witness starts x=1866, a 109 px horizontal separation. Do not join these as one structural object. The lower field starts farther within the east tile and leaves the seam independent.
+
+**Overlay HOLD:** east has 734 fully opaque pixels, but zero in the 149,853 px eroded high-alpha core. Keep the palette and actual clear opening studies, not a claim of opaque rigid rails; next make a source-registered solid-metal matte while preserving foil translucency. Review pair on [dark](dark.jpg) and [light](light.jpg). [Native east](east.png), [tests](seam.json) and [reproduce](seam.py). Tags: overhead, adjacent, orbital-salvage, winding-shoes, vacuum-seam, opacity-hold.
+
+Exact ImageGen prompt, transparent background on:
+
+> Generate only a new east-hand adjacent tile, do not redraw the source tile. True overhead 90-degree orthographic 2:1 wide modular orbital salvage artwork, vacuum must be transparent RGBA. Attached image is the narrow RIGHT EDGE of neighbor Vesper Spindle, and becomes the border to your LEFT; its upper horizontal corroded spar ends near top of edge, and all of its right border from 18% height to 95% height is open vacuum. On your tile, start a small, matching orphan receiver in the top-left at about y=5-9% and x=1-12%, not continuous metal on the edge; below it leave the first 12% width genuinely empty until at least 90% height. Keep a generous OPEN central horizontal passage entering left at y=44-64% and exiting right aligned at y=44-64%; keep whole channel unobstructed, no tiny debris or ships in it. New structures only above y=40% or below y=68%, with the majority of modeled object extent right of x=25%. Distinct degraded winding-shoe field: open struts, an almost empty broad broken foil-frame and small isolated winding drums with delicate teal-lilac torn holographic foil, metal spar should be fully opaque, foil may have smooth partial translucency. Crisp true-alpha zeros outside and through holes; no shadows or dark matte on vacuum, no checkerboard, buildings, room, labels, signage, text, horizon, stars or oblique viewpoint. Do not replicate neighbor's ripped fan or crop it into the new tile. Coherent same scale and material wear.
+
+- `east.png`: `ec225df6223d105c70cc19d8743d1a9678ea7a13`
+- `dark.jpg`: `440ffdd4172213e4f8800032b20d07da9312dbcb`
+- `light.jpg`: `1418ea11008f6fd72c1570324c2921286b27bcd0`
+- `seam.py`: `25732c1c98dc118349e58c46671d2da8ca407b76`
+- `seam.json`: `362964b1c2563c7440693641d6c8479b2161b63f`
