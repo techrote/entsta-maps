@@ -1,0 +1,7 @@
+# Bismuth Cradle · first bounded clean backing
+
+Exact [native source](https://github.com/techrote/entsta-maps/commit/8fe165f4fbdc0e53958e0c785504286242e2d291) `5e7c9584203b4652350adaa03af449a8e1f222e1` and [990×152 sail strip](https://github.com/techrote/entsta-maps/commit/60fce0a14bcc44046fe4337bb679976852647184) `a4bb8a81a1370bbe698cb766671cc1e871dab7ff` positioned at (784,0). Retain parent framing. For each row use the median RGB of unaffected vacuum x=[64,740), fill **only** the 27,620 alpha-supported cells; 0 changes out of gate. The donor estimate ranges from (3,3,5) to (4,4,6). [Full 1774×887 RGB backing](backing.png) `dea4877bc9c2fb639ef85a1d92ad3dbf9167a4d4`.
+
+[Source / off / registered replay](gate-preview.jpg): the main cast-off foil disappears, but several thin wires or flecks remain; the rim has 26 pixels above 45 peak intensity (maximum 187) in the 3-pixel non-gate ring. Using the untouched cutout, registered replay error is only **.059** mean RGB level inside gate, worst 6. That small error **does not qualify a clean reveal or parallax**. The full flight lane and fixed frame are pixel-exact. The cutout contacts three crop edges; no extra canvas was generated. Before wider movement, trace the high-contrast missing wires as separate native pieces and test explicit top/right/bottom overscan instead of widening this repair mask blindly.
+
+[Transform](clean.py) · [QC](qc.json). Tags: side-on, far-sail, registered-backing, offline, overscan-held.

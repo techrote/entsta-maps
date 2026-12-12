@@ -1,0 +1,31 @@
+{
+  "crop": [
+    784,
+    0,
+    990,
+    152
+  ],
+  "alpha_support": 27620,
+  "changed": 27620,
+  "beyond_gate": 0,
+  "row_background_min": [
+    3.0,
+    3.0,
+    5.0
+  ],
+  "row_background_max": [
+    4.0,
+    4.0,
+    6.0
+  ],
+  "replay_mae": 0.0591841660632392,
+  "replay_peak": 6,
+  "rim_peak": 187,
+  "rim_over_45": 26,
+  "support_at_top_right_bottom_left": [
+    116,
+    75,
+    18,
+    0
+  ]
+}
