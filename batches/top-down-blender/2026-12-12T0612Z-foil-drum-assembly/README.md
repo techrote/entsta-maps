@@ -1,0 +1,9 @@
+# Foil Drum · supported winding assembly
+
+[Editable Blender geometry](foil-drum.blend) · [Nadir RGBA](nadir.png) · [Three-quarter RGBA](inspection.png) · [Contrasting matte views](views.jpg). [Pinned original 1774×887 concept](https://github.com/techrote/entsta-maps/blob/c632a657d1639dc4289b317ea4373112d0afaa97/batches/top-down-modules/2026-12-12T0603Z-foil-drum/foil-drum.png), `69f0deae5eb806805a57413b57ede2ad638056ec`. No source pixels reused.
+
+Three-prong bored fork, long winding helix on a real shaft, separate bronze collars, diagonal bracing with underside ties, twin closed-ring latches, chipped clevis and two pierced foil regions. The 3D thickness, winding mechanism and anchor distances are inferred. Blender Z-up, metres; main shaft along X. Reference pixel witnesses about (339,478) bored fork and (1650,469) clevis opening. Model marks 8.00 m apart at (-3.10,0,0) and (4.90,0,0), projected in nadir near (242,359),(1003,359), both alpha 0. Scale set by this pair, not calibrated photogrammetry; y offsets and foil/locks deliberately interpreted. Clean 1160×600 bounded silhouettes; nadir bounding (110,35)–(1056,562), 550,919 exact transparent pixels, 114,817 fully opaque. Kept transparent foil separate; not an opaque emboss. Camera clearance repaired after first render clipped the foil tip.
+
+[Source](drum.py), [reopen and projection check](verify.py). Blender 4.3.2 CPU Cycles, 48 samples no denoising. Headless reopen: 93 scene objects, 76 meshes, 10 curves, no linked libraries or external textures. No export staged: the thin-film/transparency presentation cannot be assumed equivalent in GLB. Next bake/translate a close-matching material separately and test actual joint/socket interop. No gameplay, optical or collision claims.
+
+Blobs: blend `147c90a030ddfc93588e392172b9b68de3022ddf`; nadir `fd55fbf74758f428a3f528e10bb83ea2eb3926ab`; rake `63aca168472650fa732096c526e885daf1182c2c`; views `551042159bcb8be48be762caca16b3eff24d8180`.
