@@ -1,0 +1,11 @@
+# Basalt Organ · fitted foreground louver
+
+05:20 UTC · [Pinned broadside](https://github.com/techrote/entsta-maps/blob/41685a6b9a3fd599db34fbd99d2ec3ad4a6fe25c/batches/ongoing-concepts/2026-12-12T0510Z-basalt-organ/the-basalt-organ.png), native 1774×887. Used a 900×436 crop at (680,0), source blob `0bc917bd59bad57f79934f000ed7f9545ab53fae`. [Unmodified ImageGen 1802×873 donor](louver-donor.png) `a7a9b474f5af4de70b4f07da292515d401b94f87`, [900×436 registered candidate](louver.rgba.png) `d91a04bec588b00ad0460d18a10ac97de721cd6f` at same native origin, [dark/light proof](mattes.jpg) `0975734d7a72a9f19b7e0f2633f732c903ca74ea`.
+
+Four approximate anchors: upper grips (125,0), (766,0), lower rail tips (48,376),(685,377). One [premultiplied affine fit](fit.py), max marked anchor error 4.8px. Silhouette can serve as a single scenic occluder, but dark inter-slat samples (435,156) and (400,280) remain alpha 252 and 253, so they are **baked dark overlaps**, not see-through gaps. True zero alpha outside at 139,989 pixels; only 474 fully opaque, mostly 253/254 hard material. Top clipped by original framing, new bolts are variant; no clean backing, mechanical pivot or collision claim. Next recover backing first and verify whether slots were real holes before mask cleanup. Tags: `side-on` `foreground louver` `registered draft` `gap hold`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Cut out only the dark slatted metal louver grille from this exact flat side-on orbital architecture crop, together with its small metal mounting end tabs if integral to the louvers. Preserve entire native picture framing, horizontal/diagonal slat orientation, approximate left lower anchor and underside rail height. Preserve weathered blackened metal distinct from bronze, tiny chips, real thin gaps between slats only where they expose the backdrop, and clipped top crop. Remove both red ceramic side arches, brick/cave wall, vertical columns and floor. No shadow through new vacuum, no drawn outlines, no labels, no stars or checkerboard. Actual straight RGBA, deep open spaces and anything outside the grille alpha zero, solid slats opaque with natural partial alpha only at edges. Do not redraw scene or add a new side. This is a layer extraction, not a whole level.
+
+</details>
