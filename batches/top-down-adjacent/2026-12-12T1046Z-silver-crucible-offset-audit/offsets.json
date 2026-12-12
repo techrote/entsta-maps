@@ -1,0 +1,177 @@
+[
+  {
+    "dy": -96,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -96
+  },
+  {
+    "dy": -88,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -88
+  },
+  {
+    "dy": -80,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -80
+  },
+  {
+    "dy": -72,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -72
+  },
+  {
+    "dy": -64,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -64
+  },
+  {
+    "dy": -56,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -56
+  },
+  {
+    "dy": -48,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -48
+  },
+  {
+    "dy": -40,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -40
+  },
+  {
+    "dy": -32,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -32
+  },
+  {
+    "dy": -24,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -24
+  },
+  {
+    "dy": -16,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -16
+  },
+  {
+    "dy": -8,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": -8
+  },
+  {
+    "dy": 0,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 0
+  },
+  {
+    "dy": 8,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 8
+  },
+  {
+    "dy": 16,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 16
+  },
+  {
+    "dy": 24,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 24
+  },
+  {
+    "dy": 32,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 32
+  },
+  {
+    "dy": 40,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 40
+  },
+  {
+    "dy": 48,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 48
+  },
+  {
+    "dy": 56,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 56
+  },
+  {
+    "dy": 64,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 64
+  },
+  {
+    "dy": 72,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 72
+  },
+  {
+    "dy": 80,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 80
+  },
+  {
+    "dy": 88,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 88
+  },
+  {
+    "dy": 96,
+    "outer_crossing": false,
+    "basin_reaches_seam": false,
+    "basin_reaches_east_outer": false,
+    "mid_attachment_shift_px": 96
+  }
+]
