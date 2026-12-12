@@ -1,0 +1,20 @@
+{
+  "native": [
+    469,
+    434
+  ],
+  "raw_donor": [
+    1304,
+    1206
+  ],
+  "origin": [
+    716,
+    97
+  ],
+  "max_nontrivial_y_original": 426,
+  "max_nontrivial_y_reefed": 282,
+  "upper_rows_unchanged": 90,
+  "alpha_removed_lower": 19588,
+  "alpha_added_lower": 2926,
+  "zero": 123131
+}
