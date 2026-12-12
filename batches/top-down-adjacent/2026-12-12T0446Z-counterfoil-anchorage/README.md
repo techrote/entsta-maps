@@ -1,0 +1,15 @@
+# Counterfoil Anchorage · Split Caustic eastern neighbor
+
+04:46 UTC · **Draft adjacency**, not a seamless replacement tile. [Native 1536×1024 straight RGBA](counterfoil-anchorage.png), `2cf2dd5e9fc3eebdf5d41bf2555ef794b279b116`. [Dark](dark.jpg) / [light](light.jpg) previews. The selected plate is text-guided original ImageGen output; no pixels were copied from the parent. [Pinned Split Caustic 1672×941 RGBA](https://github.com/techrote/entsta-maps/blob/0228b15da33324dc43a93f8af150c895c5dbf0b9/batches/top-down-concepts/2026-12-12T0430Z-split-caustic/split-caustic.png), `706080406ce66dbd59881321fd9fdb36c87bb144`, inspected whole and at eastern crop [1400,1672) × [0,941).
+
+Native 1:1 placements: parent (0,0) and annex (1150,0), shared 2686×1024. The annex's empty left area overlaps the parent 522 columns but **no structural overlaps at alpha≥16**. The broad lower parent rib ends before the annex's cream coupler begins on world x≈1712, and the upper parent tether terminates before the separately mounted annex dish frame. These are intentional free-vacuum gaps, not connected trusses or matched mounting hardware. Dark and light mattes read as two neighboring areas, though parent bronze is darker and more damaged than the new pale sensors.
+
+The new PNG has 1,184,565 truly clear pixels, 388,299 partial, and zero fully opaque. The glow is partial alpha, not a baked ground, but the solid-metal opacity is still not usable as a production mask. At the nominal join, world x=[1592,1752), y=[369,394) is fully alpha zero across all 160 columns. A sampled path spanning x=0…2600 is unblocked at alpha≥16, but comes within 5.8 px of that mask elsewhere and intersects faint alpha in 87 samples. Forcing that path to the east edge encounters the outer foil tip; the report establishes entry into the new district, not an eastbound tile outlet. [Reproduce assembly and checks](join.py). Next tighten the foil-tip sweep or prove an alternate east exit before treating it as a continuous tile set. No collision, runtime, or side-on camera claims.
+
+Tags: `top-down` `adjacent` `solar foil` `true alpha` `annex` `draft route`.
+
+<details><summary>Exact selected ImageGen prompt</summary>
+
+Create a transparent landscape PNG of an unoccupied, gently weathered astronomical instrument garden, an aerial engineering model seen exactly straight down, orthographic nadir. A civilian orbital solar observatory's detached extension. An open horizontal navigation channel centered at 44% of image height, at least 16% of frame height and completely clear from left to right. In the lower right, an exquisite crescent of oxidised bronze support spars and pearlescent leaf-green and rose-gold optical film with delicate perforations. Separate small ivory ceramic sun sensors and radial antenna grids in the upper right. Leave the far left 12% entirely transparent for montage placement. The background and voids are actual zero-alpha. Large areas of untouched transparent space. No land, text, floor, stars or rendered background. Refined restrained colours, the solidity of ceramic contrasts with the fine optical foil. Civil science equipment only.
+
+</details>
