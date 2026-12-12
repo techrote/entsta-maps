@@ -1,0 +1,27 @@
+{
+  "id": "eclipsed-kiln",
+  "native": [
+    1774,
+    887
+  ],
+  "parent": [
+    0,
+    0
+  ],
+  "extension": [
+    1,
+    0
+  ],
+  "direction": "east",
+  "seam_y_offset": 0,
+  "common_dark_visual_y": [
+    186,
+    718
+  ],
+  "status": "structural registration hold",
+  "blobs": {
+    "parent": "2d06cf374799a8a33786822c6a4b01386206b7ec",
+    "east": "6a70dc1c5702c1d7aca856e73d71bb27fd4792f9",
+    "seam_preview": "90ef38382f06bdf3f5d705f900ec81d921fd8071"
+  }
+}

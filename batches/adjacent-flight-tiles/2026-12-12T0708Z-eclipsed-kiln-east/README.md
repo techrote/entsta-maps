@@ -1,0 +1,13 @@
+# The Eclipsed Kiln East
+
+[Native extension](kiln-east.png) · [unretouched seam crop](seam.jpg). Parent [Eclipsed Kiln](https://github.com/techrote/entsta-maps/commit/ef7a6e04aa4f9dd473940c6047fc9d9410fd1f35) blob `2d06cf374799a8a33786822c6a4b01386206b7ec` remains unchanged. Built-in ImageGen used the parent right-edge crop x=[1354,1774), y=[0,887) as the left-neighbor reference, Git blob `344f889675ed3b70e26dd66ad7b0b91dc6b9748b`. Both tiles 1774×887 RGB, native y preserved, adjacency E/W at x=1774 on `eclipsed-kiln` grid. [Grid contract](set.json).
+
+At max RGB >65 in 20-pixel border columns on both sides, 532 consecutive rows y=[186,718) remain dark across the seam. Black-vacuum median RGB 22/1/20 vs 23/0/21 over y=[320,430). Shared upper band ends around y=179 vs 185. Lower metal and pipe don't meet precisely; the parent's vertical flange rises above the child's lower pipe envelope (first bright y=718 vs 799). The base copper tube looks near-aligned but still kinks. The cobalt ceramic reads as continuous at map scale. **HOLD seam admission:** fit upper trim and lower pipe locally, do not shift the whole tile. This is separate art, not collision or playable clearance.
+
+Tags: broadside, adjacent east, heat exchange, ceramic, cobalt, seamlessness unverified.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Use the supplied 420×887 east-edge strip ONLY as the immediate LEFT NEIGHBOR (not a target to redraw and not artwork to include). Create one new 2:1 landscape tile directly east of The Eclipsed Kiln, same strict broadside orthographic 2D scale and same native framing (no perspective). At the new tile's leftmost edge, continue the narrow upper cream-cobalt masonry/copper rail band at y roughly 110–205 of 887, and lower dark industrial bed with copper pipe at y~770–887. Do not copy the original radiator fan or the round kiln; they remain offscreen to the LEFT. Across entirely clear uninterrupted middle vacuum, use the same near-black plum with no stars or craft. Continue the upper line a little way then open into a fractured mold-suspension gallery at far upper-right, crown of light clean ivory ceramic vents and dark interior cutouts. Below, run the matching line briefly then a new sheltered half-ring ceramic manifold with dented blue panels and open black lattice, low in frame, never higher than y620. Even at the right edge leave generous empty turning space. Same muted copper, cream firebrick, rich cobalt floral bits and purple-black vacancy. No words, labeling, frame, human, cockpit, floor texture or new depth axis. Render only the new right tile, not a diptych, collage or mirrored parent.
+
+</details>
