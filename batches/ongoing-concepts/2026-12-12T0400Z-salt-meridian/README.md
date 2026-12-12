@@ -1,0 +1,15 @@
+# The Salt Meridian
+
+04:00 UTC · **1774×887 RGB original broadside exterior concept.** [Native plate](the-salt-meridian.png), Git blob `f5c617e8eb99a53f02f60556a54ca98053139a0f`. Built-in ImageGen, from text only; no bitmap reference, postprocessing, generated UI, collision or runtime work. The Buried Lock, Fossil Exchange, Glass Sluice and Mooring Loom are the owner-pinned art direction, not copied assets.
+
+At thumbnail scale a line of long ceramic tanks reads as the ceiling of the district, not a corridor into depth. Below, the copper chain and frost arc rise out of a low basalt platform without closing the center. At native crop the lowest suspended fork ends around y=298 and the highest frost sweep is around y=457, leaving about 150 pixels of continuous-looking horizontal route (only the tiny ship cue crosses it). The large mid-plate gap reads as turning space. The turquoise limb is distant, not an alternate lane. The chain is scenic unless rebuilt as a separately authored object.
+
+Next: stamp out a planar corridor and independent flyer envelope before selecting playable geometry. If extending this plate, preserve the heights of both banks and the vacuum band; consider separating the long frost arc from its fixed copper anchors. Do not infer parallax or collision from the art.
+
+Tags: `side-on` `orbital exterior` `frosted radiators` `chain ballast` `dual banks` `horizontal flight`.
+
+<details><summary>Exact built-in ImageGen prompt</summary>
+
+Create one wide 2:1 ENTROPY STATION original side-on exterior orbital level concept, working title 'The Salt Meridian' (do not render words). At enormous dismantled gravity-station scale, flattened orthographic broadside like a 2D flight level, no vanishing point or floor receding inward. A slender high line of dark-indigo ceramic pressure vessels, small broken struts and two old frost-salt measuring forks hangs from the upper 28% of the image. Below y=72% an old split horizon of warm umber basalt counterweights and thin pale radiator bones makes a low continuous lower bank with one descending notch, not a room. Keep y=34–63% genuinely uninterrupted from left edge to right, mostly near-black ink vacuum, only a single tiny bright side-profile ship at one quarter width as a scale cue. Give the mid-right air extra break-off room. One large memorable landmark: on the lower bank, well below the passage, a bent copper chain guides a slender arc of chalky solidified vapor around a rusty ballast mass; do not repeat circular loops or intrude into the lane. Tiny deep stars and distant muted turquois planetary limb below the lower bank only, no second playable depth axis. Fine tactile corrosion, pale frost crystals sparingly silver-lit, sober limited copper-indigo-bone palette. Precise readable silhouettes at full map scale, rich believable materials at crop scale. Avoid text, labels, graphics, schematic overlays, arrows, borders, central corridor vanishing point, ornate cityscape, figures, foreground blocking the flight lane. Only one full-bleed plate.
+
+</details>
