@@ -1,0 +1,9 @@
+# Quiet Sail Anchorage · docking camera handoff
+
+[Editable camera study](camera-study.blend) · [two-view sheet](angles.jpg) · [D: service approach](service-approach.png) · [E: across the cradle](across-cradle.png). Based on [Quiet Sail Anchorage](https://github.com/techrote/entsta-maps/blob/5c95149d5136de0fc86bb69ce153f06ca7828e40/batches/blender-scenes/2026-12-12T0606Z-quiet-sail-anchorage/quiet-sail-anchorage.blend), exact blob `ded4be84f9ce168b7702a615ad52c758684cc97c`. This is a framing support packet, not a competing finished scene.
+
+Choose D for a small craft's service approach: 61 mm perspective, camera (15.7,-13.9,4.32), looking at the socket at (8.7,-4.7,.20) to show the cradle, rim, fence rhythm and boom rig. Treat a tiny clipped top-edge speck as an art cleanup issue; the sail isn't the focal landmark in D. E uses 28 mm from (11,-10.9,6.2) and keys the near cradle against a distant foil edge, with catwalk intentionally cropped. Cradle projects near (0.60,0.22) and sail anchor (0.28,0.80), lower-left normalized origin. Camera E is a useful depth witness, not a visibility proof of the whole route. Original plan and art cameras preserved; no scripted approach/collision/sail dynamics.
+
+[Recipe](camera-study.py) and [reopen geometry witness](stable.py). Blender 4.3.2, 119 scene objects, five cameras, no linked libraries, unchanged 114 directly linked non-camera objects/geometry/transform witness `25a7bbbdbcce7886967f37e5ab107e5f0456edaf9d94626b689569fa7175e75a` in exact parent and study (not a full node/instance semantic comparison). 1024×620 RGBA Cycles/36 samples, dark matte only in comparison. Next frame a third craft-height path from D toward the near mount without letting the brim crop the throat; confirm path in engine separately.
+
+Blobs: blend `0a1fafb05227217677757a704408a98933b48a26`, D `3a626b16c569cd5436b7ff1b232d7e801b6d0730`, E `f0cd70cdefd083cf79df9f4913b90b19c61d9d14`, sheet `731a88c759c55ab8daa53ae36885521af8ac6dd4`.
