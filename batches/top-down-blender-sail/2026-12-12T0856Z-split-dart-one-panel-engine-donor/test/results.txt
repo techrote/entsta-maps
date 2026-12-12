@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+["PortFilmDeployment"] len 4.5 p 1.43341195583344 q 1.43346107006073 f 0.0 0.99943053722382
+PASS actual imported foil and two independent imported pin witnesses; travel 1.4334 / 1.4335 m, morph 0.000 to 0.999, fallback alpha 0.580
+The active morph is a reference animation, not simulated cloth or reproduced Cycles iridescence.

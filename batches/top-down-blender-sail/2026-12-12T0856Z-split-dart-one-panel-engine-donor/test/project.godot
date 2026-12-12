@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Split Dart actual foil panel check"
+[rendering]
+renderer/rendering_method="gl_compatibility"

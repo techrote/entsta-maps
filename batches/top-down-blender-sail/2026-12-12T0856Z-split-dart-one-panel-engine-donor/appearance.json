@@ -1,0 +1,28 @@
+{
+  "original_plan": {
+    "alpha_zero": 411370,
+    "alpha_255": 0,
+    "median_alpha_on_support": 183,
+    "holes_over_100": 2
+  },
+  "fallback_plan": {
+    "alpha_zero": 411370,
+    "alpha_255": 0,
+    "median_alpha_on_support": 149,
+    "holes_over_100": 2
+  },
+  "plan_common_rgb_mean_abs_diff": 25.79735203535083,
+  "original_rake": {
+    "alpha_zero": 459617,
+    "alpha_255": 0,
+    "median_alpha_on_support": 184,
+    "holes_over_100": 2
+  },
+  "fallback_rake": {
+    "alpha_zero": 459617,
+    "alpha_255": 0,
+    "median_alpha_on_support": 148,
+    "holes_over_100": 2
+  },
+  "rake_common_rgb_mean_abs_diff": 21.668480417162613
+}
