@@ -1,0 +1,6 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+physics point methods true
+vertices=1368 triangle_indices=7554 pin_indices=1023,1051 rest_offset_m=0.0,0.0 free_index=1151 free_peak_m=0.00016288916231 maximum_pin_error_m=0.00000023841858
+sparse inspection max first-edge abs strain=0.00214928625518 min double triangle area m2=0.00117553409655
+PASS moving pins and unpinned solver vertex on actual single-panel mesh, no authored morph applied to solver.
