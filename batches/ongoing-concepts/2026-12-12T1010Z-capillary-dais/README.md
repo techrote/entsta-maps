@@ -1,0 +1,11 @@
+# The Capillary Dais
+
+[Native plate](the-capillary-dais.png) · 1774 × 887 RGB · Git blob `09ce82676576d1444c2e9bc161767ef1d43d439e`. Original built-in ImageGen output, no image inputs or post-processing. Project reference plates were briefing only.
+
+Side-on sectional interior at small craft scale. The purple capillary trunks and pale roof read independently of the teal tank gallery; the small ship is above the flight-band witness. The central opening stays connected to both frame edges; zero-based rows [325, 562) form a 237 px full-width band under a maximum-channel threshold of 90. Visual cold/warm separation and the clear edges were checked at thumbnail and native crop. The long, ruler-straight cutoff is legible but can feel like a hard split; any future broken edge should preserve an explicit craft envelope. The bays are backdrop; no reconnecting alternate route, collision, registration, lighting interaction or runtime qualification is claimed.
+
+Tags: orbit, flat section, interior infrastructure, glass, violet, side-scrolling, channels. Next: sketch explicit chamber entry and exit centers before attempting a layered repaint.
+
+## Exact prompt
+
+> Original ENVIRONMENT CONCEPT for a 2D side-on orbital flyer: The Capillary Dais, a grand cutaway chemistry and irrigation hall inside a derelict station. Landscape 2:1 exact side sectional elevation with no floor plane, no vanishing point, no camera tilt. Frame the utility district in broad elevation: pale ceramic walls like cut layers of shell, enormous violet capillary manifolds high above, and low tanks with a few faint teal glass weirs at the bottom. Main flyable tube is a single empty dark horizontal band, y=38% to 66%, passing flat and completely uninterrupted through the left and right edges, with generous height; absolutely no posts, cables, platforms or objects inside it. A tiny craft in slightly higher recess above the left opening for scale only. Open arch profiles may suggest another level but do not imply a second route. Meshwork and cut-brick only along the ceiling, broken cool metallic runoff lips below. Distinct quiet magenta-lilac and sea-glass palette with small warm service reflections, soft relief, slate-blue dark fly space. Not a cinematic room or cockpit. No signs, text, labels, arrows, UI, borders, or watermarks. Single wide landscape plate.
