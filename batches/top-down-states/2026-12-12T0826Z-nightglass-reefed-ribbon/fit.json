@@ -1,0 +1,53 @@
+{
+  "reference_origin": [
+    1095,
+    185
+  ],
+  "native": [
+    630,
+    220
+  ],
+  "requested_brackets": [
+    [
+      215,
+      64
+    ],
+    [
+      482,
+      125
+    ]
+  ],
+  "dropped_donor_extent": [
+    31,
+    37,
+    1918,
+    500
+  ],
+  "nominal_scale": 0.14149443561208266,
+  "strap_centers_in_donor_approx": [
+    [
+      243,
+      176
+    ],
+    [
+      800,
+      325
+    ]
+  ],
+  "strap_centers_fitted_approx": [
+    [
+      244.99682034976152,
+      78.6677265500795
+    ],
+    [
+      323.8092209856916,
+      99.75039745627981
+    ]
+  ],
+  "residuals_px": [
+    33.39088847640586,
+    160.1932114472071
+  ],
+  "rgba_nonzero": 2916,
+  "partially_transparent": 2513
+}
