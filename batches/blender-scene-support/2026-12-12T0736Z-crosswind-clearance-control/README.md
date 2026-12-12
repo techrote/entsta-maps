@@ -1,0 +1,5 @@
+# Crosswind clearance · shorten pylon two
+
+[Matched near-only composite views](proof.jpg), A/B. Pinned [Crosswind Terminus](https://github.com/techrote/entsta-maps/commit/5f71c44aa5e8c088b914753a154a90b69d697212), Blender blob `e4875aa6c07ac1af2bb46bd16d3e8c50eec4d178`. Same 1120×680 camera, layers, exposure and 22-sample Cycles settings. In a disposable copy shorten pylon two by 0.61 m, bring down beacon and upper tie, hold pylon/tie feet under 0.01 mm numeric drift and all other object locations exact. [Recipe](move.py).
+
+**No corridor gain.** Both copies pass only a 14 px radius for the pinned corridor band against alpha≥16. 335 more exact-clear pixels do not change the bottleneck. [Reducer](check.py) and [numbers](metrics.json). The existing limiting opening is around the sail tip and platform lips, not that pylon top. Next move the platform row or tip root while holding the overall route and running the same planned envelope before another material pass. No alternate camera correction, parallax, player fit or runtime claim. Parent unchanged; do not adopt this cosmetic move as a route fix.
