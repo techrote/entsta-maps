@@ -1,0 +1,32 @@
+{
+  "broadside": {
+    "size": [
+      1120,
+      680
+    ],
+    "zero": 678985,
+    "partial": 82615,
+    "opaque": 0,
+    "holes_4_connected_gt100": [
+      1338,
+      1186,
+      554,
+      502
+    ]
+  },
+  "watch": {
+    "size": [
+      1120,
+      680
+    ],
+    "zero": 705468,
+    "partial": 56132,
+    "opaque": 0,
+    "holes_4_connected_gt100": [
+      1151,
+      642,
+      486,
+      216
+    ]
+  }
+}
