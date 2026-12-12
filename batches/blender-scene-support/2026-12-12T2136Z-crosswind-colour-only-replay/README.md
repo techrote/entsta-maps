@@ -1,0 +1,14 @@
+# Crosswind Anchorage: colour-only whole-scene replay
+
+**Next modelling handoff, not a new scene or a validated material.** The [20/96-spp control](https://github.com/techrote/entsta-maps/tree/1a59e7303857c17af3a13060a8bba6095c5a9850/batches/blender-scene-support/2026-12-12T2036Z-crosswind-tint-sample-control) found that the 18% tint still shifts fractional alpha by 0.702 codes at 96 spp even with the same seed, and changes four alpha-128 threshold cells. Keep the source material unchanged in the scene. Treat colour-only separation as an optional still/preview layer, not an animated optical effect.
+
+## Composition to preserve
+- Use the pinned [warm-return assembly and foil registration](https://github.com/techrote/entsta-maps/commit/692929ae3b382532c549cb4fdcf6a6f605b14e43): scene `4a09712a96352c578ed06ad71c2514134eec9e9d`, foil `8fd6e47ea10914da772cb9ce6213c3596a7b5012`. Refer to the [Wreckfold Veil](https://github.com/techrote/entsta-maps/tree/a9f93336df7fcd21d06557037a568251b8f7ae20/batches/top-down-blender-sail/2026-12-12T0508Z-wreckfold-veil) only for membrane scale and delicacy.
+- Stage three depth groups: near coupler/spars as dark anchors; one large torn foil fan as the hero; distant fixtures kept below the fan's contrast. Leave the channel between the machinery and the tail of the fan open. Cyan foil grazing light, restrained warm return on the metal. Do not lift the luminance of the entire veil to make it more colourful.
+- Start with the established broadside at 520×315. Add only one matched oblique trial (+15° yaw about the assembly pivot, preserve target and framing); author a fresh alpha witness for that camera, not a reused broadside mask.
+
+## Pass recipe
+1. Produce a neutral, straight RGBA reference and preserve its alpha bytes verbatim. Render the same view's tint candidate with exactly matched seed, samples, camera, coverage nodes and colour management. Export a separate black/white coverage image for debugging, not as a second colour grade.
+2. Recombine in linear light. If rendered RGB is premultiplied, unpremultiply before applying tint and premultiply by the **neutral** alpha once. Leave zero-alpha pixels transparent. Apply the difference only to the sail using its material/object pass; all RGB outside the sail stays neutral.
+3. Evidence: zero alpha-byte differences and zero changes to the support mask at both 0 and 128 cutoffs **within the same camera**. Show whole composition and 1:1 thin-edge patches on charcoal and pale-grey mattes; reject cyan halo along the dark spars or blown membrane seams. Check distant silhouette through the channel. Record source and camera identities for both passes.
+4. If the edited foil must respond to a moving camera, keep the original material until per-camera rerenders agree on appearance and coverage. A matched still replay says nothing about cloth dynamics, actual thin-film optics or engine performance.
