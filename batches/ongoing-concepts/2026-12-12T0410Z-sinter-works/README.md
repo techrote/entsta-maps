@@ -1,0 +1,13 @@
+# The Sinter Works
+
+04:10 UTC · [1774×887 RGB native plate](sinter-works.png), blob `48fba91d04162be6311b75168cf3b54975c84c6c`. Original text-to-image using built-in ImageGen; no bitmap source, no postprocessing. Owner's side-on Buried Lock/Fossil Exchange/Glass Sluice direction informs scale and plane, not copied geometry.
+
+Vehicle-scale kiln section: the three furnace crowns frame a single flat broadside artery, with an inclined ore return and chipped ceramic insert below. At thumbnail and native crop the roughly y=340–500 strip reads as continuous horizontal passage aside from the small scale-cue craft; the slanted conveyor and dark lower alcoves are not extra paths. In the texture crop the floor lip stays legible against furnace haze. Nothing was modeled or collision-tested.
+
+Next: define two edge connections and an explicit vehicle envelope; separate warm recessed lamps/haze from the solid ceramic silhouettes before parallax. Tags: `side-on section` `interior megastructure` `kiln` `refractory ceramic` `vehicle-scale` `one through-route`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+One large original ENTROPY STATION playable-perspective concept only, 'The Sinter Works' unsaid in the image. 2:1 broadside side-on interior elevation, strictly planar 2D scene. Show the inside of a decommissioned orbital ceramics kiln district, not a close eye-level hall: parallel ceilings and floor structures in profile from left to right with a broad uninterrupted horizontal flight artery spanning the whole canvas at y~43–62%, genuine dark negative space, open at both left and right ends. Upper third: three restrained horizontal vaulted sinter ovens and one broken giant porous ceramic baffle tucked high; lower third: squat dark refractory piers, a descending sand-colored ore return with visibly shallow face recesses (no route into Z), tidy oxidized metal maintenance ledges below the route. On right lower side retain one memorable odd landmark: a weathered circular cracked white refractory insert nested into its metal support, not projecting into the flight gap. Tiny single side-profile maintenance drone around left third of lane, no persons or UI. Rich but restrained palette: warm silt/white ceramic/cinder, traces of old copper, occasional low amber light and faint acid green test glass, rims readable at thumbnail and native crop. No fake architectural perspective, tunnel vanishing point, no endless same-looking bays, no lettering, symbols, navigation graphics, frame or overlays. Preserve turnaround space on the central plane, with latest art direction like The Buried Lock, Fossil Exchange and the Flint-dark textures of Glass Sluice without copying specific geometry.
+
+</details>
