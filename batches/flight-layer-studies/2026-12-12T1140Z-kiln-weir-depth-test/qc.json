@@ -1,0 +1,27 @@
+{
+  "source_size": [
+    1774,
+    887
+  ],
+  "answer_size": [
+    1774,
+    887
+  ],
+  "output_sha256": "d1f2247cd616cad0a3a74d9a154729396a0d593313b5bb98d636d2969734ca80",
+  "inside": {
+    "pixels": 113600,
+    "changed": 113589,
+    "mean_abs_channel": 30.2975
+  },
+  "outside": {
+    "pixels": 1459938,
+    "changed": 1456575,
+    "mean_abs_channel": 7.1104
+  },
+  "approx_prompt_bbox_xyxy": [
+    532,
+    381,
+    1242,
+    541
+  ]
+}
