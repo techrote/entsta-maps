@@ -1,0 +1,5 @@
+PASS 4 reopened attached stays, max distance 2.686603327408849e-07
+Blender 4.3.2
+Read blend: "/tmp/dart0756/coupled-split-dart.blend"
+
+Blender quit

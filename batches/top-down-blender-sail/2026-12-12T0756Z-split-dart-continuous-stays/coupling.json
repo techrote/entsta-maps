@@ -1,0 +1,9 @@
+{
+  "checks": 1716,
+  "frames": 108,
+  "substeps": 4,
+  "max_spar_end_error_m": 0.0,
+  "max_film_end_error_m": 4.920204574197249e-07,
+  "film_meshes": 2,
+  "stays": 4
+}
