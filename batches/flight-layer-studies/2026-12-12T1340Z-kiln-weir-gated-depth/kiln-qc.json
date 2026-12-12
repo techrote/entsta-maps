@@ -1,0 +1,17 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "mask_bbox": [
+    516,
+    387,
+    1250,
+    537
+  ],
+  "changed": 89332,
+  "outside_delta": 0,
+  "landing_543down_delta": 0,
+  "source_donor_MAE": 35.21740978355211,
+  "source_candidate_MAE": 24.126938322640683
+}
