@@ -1,0 +1,45 @@
+{
+  "zero": 646019,
+  "partial": 927301,
+  "opaque": 218,
+  "size": [
+    1774,
+    887
+  ],
+  "center_zero_component": 3,
+  "center_connects_west_east": true,
+  "center_connects_north_south": true,
+  "alpha_bounds": [
+    0,
+    0,
+    1774,
+    887
+  ],
+  "diagonal_start_xy": [
+    70,
+    798
+  ],
+  "diagonal_end_xy": [
+    1703,
+    106
+  ],
+  "validated_clear_radius_px": 1,
+  "start_clearance_px": 5.0,
+  "end_clearance_px": 3.0,
+  "mid_entry_route": {
+    "xy_W": [
+      70,
+      859
+    ],
+    "xy_E": [
+      1703,
+      128
+    ],
+    "clear_radius_on_threshold_grid_px": 5,
+    "connectivity": 4,
+    "via_xy": [
+      887,
+      443
+    ]
+  }
+}
