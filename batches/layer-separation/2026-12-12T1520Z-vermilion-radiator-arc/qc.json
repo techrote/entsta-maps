@@ -1,0 +1,19 @@
+{
+  "native_mask_origin": [
+    0,
+    0
+  ],
+  "crop": [
+    1774,
+    153
+  ],
+  "connected_sources": 50,
+  "zero": 239880,
+  "partial": 12641,
+  "opaque": 18901,
+  "top_cell_count": 234,
+  "left_cell_count": 1,
+  "right_cell_count": 0,
+  "original_core_exact": true,
+  "replay_support_channel_mae": 0.0
+}
