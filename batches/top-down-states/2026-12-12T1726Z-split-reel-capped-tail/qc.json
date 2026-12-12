@@ -1,0 +1,112 @@
+{
+  "reference": {
+    "mode": "RGBA",
+    "size": [
+      1774,
+      887
+    ],
+    "zero": 1253439,
+    "transparent_edge": [
+      0,
+      18,
+      0,
+      0
+    ],
+    "strong_support": 267616,
+    "opaque": 886
+  },
+  "new": {
+    "mode": "RGBA",
+    "size": [
+      1774,
+      887
+    ],
+    "zero": 633667,
+    "transparent_edge": [
+      352,
+      392,
+      58,
+      0
+    ],
+    "strong_support": 269684,
+    "opaque": 98
+  },
+  "fit_on_resized_review_only": [
+    {
+      "in_xy": [
+        1341,
+        480
+      ],
+      "offset_xy": [
+        1,
+        0
+      ],
+      "score": 0.8579
+    },
+    {
+      "in_xy": [
+        1288,
+        474
+      ],
+      "offset_xy": [
+        1,
+        0
+      ],
+      "score": 0.9569
+    },
+    {
+      "in_xy": [
+        1027,
+        278
+      ],
+      "offset_xy": [
+        0,
+        0
+      ],
+      "score": 0.8546
+    },
+    {
+      "in_xy": [
+        1020,
+        674
+      ],
+      "offset_xy": [
+        0,
+        1
+      ],
+      "score": 0.8897
+    },
+    {
+      "in_xy": [
+        572,
+        493
+      ],
+      "offset_xy": [
+        0,
+        0
+      ],
+      "score": 0.9593
+    },
+    {
+      "in_xy": [
+        1487,
+        467
+      ],
+      "offset_xy": [
+        -38,
+        0
+      ],
+      "score": 0.5091
+    }
+  ],
+  "sealed_fixture": {
+    "alpha_support_xor": 13047,
+    "support_A": 258017,
+    "support_B": 269684
+  },
+  "tail": {
+    "alpha_support_xor": 9599,
+    "support_A": 9599,
+    "support_B": 0
+  }
+}

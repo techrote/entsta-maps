@@ -1,0 +1,18 @@
+{
+  "native": [
+    1774,
+    887
+  ],
+  "gate": [
+    1380,
+    416,
+    1710,
+    556
+  ],
+  "changed": 24032,
+  "lost_support_ge128": 9840,
+  "gained_support_ge128": 313,
+  "max_strong_x": 1498,
+  "source_right_exact_zero": 16575,
+  "registered_right_exact_zero": 29081
+}

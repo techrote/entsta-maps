@@ -1,0 +1,18 @@
+# Split-Reel Coupler · cap the burst tail
+
+[Source A: frayed termination](https://github.com/techrote/entsta-maps/blob/b074df93004209c89b65451c266146fb79eef212/batches/top-down-modules/2026-12-12T1703Z-split-reel-coupler/split-reel-coupler.png), Git blob `7920e4f3b529f71401665fb2626560caf2bba0eb`. [State B: capped tail](registered.png) removes a shredded terminal and exposes the dark truss cap beyond the outer band. The rotor, torn foil, two big ring holes and opposite coupler stay exactly in place. Modelled meaning: removal of a spent extension at a near-side service joint. Not a claim of game-ready mechanics.
+
+![Native joint witness, original left and capped right on dark and light](registered-proof.jpg)
+
+Both registered state images 1774×887 straight RGBA at (0,0). Only east tail gate x=[1380,1710), y=[416,556) changes. The first ImageGen call was true-alpha 90° overhead, same frame. Raw donor `0efe3fbf1048355d49cf53450c1a62af1eba91ff` clears the tail but drifts: right collar and rail witnesses +1,0, near lower ring 0,+1, upper ring/center block 0,0 at best integer template fit. 13,047 other support bits differ left of x1502, so do not use the raw donor as a swap. [Evidence](qc.json).
+
+[Local graft](graft.py) samples that donor one pixel right for alignment, rejects alpha ≤3 inside the replacement gate and uses a 42 px feather at the inner truss edge in premultiplied color, with untouched source outside the gate and at its leftmost column. Compare the native crop on contrasting backgrounds; seated clamp texture and ring attachments hold. 24,032 RGBA pixels changed, 9,840 support cells ≥128 removed and 313 added, new strong-support east limit x1498. Beyond x1502 inside the gate, 29,081 of 29,120 pixels are alpha zero; remaining faint samples kept, not clean-room calibrated. No full-frame redraw in the selected result. Source fixed metal still has intentionally held opacity issues. A **registered local visual state test**, not an approved general overlay, continuous motion, collision, fabricated hardware, or game admission. Next separate the short endcap and the actual discarded fray so the swap can be independently layered.
+
+## Exact generation request
+```
+Alternate state of EXACTLY this existing transparent, strictly straight-down overhead salvage coupler. Fixed camera, framing, origin, scale; preserve every pixel if possible outside the extreme RIGHT end. Keep both horseshoe rings, their gaps and attachment shoulders, the central block, the entire triangular iridescent foil on the LEFT, the diagonal lines, and the left coupling unchanged. ONE local change: just beyond the rightmost rope-wrapped narrow boom collar, remove the fractured short fabric and splintered termination to show the bare open end of the existing steel truss at the same location immediately to the right of the wrap. One practical dark collar stays flush and attached, truss cross-members and rope stay, no substitute foil, no new decorations. Outer right side after that hard stop should be true transparency, not lines. Keep vertically thin, camera exactly nadir. Native straight RGBA, truly zero outside and through empty ring holes, no background, no chessboard, no built-in cast shadow, no text. Thin foil retains its original material alpha. Photograph-like meticulous orbital corrosion, only within the unchanged footprint. No repositioning and no entire-object replacement.
+```
+## Git blobs
+- [registered.png](registered.png): `342086fa75bb780e30c7d65009fd7452c6abd8f8`
+- [registered-proof.jpg](registered-proof.jpg): `99304ba6e2bd49a9fad5f9713355aeb2a8531cfe`
+- [donor.png](donor.png): `0efe3fbf1048355d49cf53450c1a62af1eba91ff`
