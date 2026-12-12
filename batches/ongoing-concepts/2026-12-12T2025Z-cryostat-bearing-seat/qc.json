@@ -1,0 +1,30 @@
+{
+  "source_dims": [
+    1774,
+    887
+  ],
+  "patch_origin": [
+    208,
+    283
+  ],
+  "patch_dims": [
+    72,
+    74
+  ],
+  "donor_dims": [
+    1341,
+    1173
+  ],
+  "donor_registration": [
+    170,
+    250,
+    330,
+    390
+  ],
+  "guard_radius_equivalent": 0.8,
+  "guard_changed": 0,
+  "alpha255_foreground_unchanged": 266,
+  "changed_off": 1650,
+  "changed_on": 664,
+  "flight_band_changed": 0
+}
