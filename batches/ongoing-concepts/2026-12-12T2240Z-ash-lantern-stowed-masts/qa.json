@@ -1,0 +1,65 @@
+{
+  "parent_size": [
+    1774,
+    887
+  ],
+  "donor_native_size": [
+    1448,
+    1086
+  ],
+  "crop_xyxy": [
+    899,
+    549,
+    1219,
+    789
+  ],
+  "mask_polygon_in_crop": [
+    [
+      137,
+      5
+    ],
+    [
+      179,
+      5
+    ],
+    [
+      180,
+      85
+    ],
+    [
+      183,
+      111
+    ],
+    [
+      181,
+      147
+    ],
+    [
+      155,
+      150
+    ],
+    [
+      139,
+      129
+    ],
+    [
+      128,
+      106
+    ],
+    [
+      135,
+      83
+    ]
+  ],
+  "changed": 5474,
+  "outside_mask_changed": 0,
+  "flight_band_rows": [
+    361,
+    559
+  ],
+  "flight_band_changed": 0,
+  "flight_band_max_rgb": 8,
+  "amber_lamp_guard_changed": 0,
+  "highest_mast_native_y_before": 560,
+  "highest_mast_native_y_after": 627
+}
