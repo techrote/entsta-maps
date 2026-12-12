@@ -1,0 +1,24 @@
+{
+  "native": [
+    1774,
+    887
+  ],
+  "original_origin": [
+    1320,
+    420
+  ],
+  "new_origin": [
+    862,
+    397
+  ],
+  "delta": [
+    -458,
+    -23
+  ],
+  "new_support_cells": 1236,
+  "destination_backing_max_rgb": 13,
+  "untouched_px": 1571066,
+  "changed_outside_old_or_new": 0,
+  "flight_bright_count_excluding_shifted": 48,
+  "old_to_new_residual_difference_mean": 0.6947141316073355
+}
