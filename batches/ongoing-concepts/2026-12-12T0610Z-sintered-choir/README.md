@@ -1,0 +1,11 @@
+# The Sintered Choir
+
+[Unmodified native sintered-choir.png](sintered-choir.png), blob `ce3590a4086f05adf654aeaeeda4fa1d8ad19cef`.
+
+Vehicle-scale side-on slice between chalk acoustic baffles and buried turbine drums. Native RGB 1774×887, no alpha or registration. Tiny built-in scout reads above the rail in the native crop. At max RGB≤44, the central span x=[125,1649) has a continuous dark band y=[320,494) after excluding the vehicle ROI x=[810,965), y=[465,510). The ends narrow into low edge passages and the route test did not find a full-width dark band at that threshold. **HOLD as a stand-alone through tile**; keep the clear central bay, but redraw the narrow exits or join them to authored vehicle-scale portals and verify the actual actor envelope. This is sectional staging, not collision. Style only: [Fossil Exchange](https://github.com/techrote/entsta-maps/blob/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/interior-districts/es-004-the-fossil-exchange.png). Tags: side-on, ceramic, turbine plenum, flight interior, narrow portals.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Absolutely flat 2D side-on cross section in landscape 2:1, as if giant industrial station walls cut off by X-ray. One vast interior district called Sintered Choir; actual horizontal vehicle route from both screen edges, one continuous open broad dry flight space near center, one tiny vehicle to show scale. No floor perspective, no horizon, no receding hallway, no cinematic standalone scene. Top region has pale ivory fractured ceramic acoustic baffles at different heights hanging down but keep below their bottom edges a strong clear wide dark air gap, dedicated horizontal exit on both edges. Bottom region has darker chunky slate / brass turbine plenums, occasional ruined clusters, silhouettes broken by small orange glow, old bluish black supports wet with tarnish, charcoal foreground contact shadows. One shallow rail trailing below route, not across it. Subsidiary deep stone relief via flat panel tonal variation, not imagery enticing travel on a second axis. Artsy austere archaeological age, immense, delicate chipped texture, dark negative space. No lettering or signage.
+
+</details>
