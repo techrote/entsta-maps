@@ -1,0 +1,41 @@
+{
+  "crosswind": {
+    "bounds": [
+      138,
+      29,
+      1120,
+      680
+    ],
+    "zero_alpha": 416210,
+    "partial_alpha": 87366
+  },
+  "port-watch": {
+    "bounds": [
+      225,
+      40,
+      1062,
+      680
+    ],
+    "zero_alpha": 666677,
+    "partial_alpha": 63592
+  },
+  "near-layer": {
+    "bounds": [
+      138,
+      29,
+      987,
+      680
+    ],
+    "zero_alpha": 633971,
+    "partial_alpha": 90785
+  },
+  "route_visual": {
+    "x_range": [
+      50,
+      1070
+    ],
+    "minimum_radius_pixels": 14,
+    "alpha_threshold": 16,
+    "band_half_height_pixels": 42
+  }
+}
