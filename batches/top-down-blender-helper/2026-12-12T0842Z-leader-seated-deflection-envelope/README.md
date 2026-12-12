@@ -1,0 +1,7 @@
+# Foil Drum · seated leader deflection envelope
+
+[Exact fitted guide and rollers](https://github.com/techrote/entsta-maps/commit/643b34725e39b08e5ca2f2e07af95de1e203e71d), source blend `088c72c33f23ca283f38afa72845d06083e1fd0d`. Independent sensitivity test on a copy; no mesh saved or replaced. [Script](envelope.py) · [all offsets](clearance.json). Blender 4.3.2: `blender -b source.blend --python-exit-code 3 --python envelope.py`.
+
+Use the seated topology, evaluate the actual solidified leader surface, translate each internal leader row in local Z by a sinusoid through the length, and hold both attachment rows byte-exact. This is a **sag sensitivity control**, not a simulation or actual take-up. Forty-six offsets, −40 to +50 mm in 2 mm steps. Zero face-pair intersections at −6 through +24 mm inclusive on sampled grid. The first failing downwards position was −8 mm against the pinch roller (6 surface pair intersections), and +26 mm against the upper guide (4); large adverse offsets also fail. At zero both clear as previously reported. Nothing here measures signed clearance or continuous contact.
+
+If exploring a first small authored flex, start within the narrower −4 to +20 mm increments while keeping the measured positions of the first/last rows; then test actual reel draw, thickness, rub locations and changing vertex lengths. The primary vulnerability is downward sag toward the pinch roller, not the upper guide. Never use this as physical cloth, collision or tension qualification.
