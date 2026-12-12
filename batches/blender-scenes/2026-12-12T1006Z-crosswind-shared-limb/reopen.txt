@@ -1,0 +1,5 @@
+PASS: 108 ['Foils and gantry', 'Distant limb'] []
+Blender 4.3.2
+Read blend: "/tmp/cross1006/crosswind-shared-limb.blend"
+
+Blender quit
