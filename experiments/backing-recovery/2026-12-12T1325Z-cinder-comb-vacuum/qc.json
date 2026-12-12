@@ -1,0 +1,36 @@
+{
+  "dimensions": [
+    1774,
+    887
+  ],
+  "retained_support": 15627,
+  "changed": 15627,
+  "changed_outside": 0,
+  "support_box": [
+    1043,
+    204,
+    1316,
+    332
+  ],
+  "vacuum_sample_box": [
+    1050,
+    355,
+    1300,
+    375
+  ],
+  "vacuum_RGB": [
+    3,
+    5,
+    5
+  ],
+  "vacuum_p10": [
+    2.0,
+    5.0,
+    4.0
+  ],
+  "vacuum_p90": [
+    3.0,
+    6.0,
+    6.0
+  ]
+}
