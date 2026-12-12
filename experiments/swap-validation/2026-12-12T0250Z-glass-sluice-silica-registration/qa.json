@@ -1,0 +1,34 @@
+{
+  "source_blobs": {
+    "plate.png": "114efabea64150548087dc6d336d11d2ee3a8a1b",
+    "reveal.png": "e2729cd4df7a4a3c97df73fc5dab9007c7a64a6f",
+    "glass.png": "d2b858a7ba1cd63f13c3600e4d6c7b1c2635eaf9"
+  },
+  "native": [
+    1774,
+    887
+  ],
+  "overlay_origin": [
+    72,
+    9
+  ],
+  "glass_alpha": {
+    "clear": 1552200,
+    "partial": 20585,
+    "opaque": 753,
+    "alpha_32_224": 1397
+  },
+  "glass_nonzero": 21338,
+  "glass_pixels_outside_backing_support": 43,
+  "glass_pixels_changed_over_untouched_plate": 43,
+  "backing_pixels_uncovered_by_glass": 14675,
+  "total_pixels_altered": 34849,
+  "pixels_altered_outside_combined_support": 0,
+  "near_crop_half_open": [
+    72,
+    9,
+    377,
+    321
+  ],
+  "same_pose_only": true
+}
