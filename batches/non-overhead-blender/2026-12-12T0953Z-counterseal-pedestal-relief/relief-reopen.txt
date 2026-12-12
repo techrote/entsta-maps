@@ -1,0 +1,5 @@
+PASS self-contained, no machining helper in saved scene
+Blender 4.3.2
+Read blend: "counterseal-pedestal-relief.blend"
+
+Blender quit
