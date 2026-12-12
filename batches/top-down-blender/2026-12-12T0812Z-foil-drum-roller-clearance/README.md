@@ -1,0 +1,7 @@
+# Foil Drum · refitted leader guide
+
+[Editable revision](guide-clearance.blend) · [Nadir RGBA](nadir.png) · [close-up](inspection.jpg) · [numeric proof](clearance.json). Derived from [Foil Drum Leader](https://github.com/techrote/entsta-maps/commit/5e235899ac273121a943923477395bfd20913b81), source blend Git blob `1a71ff015bda7337bf339234366dee8827836583`; previous [vertex-only clearance witness](https://github.com/techrote/entsta-maps/commit/7b1869ef1d477e6c9c0975b4a1b499f444b3141f).
+
+The predicted pinch shift (+13.9 mm Y, −78.8 mm Z) cleared the actual solidified leader, but predicted free-guide shift still intersected 20 face pairs. Keep −64.3 mm Y and raise the free guide to +108.6 mm Z (32 mm above the prior proposal). Refit both yokes from their original lower mounts to the moved axle. No foil deformation, axis reroute or footprint change to the other 98 objects. Blender 4.3.2 Cycles, 36 samples, paired 1160×600 views. Reopen succeeded.
+
+Actual evaluated-mesh BVH reported 210/190 intersecting face pairs on the baseline for guide/pinch, zero over the sampled 108 integer frames after refit. This removes geometric penetration in the inherited pose/motion, not proof of threading, clearance under reel take-up, contact forces or collision in Godot. Blank frames do not exercise motion the rig does not possess. Next: independently track a taut leader during reel take-up and solve a convincing touch/rest geometry without reintroducing interpenetration. [Rebuild](fix.py) against the exact pinned Blender input.

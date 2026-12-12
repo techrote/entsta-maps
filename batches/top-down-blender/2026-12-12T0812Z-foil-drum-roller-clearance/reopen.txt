@@ -1,0 +1,5 @@
+PASS self-contained guide, leader and rollers reopened
+Blender 4.3.2
+Read blend: "/tmp/drum0812/guide-clearance.blend"
+
+Blender quit

@@ -1,0 +1,24 @@
+{
+  "surface_overlaps_before": {
+    "Free guide roller": 210,
+    "Pinch roller": 190
+  },
+  "maximum_by_roller": {
+    "Free guide roller": 0,
+    "Pinch roller": 0
+  },
+  "frames": 108,
+  "offset_xyz_m": {
+    "Free guide roller": [
+      0,
+      -0.0643,
+      0.1086
+    ],
+    "Pinch roller": [
+      0,
+      0.0139,
+      -0.0788
+    ]
+  },
+  "untouched_objects": 98
+}
