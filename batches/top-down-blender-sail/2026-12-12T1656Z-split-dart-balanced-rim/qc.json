@@ -1,0 +1,104 @@
+{
+  "top": [
+    {
+      "code_peak_p95": 250.0,
+      "near_white": 3132,
+      "rgb_mean": 191.78320019534655,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 0.0,
+      "upper_factor": 1
+    },
+    {
+      "code_peak_p95": 245.0,
+      "near_white": 809,
+      "rgb_mean": 188.08206881315334,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 3.2272558828979063,
+      "upper_factor": 0.65
+    },
+    {
+      "code_peak_p95": 241.0,
+      "near_white": 159,
+      "rgb_mean": 184.4766688759433,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 6.229544191217343,
+      "upper_factor": 0.4
+    },
+    {
+      "code_peak_p95": 239.0,
+      "near_white": 136,
+      "rgb_mean": 171.63531819397448,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 17.265934778580693,
+      "upper_factor": 0
+    }
+  ],
+  "under": [
+    {
+      "code_peak_p95": 236.0,
+      "near_white": 685,
+      "rgb_mean": 105.97106335159432,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 0.0,
+      "upper_factor": 1
+    },
+    {
+      "code_peak_p95": 236.0,
+      "near_white": 683,
+      "rgb_mean": 105.93252797677576,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 0.49968342644320296,
+      "upper_factor": 0.65
+    },
+    {
+      "code_peak_p95": 236.0,
+      "near_white": 686,
+      "rgb_mean": 105.8876714894414,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 0.7320111731843575,
+      "upper_factor": 0.4
+    },
+    {
+      "code_peak_p95": 236.0,
+      "near_white": 688,
+      "rgb_mean": 105.96902654867256,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 1.5646927374301676,
+      "upper_factor": 0
+    }
+  ],
+  "nadir": [
+    {
+      "code_peak_p95": 243.0,
+      "near_white": 646,
+      "rgb_mean": 182.27239391361874,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 0.0,
+      "upper_factor": 1
+    },
+    {
+      "code_peak_p95": 243.0,
+      "near_white": 534,
+      "rgb_mean": 180.94835396780394,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 1.5590353065205933,
+      "upper_factor": 0.65
+    },
+    {
+      "code_peak_p95": 243.0,
+      "near_white": 495,
+      "rgb_mean": 179.93545663610874,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 2.5403468157833244,
+      "upper_factor": 0.4
+    },
+    {
+      "code_peak_p95": 243.0,
+      "near_white": 387,
+      "rgb_mean": 178.34258891724159,
+      "alpha_changes": 0,
+      "covered_rgb_mae": 4.808099251699571,
+      "upper_factor": 0
+    }
+  ]
+}
