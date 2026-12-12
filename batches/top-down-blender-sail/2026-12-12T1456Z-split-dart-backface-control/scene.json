@@ -1,0 +1,11 @@
+{
+  "same_existing_world_matrices": 39,
+  "thin_film_link_unchanged": true,
+  "transmission_link_unchanged": true,
+  "multiplier": [
+    0.62,
+    0.91,
+    1.0
+  ],
+  "samples": 28
+}

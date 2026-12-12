@@ -1,0 +1,32 @@
+{
+  "upper": {
+    "size": [
+      572,
+      348
+    ],
+    "alpha_difference_count": 30,
+    "zero_alpha_pixels": 163058,
+    "partial": 30108,
+    "partial_rgb_mean": 0.0011071254594570657,
+    "peak_delta": 13.0,
+    "alpha_max_error": 5,
+    "alpha_mean_error": 0.00022104332449160034,
+    "alpha_error_over_8_count": 0,
+    "zero_membership_changes": 0
+  },
+  "underside": {
+    "size": [
+      572,
+      348
+    ],
+    "alpha_difference_count": 16103,
+    "zero_alpha_pixels": 163239,
+    "partial": 29912,
+    "partial_rgb_mean": 0.16619862708389052,
+    "peak_delta": 84.0,
+    "alpha_max_error": 14,
+    "alpha_mean_error": 0.28992846234225544,
+    "alpha_error_over_8_count": 128,
+    "zero_membership_changes": 0
+  }
+}
