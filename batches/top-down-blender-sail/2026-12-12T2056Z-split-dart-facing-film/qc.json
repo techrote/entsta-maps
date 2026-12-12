@@ -1,0 +1,32 @@
+{
+  "upper": {
+    "alpha_diff": 165,
+    "clear_px": 129278,
+    "partial_support": 22887,
+    "partial_RGB_MAE": 0.034328075617890794,
+    "partial_RGB_peak": 11,
+    "partial_RGB_over4": 5,
+    "partial_peak_channel_before_p95": 241.0,
+    "partial_peak_channel_after_p95": 241.0
+  },
+  "under": {
+    "alpha_diff": 170,
+    "clear_px": 129440,
+    "partial_support": 22709,
+    "partial_RGB_MAE": 0.03274766245394631,
+    "partial_RGB_peak": 6,
+    "partial_RGB_over4": 2,
+    "partial_peak_channel_before_p95": 236.0,
+    "partial_peak_channel_after_p95": 236.0
+  },
+  "nadir": {
+    "alpha_diff": 5,
+    "clear_px": 108966,
+    "partial_support": 42079,
+    "partial_RGB_MAE": 0.0008396904235683675,
+    "partial_RGB_peak": 2,
+    "partial_RGB_over4": 0,
+    "partial_peak_channel_before_p95": 243.0,
+    "partial_peak_channel_after_p95": 243.0
+  }
+}
