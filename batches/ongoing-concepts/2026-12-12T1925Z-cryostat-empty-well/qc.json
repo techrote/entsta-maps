@@ -1,0 +1,33 @@
+{
+  "native_parent": [
+    1774,
+    887
+  ],
+  "native_donor": [
+    1151,
+    1367
+  ],
+  "origin": [
+    208,
+    283
+  ],
+  "size": [
+    72,
+    74
+  ],
+  "donor_y_shift_native": -2,
+  "cavity": [
+    244.2,
+    320,
+    29.4,
+    30.5
+  ],
+  "support": 2819,
+  "off_changed": 2769,
+  "off_exact_outside_cavity": true,
+  "on_guard_count": 2447,
+  "on_guard_exact": true,
+  "on_changed": 2820,
+  "rotor_outside_cavity": 62,
+  "gap_mae_to_occupied": 11.030651340996169
+}
