@@ -1,0 +1,343 @@
+{
+  "geometry": 51,
+  "positions": 81,
+  "step_m": 0.025,
+  "polygon_sides": 128,
+  "pin_length": 0.72,
+  "tests": [
+    {
+      "datum": "Datum main bore",
+      "radius": 3.0,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.0,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.0,
+      "offset": [
+        0.15,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.0,
+      "offset": [
+        0.15,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.3,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.3,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.3,
+      "offset": [
+        0.15,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {
+        "Exposed bearing bronze race": [
+          46,
+          21,
+          66
+        ]
+      }
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.3,
+      "offset": [
+        0.15,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Exposed bearing bronze race": [
+          42,
+          30,
+          71
+        ]
+      }
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.45,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {
+        "Exposed bearing bronze race": [
+          46,
+          21,
+          66
+        ]
+      }
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.45,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Exposed bearing bronze race": [
+          62,
+          13,
+          74
+        ]
+      }
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.45,
+      "offset": [
+        0.15,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {
+        "Stepped bearing lower housing": [
+          42,
+          8,
+          49
+        ],
+        "Exposed bearing bronze race": [
+          46,
+          21,
+          66
+        ]
+      }
+    },
+    {
+      "datum": "Datum main bore",
+      "radius": 3.45,
+      "offset": [
+        0.15,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Stepped bearing lower housing": [
+          52,
+          10,
+          61
+        ],
+        "Exposed bearing bronze race": [
+          59,
+          20,
+          78
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.27,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.27,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.27,
+      "offset": [
+        0.03,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.27,
+      "offset": [
+        0.03,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          27,
+          15,
+          41
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.3,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {}
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.3,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          52,
+          15,
+          66
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.3,
+      "offset": [
+        0.03,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          54,
+          14,
+          67
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.3,
+      "offset": [
+        0.03,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          42,
+          14,
+          55
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.33,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          54,
+          14,
+          67
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.33,
+      "offset": [
+        0,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          54,
+          14,
+          67
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.33,
+      "offset": [
+        0.03,
+        0
+      ],
+      "tilt_deg": 0.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          56,
+          13,
+          68
+        ]
+      }
+    },
+    {
+      "datum": "Datum surviving lug",
+      "radius": 0.33,
+      "offset": [
+        0.03,
+        0
+      ],
+      "tilt_deg": 5.0,
+      "contacts": {
+        "Separate surviving anchor eye": [
+          54,
+          14,
+          67
+        ]
+      }
+    }
+  ]
+}
