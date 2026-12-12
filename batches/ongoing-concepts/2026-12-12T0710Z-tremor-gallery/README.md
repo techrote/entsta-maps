@@ -1,0 +1,13 @@
+# The Tremor Gallery
+
+[Native original plate](tremor-gallery.png), 1774×887 RGB, `98cfc0751d16c10342bc57833308e171456b39e6`. Original ImageGen with no donor pixels. A stratum of cracked basalt hangs behind three separate spring-suspended mass chambers. Rust, dark green steel, purple excavated rock, a teal vein and sparing red lamps differentiate the depth bands without a second navigation axis. The lower void is visual backing, not a second confirmed route.
+
+Reviewed whole image and native crop (620,170)–(1010,490). Approximate eye-gauged under-bridge band y=455–550; open right threshold and a small drone read immediately. The large illustrated vehicle blocks much of the lower visual channel, and the far-left doorway is partial/uncertain. **Hold for through-flight or authored route:** separate and remove the large baked vehicle, retain it only as scale context, then recover behind it and test the left portal against a chosen planar actor envelope. Good sectional rolling/drone reference, not a playable map, actual collider or certified aerial lane. Potential next isolated module: center mass, upper spring and hanger vs stationary rails.
+
+Tags: broadside, interior, basalt, suspended machinery, industrial archaeology, recessed foreground, constrained passage.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Original Entropy Station sectional interior "The Tremor Gallery". Strict flat broadside elevation cutaway, wide 2:1, large heavy side-scrolling thruster-vehicle and hovering drone scale, no floor plane, top-down surface or receding vanishing point. Two huge unrelated geological mass edges, a cracked pale basalt seismic test vault fused to dead green-painted bulkheads. Above the continuous mostly dark negative-space through-route, overhead three asymmetrical suspended counter-mass chambers in spring cradles, late industrial bronze collars and black insulated leads; unevenly fractured upper rock with thin rich teal mineral seam and small glowing ruby inspection lamps. Below the route, dark violet exposed stone footing, thin readable flat bridge and partially excavated bed, huge open recess near x=.63 below flight level. Route from left through middle to far-right vacuum threshold, dark under rust bronze beams, 25% picture height clearance most of the way, one tiny unlabelled white service drone near right for scale. Interesting chunky silhouette, strong spare lighting not neon and no flat solid color ground bricks. One elevation plane, highly fine-grained layered materials and coherent cross-section hierarchy, no baked words, logos, UI, foreground person or disorienting perspective.
+
+</details>
