@@ -1,0 +1,227 @@
+{
+  "native_plate": [
+    1774,
+    887
+  ],
+  "crop_size": [
+    185,
+    184
+  ],
+  "origin": [
+    253,
+    146
+  ],
+  "flight_band_y": [
+    361,
+    559
+  ],
+  "opaque": 22005,
+  "transparent": 11359,
+  "partial": 676,
+  "enclosed_exact_zero_cells": 0,
+  "empty_backing_available": false,
+  "shift_cases": [
+    {
+      "offset": [
+        -12,
+        -6
+      ],
+      "changed_source_pixels": 22652,
+      "old_opaque_baked_pixels_outside_new_alpha": 2361,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        -8,
+        -6
+      ],
+      "changed_source_pixels": 22661,
+      "old_opaque_baked_pixels_outside_new_alpha": 1667,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        0,
+        -6
+      ],
+      "changed_source_pixels": 22626,
+      "old_opaque_baked_pixels_outside_new_alpha": 808,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        8,
+        -6
+      ],
+      "changed_source_pixels": 22663,
+      "old_opaque_baked_pixels_outside_new_alpha": 1669,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        12,
+        -6
+      ],
+      "changed_source_pixels": 22652,
+      "old_opaque_baked_pixels_outside_new_alpha": 2343,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        -12,
+        0
+      ],
+      "changed_source_pixels": 22632,
+      "old_opaque_baked_pixels_outside_new_alpha": 2005,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        -8,
+        0
+      ],
+      "changed_source_pixels": 22637,
+      "old_opaque_baked_pixels_outside_new_alpha": 1257,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        0,
+        0
+      ],
+      "changed_source_pixels": 0,
+      "old_opaque_baked_pixels_outside_new_alpha": 0,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        8,
+        0
+      ],
+      "changed_source_pixels": 22649,
+      "old_opaque_baked_pixels_outside_new_alpha": 1266,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        12,
+        0
+      ],
+      "changed_source_pixels": 22652,
+      "old_opaque_baked_pixels_outside_new_alpha": 2022,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        -12,
+        6
+      ],
+      "changed_source_pixels": 22638,
+      "old_opaque_baked_pixels_outside_new_alpha": 2364,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        -8,
+        6
+      ],
+      "changed_source_pixels": 22653,
+      "old_opaque_baked_pixels_outside_new_alpha": 1695,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        0,
+        6
+      ],
+      "changed_source_pixels": 22619,
+      "old_opaque_baked_pixels_outside_new_alpha": 817,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        8,
+        6
+      ],
+      "changed_source_pixels": 22651,
+      "old_opaque_baked_pixels_outside_new_alpha": 1662,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    },
+    {
+      "offset": [
+        12,
+        6
+      ],
+      "changed_source_pixels": 22661,
+      "old_opaque_baked_pixels_outside_new_alpha": 2349,
+      "flight_band_changes": 0,
+      "outside_moved_alpha_changes": 0
+    }
+  ],
+  "registration": {
+    "offset": [
+      0,
+      0
+    ],
+    "changed_source_pixels": 0,
+    "old_opaque_baked_pixels_outside_new_alpha": 0,
+    "flight_band_changes": 0,
+    "outside_moved_alpha_changes": 0
+  },
+  "selected_shift": {
+    "offset": [
+      8,
+      0
+    ],
+    "changed_source_pixels": 22649,
+    "old_opaque_baked_pixels_outside_new_alpha": 1266,
+    "flight_band_changes": 0,
+    "outside_moved_alpha_changes": 0
+  },
+  "representative_crop": [
+    165,
+    93,
+    605,
+    525
+  ],
+  "required_shift_sweep_overscan_xy": [
+    12,
+    6
+  ],
+  "where_originals_are": {
+    "plate.png": [
+      "9d6b79286e2ebdf8005278d5fac7d4e8cdaf0558",
+      "batches/ongoing-concepts/2026-12-12T2100Z-ash-lantern-loom/ash-lantern-loom.png",
+      "4102790a2ee94d656ed1aef4d3de6647f1feb3db"
+    ],
+    "reel.png": [
+      "a4777271de443f63d031e68aaab2834b3eac15ec",
+      "batches/ongoing-concepts/2026-12-12T2120Z-ash-lantern-reel-layer/reel-only.png",
+      "28d5672459de6c1911da9ce93e6d9632464753af"
+    ],
+    "cutout.json": [
+      "a4777271de443f63d031e68aaab2834b3eac15ec",
+      "batches/ongoing-concepts/2026-12-12T2120Z-ash-lantern-reel-layer/cutout.json",
+      "c68d42a23a664ebb93a8ff806c566f832123deef"
+    ]
+  },
+  "preview_blobs": {
+    "map-pair.jpg": "8b866f9a8ac1dc7c837000a50cfc0efdbe8c6904",
+    "ship-crop.jpg": "4fb3814d92eb0241e5b5a2d636b0d454a882992d",
+    "edge-mattes.jpg": "2f3e33b684f58b34e6125dc50b2dc600497caeb9"
+  }
+}
