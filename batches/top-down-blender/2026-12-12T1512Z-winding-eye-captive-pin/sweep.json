@@ -1,0 +1,12 @@
+{
+  "samples": 181,
+  "step_m": 0.005,
+  "axis": [
+    5.184000015258789,
+    4.6539998054504395
+  ],
+  "pin_radius_m": 0.245,
+  "collar_radius_m": 0.36,
+  "old_transform_count": 58,
+  "intersections": {}
+}
