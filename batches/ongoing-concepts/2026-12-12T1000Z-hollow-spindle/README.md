@@ -1,0 +1,13 @@
+# The Hollow Spindle
+
+[Native original](the-hollow-spindle.png) · Git blob `de1514a67c18e75754f82d9ea2e9959358b4032d`
+
+12 December 2026, 10:00 UTC schedule slot. One built-in ImageGen generation with no input picture; art-direction witnesses from the lane were used as brief only. This is environment art, not a playable map or runtime evidence.
+
+**Tags:** exterior, orbital, orthographic broadside, pale ceramic, negative space, repair-yard
+
+1774 × 887 RGB, unchanged native, origin upper left; no alpha, scale or placement set. Visually side-on with a small craft near the west edge and the lower keel ending before mid-frame. Rows y400–519 inclusive had maximum RGB channel 29 across all columns. This is a conservative 120 px dark witness within a visually wider channel, not a collision mask. Thumbnail and native crop show open side edges and no readable signage. No reconnecting alternate route claimed. Next: test a planar hull envelope at both ports and keep upper spindle teeth out of the lane.
+
+## Exact prompt
+
+> Create one standalone original ENTROPY STATION 2:1 gameplay concept plate, The Hollow Spindle. Strict orthographic broadside, screen X is flight axis, screen Y altitude; massive disassembled orbital flywheel seen edge-on, not a ring vanishing into perspective. Landmark: paired vertically stacked salt-white ceramic spindles held far ABOVE the flight line by black ribbed cantilevers, and an old dull-copper balancing keel tucked far BELOW it. Deliberately asymmetrical: upper line changes from fine visible tension tendons at the left to a weighty broken spindle at the right; lower silhouette descends into open black instead of hemming the entire route. Preserve the central horizontal 27% of image as uninterrupted, connected dark vacuum from BOTH extreme edges, no floating debris, stars, posts or light shafts in this band, ample vertical margin for a tiny craft to turn. A single tiny quiet warm ship near one edge just above the dark band, scale cue only, no trail. Upper and lower forms face the picture plane; no foreshortened floors, axial tunnels, rooms, vanishing point, text, lettering, UI, overlays, labels, borders or panels. Social history solely through burnished handling surfaces and obsolete bolted palimpsests. Closely controlled palette: oxidized umber, cold bone ceramic, fine pinpricks of ochre on machinery only, dark slate vacuum. Fine painterly technical detail concentrated in structures, readable silhouettes at thumbnail distance, separate far high planetary limb above all navigation space. Edges of plate remain open at flight altitude. Render a single wide landscape image.
