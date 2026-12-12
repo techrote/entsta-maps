@@ -1,0 +1,49 @@
+{
+  "source_native": [
+    1774,
+    887
+  ],
+  "crop": [
+    574,
+    577
+  ],
+  "origin": [
+    1200,
+    310
+  ],
+  "donor_native": [
+    1254,
+    1254
+  ],
+  "exposed_support_box": 326,
+  "changed": 42231,
+  "outside_changed": 0,
+  "support_pixels": 45630,
+  "lip_rows": [
+    {
+      "x": 1599,
+      "old": 561,
+      "new": 594
+    },
+    {
+      "x": 1645,
+      "old": 520,
+      "new": 592
+    },
+    {
+      "x": 1690,
+      "old": 484,
+      "new": 591
+    },
+    {
+      "x": 1730,
+      "old": 484,
+      "new": 591
+    },
+    {
+      "x": 1760,
+      "old": 486,
+      "new": 591
+    }
+  ]
+}

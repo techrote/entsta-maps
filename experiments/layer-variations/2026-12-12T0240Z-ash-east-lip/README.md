@@ -1,0 +1,15 @@
+# Ash Meridian · lower eastern shelf lip
+
+02:40 UTC slot · **Fixed-camera side-on profile test**, not collision or a runtime layer. [Original 1774×887 RGB plate](https://github.com/techrote/entsta-maps/blob/5c1c006857b64d415f59d3e9d64efafc5f685dfa/batches/ongoing-concepts/2026-12-12T0100Z-ash-meridian/the-ash-meridian.png), `e87d0bb43a4cba94b1fcb58db6c495d39118631d`. Exact 574×577 donor reference crop x=[1200,1774), y=[310,887), `492b66fc6e3e7ccd9145926bdb3e9a0d7c433f7a`.
+
+The [ImageGen donor](donor.png), 1254×1254 RGB, `f9778ceb8dbd6570584d21cbc362f1c3a690d1d1`, was resized once to the native crop and feathered only along the lower lip support. [Straight RGBA patch](east-lip.rgba.png), `b57b3e0fc3469809cd9623d2d0e496273b4c97a7`, registers at (1200,310); apply only once over original. [Full-resolution seam comparison](east-lip-compare.jpg) `b166c113ab0d249627f2d113ec3545cb8bda77f3`; [exact composition](compose.py) and [QA](qa.json).
+
+A first mask left a ghost tip; moving the feather to an earlier, lower part of the ramp removed the tall echo. At map scale the approach reads wider and the top lip and antenna stay fixed; at the native seam the replacement is flatter and thinner than the requested 55 px and has a short blended edge, not seamless. The illustrative bright lower-shelf witness drops y=484→591 at x=1690 and x=1730 (+107 px), and y=486→591 at x=1760 (+105 px); x=1599 drops only 33 px. These are native-pixel art comparisons, not a verified mover envelope. **42,231 pixels changed inside 45,630 support pixels; zero outside.** No adjacent tile, swept collision, calibrated parallax or game admission. Next: recover a chunkier material lip and evaluate its geometric rise against the actual flight mover before using this corridor as a tile seam.
+
+Tags: `side-on` `exit aperture` `bounded replacement` `unchanged upper lip` `needs seam work`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Edit this exact square crop of a flat side-on orbital structure. Keep the camera, lighting, colors, black vacuum backdrop, lower pale crag with copper cracks, attached lower rust antenna rocks, and the partial upper ledge at top right unchanged. The only change: flatten and lower by about 55 native pixels the far-right up-curved chalk-white lower-shelf lip. In the reference 574x577 crop, the shelf ends at row ~174 along the right edge; the new pale chipped crest here should reach the same right edge at row ~232, keeping a wide horizontal vacuum passage. Blend the lower shield from approximately local x=390 across to the right edge without moving the lower dangling antenna or the deep face below y=290. Remove the old upper tip cleanly into the same dim near-black vacuum, with convincing fresh layered ceramic cleavage along the new edge and a little ochre dust staining only in the chips. No new structure, bridge, text, ship, star clusters, asteroids, or reframing. This result will be clipped to a small silhouette range to preserve original pixels elsewhere.
+
+</details>
