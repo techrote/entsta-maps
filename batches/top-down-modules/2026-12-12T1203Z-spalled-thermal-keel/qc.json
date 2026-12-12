@@ -1,0 +1,24 @@
+{
+  "size": [
+    1312,
+    1199
+  ],
+  "bbox": [
+    25,
+    19,
+    1284,
+    1175
+  ],
+  "alpha_zero": 982758,
+  "alpha_partial": 590141,
+  "alpha_opaque": 189,
+  "core_count": 528890,
+  "core_exact_opaque": 0,
+  "holes": [
+    31110,
+    1356,
+    1000,
+    130
+  ],
+  "sha256": "89b3507fe0c3308e4d635e4b8b0f217f9b94a68523efc068da60d3f4aba75cda"
+}
