@@ -1,0 +1,78 @@
+{
+  "interval_frames": 0.25,
+  "poses": 481,
+  "moving": 3,
+  "fixed": 51,
+  "fixed_transforms": 58,
+  "intersections": [],
+  "reseat_exact_approx": true,
+  "positive_overlap_control": [
+    [
+      "Captive eye pin (optional)",
+      "Separate surviving anchor eye"
+    ]
+  ],
+  "keys": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      13,
+      0,
+      0,
+      0
+    ],
+    [
+      25,
+      0.01,
+      0.035,
+      4.5
+    ],
+    [
+      48,
+      0.02,
+      0.46,
+      4.5
+    ],
+    [
+      61,
+      0.02,
+      0.9,
+      3.5
+    ],
+    [
+      72,
+      0.02,
+      0.9,
+      3.5
+    ],
+    [
+      88,
+      0.02,
+      0.46,
+      4.5
+    ],
+    [
+      109,
+      0.01,
+      0.035,
+      4.5
+    ],
+    [
+      117,
+      0,
+      0,
+      0
+    ],
+    [
+      121,
+      0,
+      0,
+      0
+    ]
+  ],
+  "fps": 24
+}

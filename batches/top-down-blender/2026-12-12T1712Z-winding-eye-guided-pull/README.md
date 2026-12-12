@@ -1,0 +1,13 @@
+# Winding Eye · guided withdrawal and return
+
+A saved editable Blender action on the native [bronze pull eye source](https://github.com/techrote/entsta-maps/tree/d9e2e8fdc47826cfde1453fdf02b5297798623b8/batches/top-down-blender/2026-12-12T1612Z-winding-eye-bronze-pull-eye), exact source blend blob `75df9f70e8b1e7f5f856c5ed9b87ec1d97bb96f5`. The [independent tilt tests](https://github.com/techrote/entsta-maps/commit/a247e86bce308089524ee0d257a9b0a066ea9369) bracketed shaft contact. No new geometry, textures or camera model. World Z is withdrawal, world X guides a slight offset and world Y is the single rotation axis. Ring, damaged lower rail, surviving copper eye and original anchor location preserve the source silhouette. Seating/shaft dimensions are authored scenic units, not recovered mechanism specifications.
+
+At 24 fps, the held start eases into a small guided cant, opens to 0.9 authored metres, dwells, and reseats. The movable shaft, boss and handle remain one branch. Maximum declared tilt 4.5° and offset 20mm. Both ends intentionally dwell; a loop can repeat without a jump but is not a timed game mechanic. [End position, 3/4](drawn.png) shows the shaft raised while the bronze datum below stays fixed. [Loaded angle](tension.png) and [seated nadir](nadir.png) are 852×779 actual RGBA renders at (0,0), with 153,627 true-alpha-zero pixels in the nadir hole and 39,003 in both oblique plate holes. Light/dark inspection of native pull-eye crop confirmed separate eye, shaft and seat; no baked text or floor. Native nadir support bounds (72,36)–(802,726), half-open.
+
+[Sample proof](qc.json) · [Rebuild script](animate.py). 481 actual animation evaluation samples at quarter-frame intervals, three moving visual meshes against 51 fixed evaluated meshes/curves, with no triangle-surface overlap and 58 nonmoving transforms unchanged. At 8° on the stationary positive control, the original shaft hits the surviving eye. Reopened in Blender 4.3.2, action and 61 objects present, assembly linked, no external libraries; frame 61 is +0.9 and frame 121 returns to the seating origin. No continuous clearance, forces, Godot, or player-use qualification. No GLB issued for the edited action: interpolation and geometry ownership must be checked separately on export. Next test exported animation poses and closed-hole masks before reuse.
+
+## Published blobs
+- [winding-eye-guided-pull.blend](winding-eye-guided-pull.blend) `dd6b25707ae2d4a73486bcbb23db6052cd889b80`
+- [nadir.png](nadir.png) `053688d7234cdb9d07ec39b048c1bb30f442b2d5`
+- [tension.png](tension.png) `52f148a7c6943c01e53b17e9d90c8c92d55c3ef3`
+- [drawn.png](drawn.png) `538794339b08cb2a407511772f9b5feab804c14c`
