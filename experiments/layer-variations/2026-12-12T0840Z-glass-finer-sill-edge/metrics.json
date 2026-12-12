@@ -1,0 +1,46 @@
+{
+  "known_fixed_rows_and_outside_preserved": 173806,
+  "changed_pixels": 2009,
+  "witness_core": 3518,
+  "bright_before": 1109,
+  "bright_after": 23,
+  "source_anchors": [
+    [
+      108,
+      319
+    ],
+    [
+      201,
+      319
+    ],
+    [
+      211,
+      325
+    ],
+    [
+      218,
+      328
+    ],
+    [
+      365,
+      328
+    ],
+    [
+      376,
+      321
+    ],
+    [
+      386,
+      319
+    ],
+    [
+      401,
+      319
+    ]
+  ],
+  "origin": [
+    760,
+    40
+  ],
+  "release": false
+}
