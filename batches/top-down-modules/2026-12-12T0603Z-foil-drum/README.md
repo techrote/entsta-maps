@@ -1,0 +1,11 @@
+# Foil Drum · salvage transfer fitting
+
+[Unmodified native foil-drum.png](foil-drum.png), blob `69f0deae5eb806805a57413b57ede2ad638056ec`.
+
+One reusable compact take-up spool with a thick bored fork, a sheared right clevis, captive connecting yokes and a glinting strip of shredded foil. Strict overhead plan; no scale or mating tolerance assigned. Native canvas 1774×887, straight RGBA. Full nonzero bounds touching three edges (0,0–1764,887) reflect faint residue; the metal body itself has authored breathing margin. 847,532 zeros; 611,254 pixels at alpha≥245; only 1,051 at 255. Bored fork at (339,478) alpha 0 and opposite yoke at (1125,782) alpha 0. Representative barrel/frame values are 250–253; foil sample at (1620,210) is 1 and adjacent film at (1494,275) is 251. Dark/light matte review passes the large openings but hard material is not cleanly isolated from the low-alpha halo. **HOLD as an interchangeable module** until a material-specific matte hardens the iron while preserving the foil edge. Source style only: [Heliograph Wreckfold](https://github.com/techrote/entsta-maps/tree/07c275e9481e36a32ff236f2b623d8c75319c5ce/batches/top-down-concepts/2026-12-12T0330Z-heliograph-wreckfold). Tags: overhead, foil, winding drum, clevis, true alpha, matte hold.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Strict orthographic straight-down alpha cutout for a science fiction orbital salvage asset: a compact narrow dark-metal foil rolling drum and two staggered snap yokes, only one reusable module, not a scene. A long horizontal direction with a bronze winding spool seated in a simple asymmetric carbon truss spine; left socket is a thick three-prong fork with clear bore, right an incomplete broken clevis with clearly empty slot. On one upper corner a small peeled crescent of shredded paper-thin cyan-lilac solar film, true translucent slivers and two obvious real holes. Antique copper pinned joints, tiny recessed enamel rivets. Top-down 90 degree nadir, flat projection, no underside, sky, signs, text, shadow, stars or floor. Dark and light matte friendly. True transparent alpha zero in all voids, mostly opaque solid hardware, partial only thin film and natural antialiasing. Limited palette, pleasing distinctive silhouette, 2:1.
+
+</details>
