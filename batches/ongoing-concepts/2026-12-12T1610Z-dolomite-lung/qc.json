@@ -1,0 +1,29 @@
+{
+  "dims": [
+    1774,
+    887
+  ],
+  "full_width_dark_rows": [
+    346,
+    520
+  ],
+  "count": 174,
+  "threshold": "maxRGB>45, <=5 pixels per row",
+  "flyer_mask": [
+    1082,
+    423,
+    1190,
+    462
+  ],
+  "nonscale_cue_hot": 0,
+  "edge_hot": [
+    0,
+    0
+  ],
+  "native_crop": [
+    1000,
+    286,
+    1397,
+    588
+  ]
+}
