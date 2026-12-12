@@ -1,0 +1,34 @@
+{
+  "plan": {
+    "size": [
+      572,
+      348
+    ],
+    "common": 60902,
+    "mean_RGB_delta": 10.85523190261951,
+    "lower_alpha_foil": 50162,
+    "enclosed_shared_clear_sorted": [
+      1685,
+      1682,
+      1682,
+      1661,
+      754
+    ]
+  },
+  "grazing": {
+    "size": [
+      572,
+      348
+    ],
+    "common": 35672,
+    "mean_RGB_delta": 11.644511101143754,
+    "lower_alpha_foil": 26338,
+    "enclosed_shared_clear_sorted": [
+      888,
+      876,
+      446,
+      381,
+      198
+    ]
+  }
+}
