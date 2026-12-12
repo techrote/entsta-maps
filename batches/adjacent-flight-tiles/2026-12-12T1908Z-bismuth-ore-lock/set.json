@@ -1,0 +1,33 @@
+{
+  "parent_origin": [
+    0,
+    0
+  ],
+  "east_origin": [
+    1774,
+    0
+  ],
+  "source_shape": [
+    1486,
+    1058
+  ],
+  "intended_cut": [
+    280,
+    0,
+    530,
+    420
+  ],
+  "native_window": [
+    0,
+    455,
+    250,
+    875
+  ],
+  "lower_before": 36.7484126984127,
+  "lower_after": 51.338095238095235,
+  "rim_before": 45.68787878787879,
+  "rim_after": 59.9,
+  "flight_before": 0.5283018867924528,
+  "flight_after": 0.5283018867924528,
+  "changed_cells": 95829
+}
