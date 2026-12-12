@@ -1,0 +1,20 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "alpha_zero": 1557911,
+  "alpha_fractional": 6088,
+  "alpha_opaque": 9539,
+  "opaque_rgb_mismatches": 0,
+  "outside_mask_rgb_mismatches": 0,
+  "fractional_mean_abs_rgb": 9.7420608848007,
+  "fractional_over_8_any": 4818,
+  "all_support_mean_abs_rgb_rest": 3.7953328640600668,
+  "bound": [
+    1043,
+    204,
+    1316,
+    332
+  ]
+}
