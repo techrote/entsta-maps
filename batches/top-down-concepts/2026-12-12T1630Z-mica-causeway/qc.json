@@ -1,0 +1,61 @@
+{
+  "dims": [
+    1672,
+    941
+  ],
+  "true_zero": 972185,
+  "partial": 600402,
+  "opaque": 765,
+  "support_edges": [
+    521,
+    193,
+    153,
+    153
+  ],
+  "largest_bounded_holes": [
+    9988,
+    7595,
+    6340,
+    4604,
+    3630
+  ],
+  "route_sentinels": [
+    [
+      24,
+      485
+    ],
+    [
+      1647,
+      486
+    ]
+  ],
+  "strict_alpha_route_radius_px": 18,
+  "rigid_samples": [
+    [
+      700,
+      197,
+      251
+    ],
+    [
+      975,
+      196,
+      251
+    ],
+    [
+      1233,
+      796,
+      1
+    ],
+    [
+      1590,
+      768,
+      250
+    ]
+  ],
+  "radius_sensitivity_alpha_at_most": {
+    "0": 18,
+    "2": 51,
+    "8": 53,
+    "16": 53
+  }
+}
