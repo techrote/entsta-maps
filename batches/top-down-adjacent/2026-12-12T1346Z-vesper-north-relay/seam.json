@@ -1,0 +1,39 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "parent_north_support_gt16": [],
+  "neighbor_south_support_gt16": [
+    [
+      321,
+      362
+    ]
+  ],
+  "intersecting_columns_gt16": 0,
+  "max_shared_vacuum_span": [
+    457,
+    1162
+  ],
+  "neighbor_zero": 1299071,
+  "neighbor_opaque": 148,
+  "parent_left_tip": [
+    131,
+    7,
+    260,
+    30
+  ],
+  "parent_inner_tip": [
+    402,
+    13,
+    473,
+    30
+  ],
+  "neighbor_tip": [
+    316,
+    850,
+    362,
+    887
+  ],
+  "neighbor_right_end": []
+}
