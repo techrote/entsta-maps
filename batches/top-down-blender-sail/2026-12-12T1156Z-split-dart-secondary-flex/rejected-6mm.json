@@ -1,0 +1,31 @@
+{
+  "frames_evaluated_per_panel": 215,
+  "frame_span": [
+    1,
+    108
+  ],
+  "pin_vertices": [
+    1044,
+    1072
+  ],
+  "amplitude_m": 0.006,
+  "panels": {
+    "Independent port": {
+      "vertices": 1421,
+      "edges": 2628,
+      "max_edge_strain_fraction": 0.015052698849052422,
+      "max_pin_drift_m": 1.9351482786829777e-07,
+      "max_displacement_m": 0.00600000872874482,
+      "max_strain_frame": 56.0
+    },
+    "Independent starboard": {
+      "vertices": 1421,
+      "edges": 2618,
+      "max_edge_strain_fraction": 0.01509310219221693,
+      "max_pin_drift_m": 1.9351482786829777e-07,
+      "max_displacement_m": 0.006000017037064798,
+      "max_strain_frame": 53.5
+    }
+  },
+  "method": "Analytic two-key local-z flex about authored moving rest. All edge lengths compared against same-frame unmodified authored shape."
+}
