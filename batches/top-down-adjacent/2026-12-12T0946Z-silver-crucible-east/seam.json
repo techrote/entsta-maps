@@ -1,0 +1,50 @@
+{
+  "expected_origin": [
+    1774,
+    0
+  ],
+  "sizes": [
+    [
+      1774,
+      887
+    ],
+    [
+      1774,
+      887
+    ]
+  ],
+  "native_24px_edge_shared_open": [
+    [
+      0,
+      334
+    ],
+    [
+      343,
+      471
+    ],
+    [
+      515,
+      591
+    ],
+    [
+      600,
+      887
+    ]
+  ],
+  "last_west_column_opaque_runs": [],
+  "first_east_column_opaque_runs": [
+    [
+      475,
+      488
+    ],
+    [
+      504,
+      515
+    ]
+  ],
+  "east_clear": 1152868,
+  "east_partial": 420606,
+  "east_opaque": 64,
+  "radius8_outer_edges_connected": false,
+  "radius8_central_basin_in_outer_component": false
+}
