@@ -1,0 +1,9 @@
+# Silent Condenser Drift · two-placement scout validation
+
+Original [broadside](https://github.com/techrote/entsta-maps/commit/8100016bd0e6173ea05c6868a13c110d8a9c2cf4) blob `b95dddaa71e4100e3b9c00552b86430b5b666785`; [straight RGBA crop](https://github.com/techrote/entsta-maps/commit/a938f512f0b4e4072f732bbd2ab7db5854e52550) blob `f646c8102b0cafadc0c8bc3d2bfb0506f40805ef`; [shared backing](https://github.com/techrote/entsta-maps/commit/a6f331a20dc3252f08d06702c6beeae571475547) blob `df5e990906d3d47217de110e89d5382ad1e30b06`; [shifted candidate](https://github.com/techrote/entsta-maps/commit/c67eab93593a5b1314d435ae32647e45d40b8055) blob `84fb854e47b5b84e4c0d606b0bae8976cd701949`. Independent integer straight-alpha replay over the common backing at (1320,420) and (862,397): **zero disagreements** on both 1774×887 frames, including all unchanged areas. The 110×46 sprite has 3,824 zero, 503 fractional, 733 opaque cells. Wrong origins ±1 px change 1,250 horizontal or 1,325 vertical cells in either frame. This qualifies exact offline placement and recipe, not whether the inferred alpha is physically correct.
+
+[Native-scale pixels enlarged](witness.png): exact original, shifted version, dark control, then paper-light stress control. Last exposes a dark edge (109 fractional samples under max RGB145; some intentionally dark) and is not suitable for broad reuse without separating dark spill from structure. No background overscan: a preview shift of ±16 x / ±8 y would need 16 px on *both* lateral edges and 8 px on *both* vertical edges; rings and platforms need their own layers before proposing parallax. [Script](check.py) · [receipt](qc.json). Tags: broadside, offline swap, integer replay, fringe hold.
+
+- `check.py`: `0c3012535a2d73ee47bec53f39edee41895ffbc0`
+- `qc.json`: `4f2f0a819942189834bf83daa11b6e577bbebdda`
+- `witness.png`: `7bbc118349f946b9d5a075b4348149159da60133`

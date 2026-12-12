@@ -1,0 +1,41 @@
+{
+  "native": [
+    1774,
+    887
+  ],
+  "zero_fractional_opaque": [
+    3824,
+    503,
+    733
+  ],
+  "(1320, 420)": {
+    "mismatches": 0,
+    "max_channel_error": 0,
+    "one_px_wrong_origin_changed": {
+      "(1, 0)": 1250,
+      "(-1, 0)": 1250,
+      "(0, 1)": 1325,
+      "(0, -1)": 1325
+    }
+  },
+  "(862, 397)": {
+    "mismatches": 0,
+    "max_channel_error": 0,
+    "one_px_wrong_origin_changed": {
+      "(1, 0)": 1250,
+      "(-1, 0)": 1250,
+      "(0, 1)": 1325,
+      "(0, -1)": 1325
+    }
+  },
+  "overscan": {
+    "assumed_shift_px": [
+      16,
+      8
+    ],
+    "needed_left_right": 16,
+    "needed_top_bottom": 8,
+    "already_present": 0
+  },
+  "light_control_dark_fringe_fractional_count": 109
+}
