@@ -1,0 +1,22 @@
+{
+  "changed": 52366,
+  "flight_band_changed": 0,
+  "shifts": {
+    "8,0": {
+      "rgb_leak": 2002,
+      "old_footprint": 2002
+    },
+    "-8,0": {
+      "rgb_leak": 2002,
+      "old_footprint": 2002
+    },
+    "0,6": {
+      "rgb_leak": 1626,
+      "old_footprint": 1626
+    },
+    "0,-6": {
+      "rgb_leak": 1616,
+      "old_footprint": 1626
+    }
+  }
+}
