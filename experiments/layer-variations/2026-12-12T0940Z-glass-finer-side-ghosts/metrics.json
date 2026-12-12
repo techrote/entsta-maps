@@ -1,0 +1,16 @@
+{
+  "dimensions": [
+    500,
+    357
+  ],
+  "native_origin": [
+    760,
+    40
+  ],
+  "before_cool": 450,
+  "after_cool": 25,
+  "changed": 6545,
+  "exterior_changes": 0,
+  "brace_guard_pixels": 1353,
+  "sill_overlap": 0
+}
