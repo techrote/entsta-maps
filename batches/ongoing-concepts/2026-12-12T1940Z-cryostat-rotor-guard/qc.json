@@ -1,0 +1,51 @@
+{
+  "origin": [
+    208,
+    283
+  ],
+  "patch_size": [
+    72,
+    74
+  ],
+  "plate_size": [
+    1774,
+    887
+  ],
+  "angles_degrees": [
+    0,
+    27
+  ],
+  "pivot_pixel_index": [
+    244.2,
+    320.0
+  ],
+  "source_guard_pixels_inside_patch": 2509,
+  "flight_band_y_half_open": [
+    421,
+    507
+  ],
+  "original_rotor_pixels_outside_bore": 62,
+  "mask_distance_fade": [
+    0.893,
+    0.963
+  ],
+  "states": {
+    "pose-00": {
+      "alpha_pixels": 2256,
+      "suppressed_alpha_pixels": 401,
+      "changed_pixels_vs_original": 2770,
+      "outside_bore_changed": 0,
+      "flight_band_changed": 0,
+      "hub_witness_pixels": 28
+    },
+    "pose-27": {
+      "alpha_pixels": 2210,
+      "suppressed_alpha_pixels": 392,
+      "changed_pixels_vs_original": 2769,
+      "outside_bore_changed": 0,
+      "flight_band_changed": 0,
+      "hub_witness_pixels": 28
+    }
+  },
+  "changed_pixels_between_poses": 2565
+}
