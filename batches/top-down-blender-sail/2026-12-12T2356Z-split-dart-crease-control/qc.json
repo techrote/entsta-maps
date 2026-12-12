@@ -1,0 +1,23 @@
+{
+  "upper": {
+    "coverage_xor": 0,
+    "neutral_clear": 129278,
+    "alpha_changed": 5123,
+    "alpha_max": 7,
+    "mean_fractional_rgb": 0.29452478062044246
+  },
+  "under": {
+    "coverage_xor": 0,
+    "neutral_clear": 129440,
+    "alpha_changed": 5427,
+    "alpha_max": 12,
+    "mean_fractional_rgb": 0.29820190191437235
+  },
+  "nadir": {
+    "coverage_xor": 0,
+    "neutral_clear": 108966,
+    "alpha_changed": 596,
+    "alpha_max": 6,
+    "mean_fractional_rgb": 0.02715740845923738
+  }
+}
