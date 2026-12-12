@@ -1,0 +1,66 @@
+{
+  "plan-control": {
+    "bounds": [
+      58,
+      57,
+      822,
+      479
+    ],
+    "alpha0": 329321,
+    "partial": 125068
+  },
+  "plan-film": {
+    "bounds": [
+      58,
+      57,
+      822,
+      479
+    ],
+    "alpha0": 329321,
+    "partial": 125062
+  },
+  "rake-control": {
+    "bounds": [
+      36,
+      116,
+      844,
+      396
+    ],
+    "alpha0": 388576,
+    "partial": 67758
+  },
+  "rake-film": {
+    "bounds": [
+      36,
+      116,
+      844,
+      396
+    ],
+    "alpha0": 388576,
+    "partial": 67754
+  },
+  "reefed-film": {
+    "bounds": [
+      180,
+      169,
+      700,
+      349
+    ],
+    "alpha0": 433387,
+    "partial": 25926
+  },
+  "plan-control_matched_delta": {
+    "rgbmax_p50p95": [
+      10.0,
+      14.0
+    ],
+    "alpha_p95": 4.0
+  },
+  "rake-control_matched_delta": {
+    "rgbmax_p50p95": [
+      6.0,
+      12.0
+    ],
+    "alpha_p95": 3.0
+  }
+}
