@@ -1,0 +1,5 @@
+# Winding Eye · the handle clears, the shaft limits tilt
+
+Use the exact [pull-eye variant](https://github.com/techrote/entsta-maps/commit/d9e2e8fdc47826cfde1453fdf02b5297798623b8) Blender blob `75df9f70e8b1e7f5f856c5ed9b87ec1d97bb96f5`, not a cylinder proxy. Group actual shaft, brazed boss and pull eye, rotate together about the seated pin origin. Test X/Y axes across ±5/6/7/8° and 0°, crossing **both signs independently** of 0/20/40 mm offsets on the perpendicular axis. For each alignment, sample +Z withdrawal at 181 positions from 0 to .9 m against all 51 fixed meshes/curves; Blender 4.3.2.
+
+**89 alignments:** 9/9 at zero, 20/20 at 5°, 20/20 at 6°, 0/20 at 7° and 0/20 at 8°. Every measured overlap is the existing pin shaft versus the surviving anchor eye; the two new handle meshes never hit a fixed surface in these tests. This narrows the transition to between 6° and 7° for sampled single-axis conditions; it does not qualify arbitrary compound tilt or continuous swept clearance. Use ≤5° for a guided animation trial, retain 6° as boundary evidence. [Probe](tilt.py) · [samples](tilt-results.json). Keep all source and gallery assets unchanged.
