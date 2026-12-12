@@ -1,0 +1,14 @@
+{
+  "control_world_matrices": 40,
+  "receivers": [
+    "Independent port",
+    "Independent starboard"
+  ],
+  "light_objects": [
+    "Lower foil-only rim",
+    "Upper foil-only rim"
+  ],
+  "exposure": 0.0,
+  "samples": 28,
+  "seed": 17
+}

@@ -1,0 +1,48 @@
+{
+  "upper": {
+    "dims": [
+      572,
+      348
+    ],
+    "foil_samples": 26095,
+    "foil_rgb_before": [
+      172.761,
+      174.224,
+      189.017
+    ],
+    "foil_rgb_after": [
+      196.578,
+      197.576,
+      208.299
+    ],
+    "foil_abs_rgb": 22.671265248770517,
+    "opaque_non_foil_samples": 5131,
+    "opaque_non_foil_abs_rgb": 0.42239979211329826,
+    "alpha_membership_changes": 0,
+    "alpha_any_changes": 0,
+    "alpha_max": 0
+  },
+  "under": {
+    "dims": [
+      572,
+      348
+    ],
+    "foil_samples": 25948,
+    "foil_rgb_before": [
+      2.328,
+      2.149,
+      2.045
+    ],
+    "foil_rgb_after": [
+      100.874,
+      104.013,
+      116.409
+    ],
+    "foil_abs_rgb": 104.93723344124146,
+    "opaque_non_foil_samples": 5205,
+    "opaque_non_foil_abs_rgb": 0.6911303234069804,
+    "alpha_membership_changes": 0,
+    "alpha_any_changes": 0,
+    "alpha_max": 0
+  }
+}

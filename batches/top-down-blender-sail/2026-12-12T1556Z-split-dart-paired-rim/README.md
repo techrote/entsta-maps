@@ -1,0 +1,11 @@
+# Split Dart · a readable underside without filling the holes
+
+The [underside tint control](https://github.com/techrote/entsta-maps/commit/60ed3703e639fd74bf162b27ebddf01ccd9510e9), Blender blob `851b900a173882108b7361740012bfc8ed6872de`, showed that tint alone barely moved the result. Restore its shared thin-film colour link for both A and B. The only A/B change is a mirrored pair of 1,150 W broad cool studio lights at (0,7,±4) metres, linked to the two independent foil leaves. Same 40 pre-existing world transforms, topology, transparency, camera per pair and exposure. This is artistic lighting, not measured thin-film optics or true transmission.
+
+[Contact sheet](pair.jpg) (control left, paired rim right; upper view on light, underside on dark) shows the underside now reads as dark blue-metal foil with visible highlights, not almost black. The upper view gets a modest brighter sheen; the foil still reads thinner than the spars. [Underside RGBA](under-rim.png) and [nadir RGBA](nadir-rim.png) are native outputs of this 572×348 render setup, not texture maps.
+
+**All three view pairs have exactly identical alpha**, including holes and partial edges. On the underside's 25,948 sampled foil pixels, mean RGB moves from (2.33,2.15,2.05) to (100.87,104.01,116.41); non-foil opaque absolute RGB change averages 0.69/255, small but not asserted zero. Upper foil mean absolute RGB change is 22.67/255; upper non-foil opaque averages 0.42. Nadir samples have mean 4.86/255 on all covered pixels. CPU Cycles in Blender 4.3.2, 28 samples, fixed seed 17, no denoiser; [metrics](qc.json), [nadir metrics](nadir.json). [Named editable Blender setup](split-dart-paired-rim.blend), blob `3f1ae9e5e3a54c63ea0ae9b9a404e69c422cd65f`, reopened with 42 objects and no linked libraries.
+
+[Paired setup](rim.py) · [comparison](verify.py) · [top-down check](nadir.py). Use this as the selectable presentation control, not a default light rig, shader export or gameplay validation. Next lower the upper key independently while keeping the readable underside; compare on a moving camera for over-bright flashes around the tear edges.
+
+Tags: foil-only-light-link, paired-rim, nadir, torn-foil, exact-alpha, Cycles.
