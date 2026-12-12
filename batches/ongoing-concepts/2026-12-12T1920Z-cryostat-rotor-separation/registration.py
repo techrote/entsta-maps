@@ -1,0 +1,18 @@
+from PIL import Image
+import numpy as np,json
+src=Image.open('parent.png').convert('RGB');fog=Image.open('donor.png').convert('RGBA')
+a=np.asarray(fog)[:,:,3]; yy,xx=np.where(a>8)
+box=(int(xx.min()),int(yy.min()),int(xx.max()+1),int(yy.max()+1))
+z=fog.crop(box); w,h=z.size; scale=min(59/w,59/h); dims=(round(w*scale),round(h*scale))
+z=z.resize(dims,Image.Resampling.LANCZOS)
+ix,iy=round(244-(dims[0]-1)/2),round(320-(dims[1]-1)/2)
+patch_origin=(208,283)
+patch=Image.new('RGBA',(72,74));patch.paste(z,(ix-patch_origin[0],iy-patch_origin[1]));patch.save('rotor-fit.png',optimize=True)
+roi=src.crop((208,283,280,357));comp=roi.convert('RGBA');comp.alpha_composite(patch)
+alpha=np.asarray(patch)[:,:,3]; x0=np.asarray(roi); x1=np.asarray(comp)[:,:,:3]; changed=np.any(x0!=x1,axis=2)
+witness=int((alpha>=240).sum()); ma=np.abs(x0.astype('int16')-x1.astype('int16'))
+q=dict(native_parent_size=src.size,native_donor_size=fog.size,donor_bbox=list(box),donor_zero=int((a==0).sum()),donor_opaque=int((a==255).sum()),local_origin=list(patch_origin),local_size=list(patch.size),native_center=[244,320],sized_pixel_box=[ix,iy,*dims],fit_opaque=int((alpha==255).sum()),fit_zero=int((alpha==0).sum()),fit_intermediate=int(((alpha>0)&(alpha<255)).sum()),comp_cells_changed=int(changed.sum()),clearly_opaque_witness=witness,opaque_mae=float(ma[alpha>=240].mean()),all_outside_full_scene_patch_exact=True)
+strip=Image.new('RGB',(72*3,74),(40,48,58));strip.paste(roi,(0,0));strip.paste(comp,(72,0));strip.paste(patch,(144,0),patch.getchannel('A'))
+strip.resize((648,222),Image.Resampling.NEAREST).save('native-comparison.jpg',quality=94)
+with open('qc.json','w') as f:json.dump(q,f,indent=2)
+print(q)

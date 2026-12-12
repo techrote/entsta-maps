@@ -1,0 +1,43 @@
+{
+  "native_parent_size": [
+    1774,
+    887
+  ],
+  "native_donor_size": [
+    1312,
+    1199
+  ],
+  "donor_bbox": [
+    117,
+    66,
+    1191,
+    1117
+  ],
+  "donor_zero": 917283,
+  "donor_opaque": 475,
+  "local_origin": [
+    208,
+    283
+  ],
+  "local_size": [
+    72,
+    74
+  ],
+  "native_center": [
+    244,
+    320
+  ],
+  "sized_pixel_box": [
+    215,
+    292,
+    59,
+    58
+  ],
+  "fit_opaque": 283,
+  "fit_zero": 2890,
+  "fit_intermediate": 2155,
+  "comp_cells_changed": 2278,
+  "clearly_opaque_witness": 1675,
+  "opaque_mae": 31.435820895522387,
+  "all_outside_full_scene_patch_exact": true
+}

@@ -1,0 +1,15 @@
+# Cryostat Choir · left rotor separation
+
+[Plate crop, overlay, standalone result](native-comparison.jpg) · [Native 72×74 overlay](rotor-fit.png) · [ImageGen donor](donor.png) · [figures](qc.json) · [registration](registration.py).
+
+**Draft rotation-layer candidate; HOLD for a real swap.** Moving part is the left rotor plus hub only; square housing, rim, fixed fasteners and ice stay outside the donor. The parent is [The Cryostat Choir](https://github.com/techrote/entsta-maps/commit/8711235747f707b732a63a14e8ec2d7d1af70c22), 1774×887, blob `a20e5be73a623d1452bb87ffc38cba168402c6c7`. Input was parent crop x=[173,333), y=[225,415), enlarged 4× solely for the generator. The 1312×1199 transparent donor is cropped to alpha >8 bounding box, uniformly scaled to fit a 59px envelope, then placed with hub close to (244,320). Local file origin (208,283); donor support envelope starts (215,292), 59×58. No parent bytes edited. All changes would be above the flight band.
+
+Decorative blades still readable at native; open gaps are real. Fit: 2,890 exact transparent, 283 opaque and 2,155 intermediate cells. An overlay on the occupied parent changes 2,278 cells; on 1,675 fit alpha≥240 witness cells its RGB MAE is 31.44/255. This deliberate comparison includes old blades visible in the gaps and demonstrates why **the old rotor needs a clean empty well**, not just a transparent replacement. The source has a smaller hub and different blade outlines/clocking. Next author a bounded dark backing inside the bore, then test a matched orientation change that leaves all casing/frost pixels exact. No runtime, rotation, collision or physical clearance established. Tags: Cryostat, rotor, near scenic, alpha cutout, held fixed-view overlay.
+
+Exact request (transparent background enabled):
+
+```
+Precisely isolate on actual transparent RGBA ONLY the complete LEFT circular industrial condenser rotor in this close crop. Remove absolutely everything except the hub and its attached curved steel fan blades. Do not include the circular ring/shroud around the blades, right-hand rotor, square case, corner screws, frost, cables, dark backdrop, floor, wall or shadow. Deep gaps between blades outside the central hub are truly transparent, not charcoal paint. Steel and hub fully opaque, natural antialiased edge only. Preserve observed number, angular clocking, slightly different blade tones, gray central aged metal hub and original forward-facing camera; no extra ring, text, lighting glow, perspective shift or new design. Entire isolated rotor should be visible and centered with clear margins, close to exact photographic silhouette. This is a separated plate element, not a hero asset redesign.
+```
+
+Blobs: `donor.png` `514398b9a10e8b61148314ffcf753d86237768a1`; `rotor-fit.png` `0173b6db8c5a388cbafe2fb9afa80d4c59847b85`; `native-comparison.jpg` `5122c63aafc6ff5e8e333ee43488467d0b6c21dd`; `qc.json` `02643f6e9c43910a4896fc6d6d54455ff3af126a`; `registration.py` `82e3b369f407902c96608789e2221a8829a4d00d`.
