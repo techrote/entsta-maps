@@ -1,0 +1,13 @@
+# Radiator Comb · paired socket module
+
+05:03 UTC · [Native 1774×887 straight RGBA](radiator-comb.png), blob `4bb63d9185fa83247c08df35834c5c4a1c7b6f49`. Fresh ImageGen, transparent on first pass, no bitmap reference. [Shear Junction](https://github.com/techrote/entsta-maps/tree/637c85e24f377eb522f4c9b6004a3ad082efe7d3/batches/top-down-modules/2026-12-12T0403Z-shear-junction) is a compatibility cue, not matched mating geometry. [Heliograph Wreckfold](https://github.com/techrote/entsta-maps/tree/07c275e9481e36a32ff236f2b623d8c75319c5ce/batches/top-down-concepts/2026-12-12T0330Z-heliograph-wreckfold) is a style cue only.
+
+The spine has two circular connectors and three drop-down fins; the middle one is visibly missing its face, leaving the pipes and backing apertures. Meaningful extent at alpha≥16 is [24,1755) × [70,849). Approximate connector centres (125,185), (1653,185), midpoint/pivot guess (889,185), no physical registration spec. Both sampled ring centres and left lattice at (578,220) have alpha=0; right lattice at (1080,220) and descreened middle at (865,470) have alpha 1 and 2, respectively. Totals: 908,423 zero, 664,728 partial, 387 opaque. Tested over dark and light, striking clean planar silhouette; the recess haze and weak stray highlights are real partial alpha, but solid metal is not reliably fully opaque. HOLD for production overlays until the hard-metal mask and interior holes are cleaned separately. Not playable or collision data.
+
+Tags: `top-down` `radiator module` `two sockets` `reusable concept` `alpha cleanup`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+One isolated civilian radiator comb for a modular orbital astronomy structure, true 90-degree straight-down orthographic product art as a transparent PNG. Horizontal asymmetric I-beam spine with two circular six-tab coupling sockets at its left and right tips, joining fine ceramic spacer insulators and dark indigo bronze rails. Three clearly separated fin assemblies paired along only one side, like fingers of a comb; the shortest middle assembly exposes empty spaces between its individual narrow ribs instead of having a solid backing. Two skeletal rectangular lattice bays visibly open through the middle. Restrained soft oxidized brass and old navy, colder blue-grey radiator fins, indication of thin ivory support rods and real hairline overlaps. One reusable structure that fills the center about 83% width, not a scatter of objects or a whole field. True zero alpha all outside and through sockets and open rectangular gaps; solid struts opaque. No floor, shadows on a floor, haze, stars, text, horizon, lens perspective, labels or checkerboard.
+
+</details>
