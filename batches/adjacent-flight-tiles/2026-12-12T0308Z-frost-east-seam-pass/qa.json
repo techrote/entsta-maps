@@ -1,0 +1,43 @@
+{
+  "native_donor": [
+    1145,
+    1373
+  ],
+  "bounded_support": {
+    "x": [
+      0,
+      260
+    ],
+    "y": [
+      0,
+      370
+    ]
+  },
+  "changed": 76964,
+  "old": {
+    "common_vacuum": [
+      326,
+      560
+    ],
+    "left_edge": {
+      "ledge": 289
+    },
+    "right_edge": {
+      "ledge": 325
+    }
+  },
+  "new": {
+    "common_vacuum": [
+      299,
+      560
+    ],
+    "left_edge": {
+      "ledge": 289
+    },
+    "right_edge": {
+      "ledge": 294
+    }
+  },
+  "boundary_mean_abs_rgb_upper_old": 44.029411764705884,
+  "boundary_mean_abs_rgb_upper_new": 27.53627450980392
+}

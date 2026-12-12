@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "world": "frost-ratchet-flight-study",
+  "tiles": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source": "https://github.com/techrote/entsta-maps/blob/1290f929726c665ab036f1fabffdf13fbdf2cda2/batches/ongoing-concepts/2026-12-12T0200Z-frost-ratchet/the-frost-ratchet.png",
+      "blob": "b89dbcc2bfad970021362e3f62a6abbfa2fa8e63"
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source": "frost-ratchet-east-seam-pass.png",
+      "blob": "d4fa78d07933cfac5d85b5451e7b1169ca529d4f",
+      "variant_of": "595d360d0b03be1199722f7cebc604748a8cc0ee"
+    }
+  ],
+  "join": {
+    "from": "0,0 E",
+    "to": "1,0 W",
+    "native_tile": [
+      1774,
+      887
+    ],
+    "same_y_origin": true,
+    "raw_parent_open_y": [
+      290,
+      560
+    ],
+    "raw_east_open_y": [
+      299,
+      562
+    ],
+    "common_open_y": [
+      299,
+      560
+    ],
+    "accepted_as_seamless": false,
+    "collision_tested": false,
+    "ledge_delta_px": 5
+  }
+}
