@@ -1,0 +1,50 @@
+{
+  "id": "bismuth-press-01",
+  "view": "side-on-broadside",
+  "status": "draft-join-not-seamless",
+  "units": "native-image-pixels",
+  "tileSize": [
+    1774,
+    887
+  ],
+  "parent": {
+    "id": "bismuth-cradle",
+    "grid": [
+      0,
+      0
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "commit": "8fe165f4fbdc0e53958e0c785504286242e2d291"
+  },
+  "neighbor": {
+    "id": "descending-press",
+    "grid": [
+      1,
+      0
+    ],
+    "origin": [
+      1774,
+      0
+    ],
+    "png": "tile.png",
+    "registeredFrom": "west",
+    "scale": 1
+  },
+  "invariants": {
+    "yOrigin": 0,
+    "lowContrastBoundary": [
+      180,
+      445
+    ],
+    "strictCommon96px": [
+      143,
+      264
+    ],
+    "lowerWitness": "jade curved rim and stepped ore",
+    "farWitness": "foil rails overhead"
+  },
+  "runtimeQualified": false
+}
