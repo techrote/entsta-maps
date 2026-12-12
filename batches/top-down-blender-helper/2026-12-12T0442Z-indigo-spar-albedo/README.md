@@ -1,0 +1,15 @@
+# Shear Junction · indigo underside metal tile
+
+04:42 UTC · **Optional helper, not integrated into the original.** [Pinned Shear Junction Blender](https://github.com/techrote/entsta-maps/blob/32b0e80e27f852e6290f4849d827be6f6d72fb97/batches/top-down-blender/2026-12-12T0412Z-shear-junction/shear-junction.blend) blob `1e325219bcd0334d95b2589232d86dc4e8f3ab6b`, used unchanged as input. Original 1254×1254 [ImageGen RGB donor](donor.png) blob `b2c94c083de0e4a56526c7961eb6f1ec08a6250b`, from text only.
+
+- [Reusable 512×512 sRGB tile](spar-albedo.png) `c68845e6b1e79f7f0bcbf656666560471cdcd107`; [3×3 seam check](seams.jpg) `ec254197f906db220d6d59b079c9807b36450051`.
+- [Matched Blender view](blender-ab.jpg) `14e3f06019fa57347bf4e1c36babed60e39d7efd`; [editable helper copy, texture packed](underside-helper.blend) `d9ac256ff59eec307e5d0123d56901d17c940fb6`.
+- [Periodic fit](tile.py) downsamples, then balances opposite edges using cosine feather into the nearest 48 pixels and preserves the interior exactly. Border mean RGB absolute difference 3.66/3.65→0/0, first and last rows/columns equal by construction. The 3×3 check reads as brushed indigo material with faint repeated texture under scrutiny, no acute seam; numeric edge equality is not proof of absence of all repeating motifs.
+- [Blender test](test-tile.py), v4.3.2 CPU Cycles. Same cropped underside view and lighting for both. The first full-image replacement was too dark; selected version mixes 42% tile with existing procedural base, box projection scale 2.25, blend .22, origin at the bay anchor. Assigned only to six underside gussets, not the rail kit or bright foil. 900×600 RGBA source renders differed in 15,016 RGB pixels including indirect light; exact alpha equality. Helper reopened headless with packed image. No geometry, material export, calibrated PBR capture or runtime qualification. Donor is base-color suggestion only; existing bump and roughness were retained, no inferred maps.
+- **Next:** decide whether the subtle indigo separation makes gusset silhouettes clearer in the hero model; if yes, reuse the tile at moderated strength and fade at hardware wear contacts. No change to the dedicated iridescent foil investigation.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+One square seamless PBR base-color texture donor, top-down material swatch for the worn underside of an orbital solar sail junction spar. Dark desaturated indigo graphite titanium with extremely fine longitudinal brush grain, tiny mottled dark oxidation and sparse subtle cool-silver microabrasion; a few faint warm copper-sulphide specks with no specular glints. Uniform statistical distribution, texture repeats at all four borders, coherence at small scale, sparse high-frequency traces but no gigantic stains. Color only, totally flat ambient illumination, NO surface shape, panel seams, rivets, bolts, grooves, frame, raised edge, shadows, reflection, bevel, backdrop, objects, logos, text, vignette or direction-dependent iridescence. Subtle variation only; should support a separately applied shader and not color the bright sail itself. Output one full-bleed 1:1 tile.
+
+</details>
