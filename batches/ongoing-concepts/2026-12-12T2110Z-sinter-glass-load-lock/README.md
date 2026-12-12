@@ -1,0 +1,11 @@
+# Sinter-Glass Load Lock
+
+**Draft 1774×887 opaque side-on interior-to-vacuum concept.** [Original](sinter-glass-load-lock.png) · [view](thumb.jpg) · [source-scale west mouth](mouth-crop.jpg) · [QA](qc.json). Amber furnace jaws above, ceramic stacks below, one tiny ship parked out of the central route. x=[160,1600) has a 106-row strip y=[371,477) at max RGB≤24. The outer circular mouths pinch it: for x=[128,1647), strict dark strip is only 22 rows. There is no full-width row at max RGB≤60; don't infer geometric clearance from black values or market this as a tile. Keep a straight flight-plane prototype inside the wider middle only, then rework both ring mouths before a matched outward continuation. Tags: side-on, vehicle scale, pressure lock, concept.
+
+## Exact generation prompt
+Original Entropy Station side-scrolling game environment concept, landscape roughly 2:1. Pure orthographic architectural side elevation of the inside/outside wall of a derelict orbital **sinter-glass load lock**. Strict x-y graph, no perspective vanishing points and no room for characters: this is ship-scale, entire area viewed directly broadside. One clear nonbranching left-to-right through route, dark and open across entire width y roughly 40–62%, outer sides visibly open to vacuum. Dense incredible detail stratified above and below the runway: huge partly open gold-amber glass furnace jaws docked overhead, opaque weathered lead-white ceramic stacks down low, service combs, fracture seams, thin copper ribs, two broken ceramic belt supports. Use broken gaps and rich recess contrast above/below, not textures or bright objects intruding into the flight route. One tiny ivory ship silhouette tucked at an entrance above the travel band, scale marker only. Strong color identity like indigo furnace refractory, starless black, restrained peach sparks only behind closed windows, tobacco brass. Flatter than a point-and-click interior, no camera angle into a room, no text, signage, UI or border. One wide plate.
+
+- `sinter-glass-load-lock.png`: `bd83c8da70a3a9453ed95c03cd65ca037b3cd058`
+- `thumb.jpg`: `88efa5e79a79dbc4139ea771469e9d4bdf3b88fb`
+- `mouth-crop.jpg`: `90fef8831da5b083b79830d3a550581eef7bb6e7`
+- `qc.json`: `f067c1928d65644f1ad4bc82f3be7670b290af7f`
