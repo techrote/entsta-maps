@@ -1,0 +1,43 @@
+{
+  "set": "brazen-evensong",
+  "tiles": [
+    {
+      "id": "west",
+      "world": [
+        0,
+        0
+      ],
+      "size": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "east-retained",
+      "world": [
+        1774,
+        0
+      ],
+      "size": [
+        1399,
+        887
+      ],
+      "source_crop": [
+        375,
+        0,
+        1774,
+        887
+      ]
+    }
+  ],
+  "test_join": "west/east; provisional; do not promote",
+  "aperture_diagnostic_y": [
+    313,
+    607
+  ],
+  "blobs": {
+    "east-retained.png": "933dc8ed66b8902061f0a58c83bf6703bf29f23e",
+    "new-edge-reference.png": "7617884379c372a791436c684f37ff2dad0b77c0",
+    "brazen-seam-attempt.png": "3ebd6194e25f0184a7240dec5889167ef75f36f8"
+  }
+}
