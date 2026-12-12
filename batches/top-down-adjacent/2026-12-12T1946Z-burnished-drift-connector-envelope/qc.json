@@ -1,0 +1,96 @@
+{
+  "bridge_envelope_absolute_px": [
+    [
+      1756,
+      342
+    ],
+    [
+      1774,
+      342
+    ],
+    [
+      1836,
+      410
+    ],
+    [
+      1858,
+      412
+    ],
+    [
+      1858,
+      434
+    ],
+    [
+      1831,
+      431
+    ],
+    [
+      1768,
+      359
+    ],
+    [
+      1756,
+      358
+    ]
+  ],
+  "planned_pixels": 2451,
+  "empty": 1260,
+  "overlap_metal_west": 278,
+  "overlap_metal_east": 647,
+  "strict_seam_bands_before": [
+    [
+      510,
+      609
+    ],
+    [
+      240,
+      337
+    ],
+    [
+      649,
+      725
+    ]
+  ],
+  "strict_seam_bands_after_envelope": [
+    [
+      510,
+      609
+    ],
+    [
+      240,
+      337
+    ],
+    [
+      649,
+      725
+    ]
+  ],
+  "alpha1_seam_bands_before": [
+    [
+      31,
+      338
+    ],
+    [
+      648,
+      840
+    ],
+    [
+      437,
+      609
+    ]
+  ],
+  "alpha1_seam_bands_after_envelope": [
+    [
+      31,
+      338
+    ],
+    [
+      648,
+      840
+    ],
+    [
+      437,
+      609
+    ]
+  ]
+}
