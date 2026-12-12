@@ -1,0 +1,19 @@
+{
+  "anchor_pixel_residual": {
+    "A": 0.00012,
+    "B": 0.000121,
+    "C": 0.000125,
+    "D": 0.000112,
+    "E": 0.000113,
+    "F": 0.000109
+  },
+  "fixed_datum_drift": 0,
+  "rotation_frame_36_deg": 90,
+  "objects": 107,
+  "mesh": 71,
+  "curves": 24,
+  "web_faces": [
+    447,
+    447
+  ]
+}

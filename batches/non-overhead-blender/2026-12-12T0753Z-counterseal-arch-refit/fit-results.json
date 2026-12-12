@@ -1,0 +1,11 @@
+{
+  "hole_rays_open": 14,
+  "negative_rays_blocked": 4,
+  "approx_source_apex_y_interval": [
+    691,
+    695
+  ],
+  "prior_apex_y": 708.5,
+  "new_apex_y": 691.81875,
+  "packed": true
+}
