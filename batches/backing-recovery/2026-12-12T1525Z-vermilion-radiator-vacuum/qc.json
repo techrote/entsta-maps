@@ -1,0 +1,18 @@
+{
+  "crop": [
+    1774,
+    153
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "masked_cells": 31542,
+  "overwritten": 31542,
+  "changed_outside": 0,
+  "exact_replay_count": 31542,
+  "replay_max_channel_error": 0,
+  "rim_2_px_max_channel": 156,
+  "top_mask_edge": 234,
+  "left_mask_edge": 1
+}
