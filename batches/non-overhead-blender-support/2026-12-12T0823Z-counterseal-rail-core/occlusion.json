@@ -1,0 +1,30 @@
+{
+  "origin": [
+    1650,
+    730
+  ],
+  "native_crop_dimensions": [
+    124,
+    71
+  ],
+  "opaque_pixels": 591,
+  "zero_pixels": 7086,
+  "partial": 1127,
+  "changed_outside_mask": 0,
+  "restored_exact_core": 591,
+  "in_model_occlusion": 202,
+  "three_clear_spans": [
+    [
+      1688,
+      783
+    ],
+    [
+      1720,
+      786
+    ],
+    [
+      1754,
+      787
+    ]
+  ]
+}
