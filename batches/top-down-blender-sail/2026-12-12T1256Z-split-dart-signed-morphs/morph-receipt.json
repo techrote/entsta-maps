@@ -1,0 +1,30 @@
+{
+  "Independent port": {
+    "source_vertices": 1421,
+    "godot_split_vertices": 1368,
+    "unique_source_points_reached": 1368,
+    "maximum_position_error_m": 3.725291020107204e-09,
+    "largest_flex_pin_displacement_m": 0.0,
+    "godot_frame29_weights": [
+      0.5,
+      0.272134959697723,
+      -0.962259113788605
+    ],
+    "frames": 215,
+    "identical_triangle_connectivity": 2518
+  },
+  "Independent starboard": {
+    "source_vertices": 1421,
+    "godot_split_vertices": 1363,
+    "unique_source_points_reached": 1363,
+    "maximum_position_error_m": 3.725291103374934e-09,
+    "largest_flex_pin_displacement_m": 0.0,
+    "godot_frame29_weights": [
+      0.5,
+      0.272134959697723,
+      -0.962259113788605
+    ],
+    "frames": 215,
+    "identical_triangle_connectivity": 2508
+  }
+}
