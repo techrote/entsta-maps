@@ -1,0 +1,35 @@
+{
+  "Free guide roller": {
+    "min_vertex_signed_gap_m": -0.029023160708463253,
+    "sample_id": 512,
+    "inside_vertices": 64,
+    "proposed": {
+      "offset": [
+        0.0,
+        -0.06427875906229019,
+        0.0766044408082962
+      ],
+      "min_gap_m": 0.008174805866531118
+    }
+  },
+  "Pinch roller": {
+    "min_vertex_signed_gap_m": -0.034119688843639806,
+    "sample_id": 355,
+    "inside_vertices": 69,
+    "proposed": {
+      "offset": [
+        0.0,
+        0.01389185432344675,
+        -0.07878462225198746
+      ],
+      "min_gap_m": 0.007611216444944224
+    }
+  },
+  "Cylinder": {
+    "min_sample_gap_m": 2.38418573772492e-09,
+    "first_interior_row_gap_m": 0.023762231975039017
+  },
+  "Centerline": {
+    "sampled_arclength_m": 0.7195610853393327
+  }
+}
