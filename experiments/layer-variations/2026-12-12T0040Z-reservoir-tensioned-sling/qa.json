@@ -1,0 +1,32 @@
+{
+  "origin": [
+    0,
+    650
+  ],
+  "native_plate": [
+    1774,
+    887
+  ],
+  "patch": [
+    180,
+    220
+  ],
+  "fixed_upper_rows": 74,
+  "compression": 0.725,
+  "original_alpha_bbox": [
+    7,
+    35,
+    119,
+    206
+  ],
+  "alternate_alpha_bbox": [
+    7,
+    35,
+    119,
+    170
+  ],
+  "changed_pixels": 9380,
+  "support_pixels": 10493,
+  "outside_support_changed": 0,
+  "scale_note": "Uncalibrated image pixels only; no action/collision/range advice"
+}
