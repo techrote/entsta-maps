@@ -1,0 +1,90 @@
+{
+  "donor": [
+    1304,
+    1206
+  ],
+  "crop": [
+    469,
+    434
+  ],
+  "native_origin": [
+    716,
+    97
+  ],
+  "clear": 106350,
+  "partial": 95301,
+  "opaque": 1895,
+  "enclosed_zero_alpha_islands_4px": [
+    58,
+    210,
+    14,
+    276,
+    25,
+    5
+  ],
+  "purple_anchor_px": [
+    {
+      "source": [
+        88.817,
+        242.15
+      ],
+      "fitted": [
+        89.354,
+        241.8
+      ],
+      "error": 0.641
+    },
+    {
+      "source": [
+        174.194,
+        164.833
+      ],
+      "fitted": [
+        174.707,
+        163.366
+      ],
+      "error": 1.554
+    },
+    {
+      "source": [
+        216.623,
+        147.83
+      ],
+      "fitted": [
+        217.484,
+        148.125
+      ],
+      "error": 0.91
+    },
+    {
+      "source": [
+        255.155,
+        53.901
+      ],
+      "fitted": [
+        254.443,
+        53.918
+      ],
+      "error": 0.712
+    },
+    {
+      "source": [
+        328.085,
+        86.102
+      ],
+      "fitted": [
+        328.406,
+        86.328
+      ],
+      "error": 0.393
+    }
+  ],
+  "bbox": [
+    22,
+    27,
+    449,
+    426
+  ],
+  "clear_bottom_strip": 11678,
+  "presentation": "fixed-view fitted layer; no backing, shadow, outdoor parallax or runtime geometry"
+}
