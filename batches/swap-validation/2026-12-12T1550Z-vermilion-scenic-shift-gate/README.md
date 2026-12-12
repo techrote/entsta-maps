@@ -1,0 +1,11 @@
+# Vermilion Float · independent parallax gate
+
+Recomputed the previously committed [seven-shard study](https://github.com/techrote/entsta-maps/commit/eb61d52720f4d8e1ae0b2a0323f15430ae672b4c) `e97195c5eed2592f74f9095eacac87bb6abc01dc` against the [1774×887 original](https://github.com/techrote/entsta-maps/commit/23b685ccc676143b322b09ff7924cd4f4cabc85b) `faccfc1989fe4af08f0c288437d0164333ba4808`, [1774×153 RGBA strip at (0,0)](https://github.com/techrote/entsta-maps/commit/9c84d379b6abdd552d1e9449d5d8d20cf94ed970) `68908949ab3ee9bbff1aa42785029e97b7fb364d`, and [backing](https://github.com/techrote/entsta-maps/commit/74aa98a04471a06e407208dbbc8fd7c67ca22d52) `84ae4e96a26a4ff692fe0059b24fba6886180bf8`.
+
+**Pass for the historical fixed comparison, hold for motion.** Isolated bounds begin at (745,131) with exclusive far corner (1108,149). Of 913 pixels, 230 opaque and 683 fractional; alpha-zero holes remain untouched on landing. At rest, exact zero pixel error. At (+8,−4) the computed frame is byte-exact in decoded RGB with the archived comparison, the entire lower scene and the 96×67 native flyer crop stay exact, and no other arc support overlaps. But the destination covers **two bright untagged pixels** (>45/255, peak 62), a scenic occlusion witness rather than proof of stars.
+
+[25 discrete offsets](qc.json) covering x=−16…16 (8 px step), y=−8…8 (4 px step): **11** hit non-selected support, worst **91** pixels; **10** cover bright untagged cells. No outside-gate writes in any tested offset. The parent strip already touches the top and left border; for this wider travel budget, supply **16 px horizontal and 8 px vertical** corresponding opaque/transparent overscan where registration requires it, especially outside the current top and left. The seven interior shards do not themselves clip canvas edges. Even clean sampled endpoints are not swept clearance.
+
+[Registered crop: original, +8/−4, then pixel-exact flyer](registered.png) `6d6f57e6236591b0d943dc9dd692325b7ecc44af` · [probe](verify.py). For the next test, choose a small path connecting only integer offsets with zero non-selected overlap and no bright-point stress, or separate the backing stars and stop implying the whole arc should move. Fixed-frame scenic study only.
+
+Tags: side-on, radiator, swap-validation, native-pixels, parallax-hold.

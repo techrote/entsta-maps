@@ -1,0 +1,238 @@
+{
+  "source_xyxy": [
+    745,
+    131,
+    1108,
+    149
+  ],
+  "overscan_inward_only_for_full_strip": {
+    "left": 16,
+    "right": 16,
+    "top": 8,
+    "bottom": 8,
+    "frame_fails": [
+      "left",
+      "top"
+    ]
+  },
+  "requested_reveal_margin": [
+    16,
+    8
+  ],
+  "flyer_crop": [
+    1206,
+    348,
+    1302,
+    415
+  ],
+  "flyer_exact": true,
+  "whole_below_strip_exact": true,
+  "runs": [
+    {
+      "dx": -16,
+      "dy": -8,
+      "dest_pixels": 913,
+      "hits_other_arc": 29,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -8,
+      "dy": -8,
+      "dest_pixels": 913,
+      "hits_other_arc": 2,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 0,
+      "dy": -8,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 8,
+      "dy": -8,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 16,
+      "dy": -8,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -16,
+      "dy": -4,
+      "dest_pixels": 913,
+      "hits_other_arc": 89,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -8,
+      "dy": -4,
+      "dest_pixels": 913,
+      "hits_other_arc": 11,
+      "bright_untagged": 1,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 0,
+      "dy": -4,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 8,
+      "dy": -4,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 2,
+      "outside_gate_deltas": 0,
+      "native_exact": true,
+      "landing_bright_rgbmax": 62,
+      "opaque": 230,
+      "partial": 683
+    },
+    {
+      "dx": 16,
+      "dy": -4,
+      "dest_pixels": 913,
+      "hits_other_arc": 4,
+      "bright_untagged": 2,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -16,
+      "dy": 0,
+      "dest_pixels": 913,
+      "hits_other_arc": 91,
+      "bright_untagged": 9,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -8,
+      "dy": 0,
+      "dest_pixels": 913,
+      "hits_other_arc": 11,
+      "bright_untagged": 5,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0,
+      "rest_peak": 0,
+      "rest_mae": 0.0
+    },
+    {
+      "dx": 8,
+      "dy": 0,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 18,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 16,
+      "dy": 0,
+      "dest_pixels": 913,
+      "hits_other_arc": 17,
+      "bright_untagged": 12,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -16,
+      "dy": 4,
+      "dest_pixels": 913,
+      "hits_other_arc": 20,
+      "bright_untagged": 1,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -8,
+      "dy": 4,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 0,
+      "dy": 4,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 8,
+      "dy": 4,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 4,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 16,
+      "dy": 4,
+      "dest_pixels": 913,
+      "hits_other_arc": 5,
+      "bright_untagged": 10,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -16,
+      "dy": 8,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": -8,
+      "dy": 8,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 0,
+      "dy": 8,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 8,
+      "dy": 8,
+      "dest_pixels": 913,
+      "hits_other_arc": 0,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    },
+    {
+      "dx": 16,
+      "dy": 8,
+      "dest_pixels": 913,
+      "hits_other_arc": 6,
+      "bright_untagged": 0,
+      "outside_gate_deltas": 0
+    }
+  ]
+}
