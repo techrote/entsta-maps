@@ -1,0 +1,56 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "east_origin": [
+    1774,
+    0
+  ],
+  "grid": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "longest_vacuum_run": [
+    3,
+    454
+  ],
+  "witnesses": [
+    {
+      "rows": [
+        153,
+        454
+      ],
+      "absolute_channel_error": 1.6478405315614617,
+      "west_bright_rows": 0,
+      "east_bright_rows": 0,
+      "same_bright_rows": 0
+    },
+    {
+      "rows": [
+        485,
+        512
+      ],
+      "absolute_channel_error": 72.44444444444444,
+      "west_bright_rows": 8,
+      "east_bright_rows": 27,
+      "same_bright_rows": 8
+    },
+    {
+      "rows": [
+        515,
+        556
+      ],
+      "absolute_channel_error": 29.495934959349594,
+      "west_bright_rows": 17,
+      "east_bright_rows": 18,
+      "same_bright_rows": 9
+    }
+  ]
+}
