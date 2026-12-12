@@ -1,0 +1,27 @@
+{
+  "grid": "bismuth-cradle",
+  "side": "east",
+  "status": "hold-anchor-mismatch",
+  "origin": [
+    1774,
+    0
+  ],
+  "size": [
+    1774,
+    887
+  ],
+  "scale": 1,
+  "west": {
+    "commit": "8fe165f4fbdc0e53958e0c785504286242e2d291",
+    "blob": "5e7c9584203b4652350adaa03af449a8e1f222e1"
+  },
+  "untouchedEast": {
+    "commit": "2bc149da904357cbd201b60633dca3ee381d2d5d",
+    "blob": "6e5666d259a85e83e35dabb509e4a6a3345af241"
+  },
+  "trial": "ea9af39b31ac6ed95203991cc88f3d9cbadc1641",
+  "commonFlightY": [
+    180,
+    445
+  ]
+}

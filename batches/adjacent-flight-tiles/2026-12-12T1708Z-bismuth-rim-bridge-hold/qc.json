@@ -1,0 +1,36 @@
+{
+  "control": {
+    "lower_edge_mae": 36.327131782945735,
+    "flight_edge_mae": 0.5283018867924528,
+    "lower_edge_strip_mae": [
+      44.68493150684932,
+      31.71875,
+      36.97292724196277
+    ]
+  },
+  "trial": {
+    "lower_edge_mae": 29.866666666666667,
+    "flight_edge_mae": 0.5283018867924528,
+    "lower_edge_strip_mae": [
+      30.54794520547945,
+      30.308333333333334,
+      29.255499153976313
+    ]
+  },
+  "changed_pixels": 99605,
+  "effective_gate_xyxy": [
+    0,
+    457,
+    250,
+    887
+  ],
+  "unmodified_flight_band": true,
+  "native_size": [
+    1774,
+    887
+  ],
+  "grid_origin": [
+    1774,
+    0
+  ]
+}
