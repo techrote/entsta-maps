@@ -1,0 +1,24 @@
+{
+  "origin": [
+    1320,
+    420
+  ],
+  "native": [
+    1774,
+    887
+  ],
+  "alpha_support": 1236,
+  "actual_changed": 1236,
+  "out_of_gate_changes": 0,
+  "max_radius_map": 1,
+  "median_rgb": [
+    7.0,
+    7.0,
+    12.0
+  ],
+  "outer_rim_count": 182,
+  "outer_rim_max": 17,
+  "replaced_max": 12,
+  "replay_exact": 1236,
+  "replay_max_delta": 0.0
+}
