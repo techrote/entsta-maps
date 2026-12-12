@@ -1,0 +1,29 @@
+{
+  "dims": [
+    1774,
+    887
+  ],
+  "threshold": "max RGB >45; row accepts 0\u20135 pixels",
+  "excluding_flyer_xyxy": [
+    500,
+    400,
+    602,
+    450
+  ],
+  "row_span": [
+    152,
+    462
+  ],
+  "row_count": 310,
+  "unexcluded_sparse_points": 54,
+  "edge_hot_pixels": [
+    0,
+    0
+  ],
+  "preview_crop_xyxy": [
+    480,
+    380,
+    840,
+    630
+  ]
+}
