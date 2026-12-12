@@ -1,0 +1,19 @@
+{
+  "seam_x": 1774,
+  "next_origin": [
+    1774,
+    0
+  ],
+  "linear_code_distance_mean_abs_rgb": {
+    "upper_machinery": 42.053763440860216,
+    "dark_band": 1.443298969072165,
+    "lower_mount": 15.154166666666667
+  },
+  "open_seam_runs": [
+    [
+      376,
+      575,
+      199
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "set": "saltglass-sounding",
+  "grid": {
+    "parent": [
+      0,
+      0
+    ],
+    "candidate": [
+      1,
+      0
+    ]
+  },
+  "candidate_origin_px": [
+    1774,
+    0
+  ],
+  "canvas": [
+    1774,
+    887
+  ],
+  "relation": "east visual adjacency draft",
+  "source_git_blob": "2e596aa5f83a7d3f95dbce32983e191e62f697fe",
+  "candidate_git_blob": "86c143bd3aeb20e5603b5a54a1930813a10d0633"
+}
