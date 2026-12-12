@@ -1,0 +1,28 @@
+[
+  {
+    "object": "Axle locking nut",
+    "centre": [
+      -1.1100000143051147,
+      0.0,
+      0.8200000524520874
+    ],
+    "original_axis_hits": 1,
+    "new_axis_hits": 0,
+    "passes_radius_138mm": 72,
+    "blocked_radius_158mm": 72,
+    "nonmanifold_edges": 0
+  },
+  {
+    "object": "Axle locking nut.001",
+    "centre": [
+      1.380000114440918,
+      0.0,
+      0.8200000524520874
+    ],
+    "original_axis_hits": 1,
+    "new_axis_hits": 0,
+    "passes_radius_138mm": 72,
+    "blocked_radius_158mm": 72,
+    "nonmanifold_edges": 0
+  }
+]
