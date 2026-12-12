@@ -1,0 +1,7 @@
+# Crosswind Terminus: area-based tear and veil witness
+
+[Unmodified artist donor](https://github.com/techrote/entsta-maps/tree/9f0228853379639160868ba06f8e2624f4e6699c/batches/blender-scenes/2026-12-12T1306Z-crosswind-optical-witness), exact renders 728×442: disk off `00a81283fc7f8ff4605ab6d255dd9be467f9f8d2`, disk on `182d90c58cf9b26f9a821a291afac00589c0849f`, no-foil `9faa6eb5c69985dc9b6ca6186f52c5c029694eab`. No changes to the scene or captures.
+
+[Class map](classification.png) `c2b53b10a90515aff67ed1932472419c343559b4` (mint=open tear, violet=veil, black=outside or unclassified). [Metrics](space.json) / [reproduce](witness_space.py). Within radius 38 around (260,210), 4,513 pixels met the bright opaque disc criterion. Of these, **all 569 open-tear pixels exactly match unfiltered RGB**, and all 3,743 veil pixels differ, with mean absolute channel change **25.12/255** (median pixel MAE 27.67, p90 34). The 201 unclassified edge pixels remain excluded, and this central ROI has no fully opaque foreground witness. This independently expands the previous 7×7 spot check without assuming the disc brightness equals real-world transmission or performance.
+
+Use the result as a lookdev regression when adjusting holographic sheen: keep the mapped holes strictly clear, and test a new witness across a rigid rib if checking metal opacity. Test ordinary production camera independently; no right to merge shader or scene changes follows from this. Tags: cinematic foil, matte control, expanded ROI, lookup witness.

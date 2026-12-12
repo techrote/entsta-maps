@@ -1,0 +1,29 @@
+{
+  "roi": {
+    "x": 260,
+    "y": 210,
+    "radius": 38,
+    "accepted": 4513
+  },
+  "tear": {
+    "count": 569,
+    "equal": 569,
+    "mean_abs_channel": 0.0,
+    "p50_pixel_mae": 0.0,
+    "p90_pixel_mae": 0.0
+  },
+  "veil": {
+    "count": 3743,
+    "equal": 0,
+    "mean_abs_channel": 25.117463710036514,
+    "p50_pixel_mae": 27.666666666666668,
+    "p90_pixel_mae": 34.0
+  },
+  "dense": {
+    "count": 0,
+    "equal": 0,
+    "mean_abs_channel": null,
+    "p50_pixel_mae": null,
+    "p90_pixel_mae": null
+  }
+}
