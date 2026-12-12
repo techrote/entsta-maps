@@ -1,0 +1,23 @@
+{
+  "source_size": [
+    1774,
+    887
+  ],
+  "crop": [
+    77,
+    279,
+    145,
+    305
+  ],
+  "transparent": 1572514,
+  "solid": 882,
+  "partial": 142,
+  "registration_xy": [
+    0,
+    0
+  ],
+  "nose_xy": [
+    143,
+    291
+  ]
+}
