@@ -1,0 +1,13 @@
+# The Molting Array
+
+[Native 1774×887 RGBA](molting-array.png), `b47c38e83e18a3fc4f81c471463254bd76862a90` · [light and dark comparison](preview.jpg) · [measurements script](verify.py). Original built-in ImageGen with no image input; first-pass transparency. Measured top-down only, not side-on level basis or gameplay-qualified. Torn pearlescent upper sails on a buckled comb versus divided brass bays and folded scallop shields below right. Deliberate offset opens an oblique transit path; tiny hardware is a scale hint, not authored geometry.
+
+Native has 728,041 fully clear pixels including 27 enclosed regions over 100 px, 282,523 pix at alpha≥245, and only 97 at alpha 255. Faint alpha reaches the edges and some rails skim the frame, so not a clean finite tile. Straight diagonal probe hits faint fragments; the bent native x/y path (50,770)→(350,630)→(800,485)→(1200,295)→(1723,105) stays ≥55.90 px from alpha≥16; 1,469/1,674 points are exactly clear, others have trace low alpha. This witnesses a visual lane against one threshold only; no collision, calibrated optical depth or runtime. Next stabilize alpha of solid rails and preserve actual open foil tears separately, then fit an adjacent tile if desired.
+
+Tags: nadir, salvage field, translucent sails, damaged skeletal hull, bent corridor, copper, lilac, alpha cleanup.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Entropy Station "The Molting Array", large fragmented outdoor orbital sail salvage field, strict 90-degree overhead orthographic 2D plan, landscape 2:1. On upper left a broken bent titanium comb towing two enormous thin lilac-steel sails with generous tears and loosely rolled corner folds; a few stranded cables lead up-left only. Lower right isolated scalloped heat-shield nested fans and fractured modular brass/blue-gray truss fingers, with one bare pale filament spar and a tiny crawler for scale. North-east and south-west deliberately sparse. Must be visibly clear diagonal passage between upper-left and lower-right assembly with access from left lower quarter of image to right upper quarter, broad central turning pocket. Fragmented silhouettes and smaller objects strategically outside that corridor. Selective luminous holographic veil, thin iridescent film not thick metal, skeletal braces weathered and delicate. Big open holes and sparse teal repair patches with a little warmth. True zero-alpha vacuum outside and in holes, absolutely no stars/planet/backdrop/matte/cast shadow, true fractional alpha only sail and the edges, opaque solid rails. No horizon, no perspective, no isometric, no interior rooms, no text, lettering, labels, arrows or UI.
+
+</details>
