@@ -1,0 +1,793 @@
+{
+  "1": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -0.9139999747276306,
+        -0.6459999680519104
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694425428862792,
+        0.13500009227852816
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -1.1699999570846558,
+        -1.0499998331069946
+      ],
+      "radial_minmax": [
+        0.1695169138908387,
+        0.18456448172669396
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": 0.19000005722045898,
+        "cut_x": -0.7799999713897705,
+        "profiles": {
+          "11": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "43": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279531,
+              0.15474,
+              -0.15474,
+              -0.279531
+            ]
+          },
+          "79": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "121": {
+            "Fixed journal": [
+              0.488508,
+              -0.488508
+            ],
+            "Left removable annular cartridge": [
+              0.279723,
+              0.154846,
+              -0.154846,
+              -0.279723
+            ]
+          }
+        }
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": 0.12000012397766113,
+        "cut_x": -1.1099998950958252,
+        "profiles": {
+          "11": {
+            "Continuous axle": [
+              0.134712,
+              -0.134712
+            ],
+            "Axle locking nut": [
+              0.17819,
+              -0.17819
+            ]
+          },
+          "43": {
+            "Continuous axle": [
+              0.134712,
+              -0.134712
+            ],
+            "Axle locking nut": [
+              0.184496,
+              -0.184495
+            ]
+          },
+          "79": {
+            "Continuous axle": [
+              0.134712,
+              -0.134712
+            ],
+            "Axle locking nut": [
+              0.17819,
+              -0.17819
+            ]
+          },
+          "121": {
+            "Continuous axle": [
+              0.134589,
+              -0.134589
+            ],
+            "Axle locking nut": [
+              0.176552,
+              -0.176552
+            ]
+          }
+        }
+      }
+    }
+  },
+  "7": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -0.9139999747276306,
+        -0.6459999680519104
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694426224193881,
+        0.1350000902473134
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -1.3470854759216309,
+        -1.2270853519439697
+      ],
+      "radial_minmax": [
+        0.16951691506974784,
+        0.184564497827694
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": 0.19000005722045898,
+        "cut_x": -0.7799999713897705,
+        "profiles": {
+          "11": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "43": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279531,
+              0.15474,
+              -0.15474,
+              -0.279531
+            ]
+          },
+          "79": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "121": {
+            "Fixed journal": [
+              0.488508,
+              -0.488508
+            ],
+            "Left removable annular cartridge": [
+              0.279723,
+              0.154846,
+              -0.154846,
+              -0.279723
+            ]
+          }
+        }
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": -0.057085394859313965,
+        "cut_x": -1.1985426545143127,
+        "profiles": {}
+      }
+    }
+  },
+  "8": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -0.9139999747276306,
+        -0.6459999680519104
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694425102823401,
+        0.1350000983061741
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -1.4025758504867554,
+        -1.2825757265090942
+      ],
+      "radial_minmax": [
+        0.1695169348169492,
+        0.18456450594914106
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": 0.19000005722045898,
+        "cut_x": -0.7799999713897705,
+        "profiles": {
+          "11": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "43": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279531,
+              0.15474,
+              -0.15474,
+              -0.279531
+            ]
+          },
+          "79": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "121": {
+            "Fixed journal": [
+              0.488508,
+              -0.488508
+            ],
+            "Left removable annular cartridge": [
+              0.279723,
+              0.154846,
+              -0.154846,
+              -0.279723
+            ]
+          }
+        }
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": -0.11257576942443848,
+        "cut_x": -1.226287841796875,
+        "profiles": {}
+      }
+    }
+  },
+  "23": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -0.9139999747276306,
+        -0.6459999680519104
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694425735509556,
+        0.13500009493407217
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -2.2142176628112793,
+        -2.0942177772521973
+      ],
+      "radial_minmax": [
+        0.16951692585384776,
+        0.18456446932485368
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": 0.19000005722045898,
+        "cut_x": -0.7799999713897705,
+        "profiles": {
+          "11": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "43": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279531,
+              0.15474,
+              -0.15474,
+              -0.279531
+            ]
+          },
+          "79": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "121": {
+            "Fixed journal": [
+              0.488508,
+              -0.488508
+            ],
+            "Left removable annular cartridge": [
+              0.279723,
+              0.154846,
+              -0.154846,
+              -0.279723
+            ]
+          }
+        }
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": -0.9242178201675415,
+        "cut_x": -1.6321088671684265,
+        "profiles": {}
+      }
+    }
+  },
+  "46": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -1.5578045845031738,
+        -1.2898046970367432
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694424661083051,
+        0.1350001084075053
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -2.2199997901916504,
+        -2.0999999046325684
+      ],
+      "radial_minmax": [
+        0.16951690523062826,
+        0.18456451288222933
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": -0.41480469703674316,
+        "cut_x": -1.0824023485183716,
+        "profiles": {}
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": -0.9299999475479126,
+        "cut_x": -1.634999930858612,
+        "profiles": {}
+      }
+    }
+  },
+  "52": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -1.6440000534057617,
+        -1.375999927520752
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694424201987384,
+        0.13500011100290232
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -2.2199997901916504,
+        -2.0999999046325684
+      ],
+      "radial_minmax": [
+        0.16951691459602536,
+        0.18456450165538688
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": -0.500999927520752,
+        "cut_x": -1.125499963760376,
+        "profiles": {}
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": -0.9299999475479126,
+        "cut_x": -1.634999930858612,
+        "profiles": {}
+      }
+    }
+  },
+  "89": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -1.5063114166259766,
+        -1.2383112907409668
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694425717523431,
+        0.135000109070531
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -2.2199997901916504,
+        -2.0999999046325684
+      ],
+      "radial_minmax": [
+        0.16951691938516722,
+        0.18456451708478447
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": -0.3633112907409668,
+        "cut_x": -1.0566556453704834,
+        "profiles": {}
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": -0.9299999475479126,
+        "cut_x": -1.634999930858612,
+        "profiles": {}
+      }
+    }
+  },
+  "108": {
+    "Fixed journal": {
+      "x_minmax": [
+        -0.875,
+        -0.684999942779541
+      ],
+      "radial_minmax": [
+        0.47194429939066374,
+        0.4900000788324665
+      ],
+      "vertices": 320
+    },
+    "Left removable annular cartridge": {
+      "x_minmax": [
+        -0.9139999747276306,
+        -0.6459999680519104
+      ],
+      "radial_minmax": [
+        0.1549999597833044,
+        0.2800000381469726
+      ],
+      "vertices": 768
+    },
+    "Continuous axle": {
+      "x_minmax": [
+        -1.1699999570846558,
+        1.4299999475479126
+      ],
+      "radial_minmax": [
+        0.11694424861195919,
+        0.1350000983061741
+      ],
+      "vertices": 320
+    },
+    "Axle locking nut": {
+      "x_minmax": [
+        -1.1699999570846558,
+        -1.0499998331069946
+      ],
+      "radial_minmax": [
+        0.16951691389084084,
+        0.18456448278403798
+      ],
+      "vertices": 192
+    },
+    "section_witness": {
+      "Fixed journal / Left removable annular cartridge": {
+        "axial_overlap_m": 0.19000005722045898,
+        "cut_x": -0.7799999713897705,
+        "profiles": {
+          "11": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "43": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279531,
+              0.15474,
+              -0.15474,
+              -0.279531
+            ]
+          },
+          "79": {
+            "Fixed journal": [
+              0.488955,
+              -0.488955
+            ],
+            "Left removable annular cartridge": [
+              0.279403,
+              0.15467,
+              -0.15467,
+              -0.279403
+            ]
+          },
+          "121": {
+            "Fixed journal": [
+              0.488508,
+              -0.488508
+            ],
+            "Left removable annular cartridge": [
+              0.279723,
+              0.154846,
+              -0.154846,
+              -0.279723
+            ]
+          }
+        }
+      },
+      "Continuous axle / Axle locking nut": {
+        "axial_overlap_m": 0.12000012397766113,
+        "cut_x": -1.1099998950958252,
+        "profiles": {
+          "11": {
+            "Continuous axle": [
+              0.134712,
+              -0.134712
+            ],
+            "Axle locking nut": [
+              0.178191,
+              -0.17819
+            ]
+          },
+          "43": {
+            "Continuous axle": [
+              0.134712,
+              -0.134712
+            ],
+            "Axle locking nut": [
+              0.184496,
+              -0.184495
+            ]
+          },
+          "79": {
+            "Continuous axle": [
+              0.134712,
+              -0.134712
+            ],
+            "Axle locking nut": [
+              0.17819,
+              -0.17819
+            ]
+          },
+          "121": {
+            "Continuous axle": [
+              0.134589,
+              -0.134589
+            ],
+            "Axle locking nut": [
+              0.176552,
+              -0.176553
+            ]
+          }
+        }
+      }
+    }
+  }
+}
