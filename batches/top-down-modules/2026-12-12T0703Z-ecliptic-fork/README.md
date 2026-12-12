@@ -1,0 +1,13 @@
+# Porcelain Ecliptic Fork
+
+[Untouched 1774×887 RGBA output](ecliptic-fork.png), blob `0556c2b21fce58afc0ac8e11e2292b94f6e6bf6a`. Original top-down ImageGen asset, no reference pixels supplied. Wide, flat split coupler, left six-contact hex socket, skeletal center ribs, right open U clevis with chipped blue-white ceramic armor and two torn foil remnants. Approximate plan pivot (896,438), left socket (297,435), open clevis datum (1450,433); no metric scale, fixed mounting interface, baked labels, background or live shadow. Alpha≥16 bounds x=[9,1738), y=[99,790). Preserve absolute native registration for all future fit tests.
+
+Native alpha: 990,741 zero / 582,276 partial / 521 fully opaque; 480,173 samples at least 245. Three large enclosed exact-zero spaces (65,980 / 40,874 / 35,679 px); confirmed socket and center visually open on both dark and light. Open clevis has true alpha zero and connects to outer vacuum. **HOLD for direct production:** sparse 1–7 alpha speckles widen the all-nonzero box to frame edges, some foil tear edges show chroma fringing, and the film cannot be assumed calibrated or physically translucent. Keep original unchanged. Next deliver a derived matte with low-alpha cleanup verified against the exact rim cutouts and native sockets; no collision or engine claim.
+
+Tags: nadir, modular, porcelain, skeletal, salvage, open socket, torn foil, transparent source.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+A single original modular exterior orbital salvage asset for Entropy Station, called the Porcelain Ecliptic Fork. EXACT 90-degree nadir orthographic flat plan; no foreshortening, perspective, isometric façade, horizon or shadows outside the outline. Transverse modular split coupler, wide horizontal H-like glyph silhouette, not a full yard or ship: twin chipped off-white heat shields with cobalt ceramic insets along thin interlocking graphite rails; left branch terminates in a large open hexagonal socket with six muted bronze contacts, right branch ends in an open U-shaped clevis with two clever asymmetrically torn thin teal iridescent foil fragments behind the last ribs. Clearly separated straight spans, delicate cross-stays, strong real open cavities, surface wear, small chips but not detached debris. Large holes and narrow through-slots transparent. Original muted salt white, cobalt and charcoal finish. Object entirely visible and centered loose border; output native straight RGBA true transparency together with translucent thin foil, not a gray or black background, no grid, stars, floor, ambient sheet shadow, labels, typography, UI, arrows or border. Wide landscape.
+
+</details>
