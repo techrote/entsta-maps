@@ -1,0 +1,33 @@
+{
+  "pose_samples": {
+    "1": {
+      "cartridge_axis_shift_m": 0.0,
+      "locknut_axis_shift_m": 0.0
+    },
+    "24": {
+      "cartridge_axis_shift_m": 0.0,
+      "locknut_axis_shift_m": -1.05
+    },
+    "52": {
+      "cartridge_axis_shift_m": -0.73,
+      "locknut_axis_shift_m": -1.05
+    },
+    "84": {
+      "cartridge_axis_shift_m": -0.73,
+      "locknut_axis_shift_m": -1.05
+    },
+    "102": {
+      "cartridge_axis_shift_m": 0.0,
+      "locknut_axis_shift_m": -1.05
+    },
+    "108": {
+      "cartridge_axis_shift_m": 0.0,
+      "locknut_axis_shift_m": 0.0
+    }
+  },
+  "axis": "+X",
+  "bore_m": 0.155,
+  "nominal_axle_radius_m": 0.135,
+  "unobstructed_axial_ray": true,
+  "annulus_negative_control_blocked": true
+}

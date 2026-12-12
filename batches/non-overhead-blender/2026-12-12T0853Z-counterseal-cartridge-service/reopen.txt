@@ -1,0 +1,5 @@
+PASS reopened annular cartridge and independent action
+Blender 4.3.2
+Read blend: "counterseal-service.blend"
+
+Blender quit
