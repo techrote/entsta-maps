@@ -1,0 +1,11 @@
+0 (128, 128, 3) populated roughness 15732 distinct 62 mae 0.0
+1 (128, 128, 3) populated roughness 15732 distinct 62 mae 0.0
+Extensions: writing cache failed ([Errno 30] Read-only file system: '/home/agent/.config/blender').
+09:41:32 | INFO: Data are loaded, start creating Blender stuff
+09:41:32 | INFO: Blender create Mesh node Cylinder.072
+09:41:32 | INFO: Blender create Mesh node Cylinder.075
+09:41:32 | INFO: glTF import finished in 0.01s
+GLB UVs on both rollers retained
+Blender 4.3.2
+
+Blender quit
