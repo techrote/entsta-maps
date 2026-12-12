@@ -1,0 +1,5 @@
+reopened 102 [('Free guide roller', 'Burnished roller bronze · scoring belt'), ('Pinch roller', 'Burnished roller bronze · scoring belt')]
+Blender 4.3.2
+Read blend: "/tmp/drum0912.P1XG/burnished-rollers.blend"
+
+Blender quit
