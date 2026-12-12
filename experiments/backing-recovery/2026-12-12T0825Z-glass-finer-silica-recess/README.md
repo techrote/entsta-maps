@@ -1,0 +1,13 @@
+# The Glass Finer · bounded bare silica recess
+
+[Native 500×357 RGBA backing patch](curtain-backing.rgba.png) at (760,40) · [parent / untouched donor / bounded composite](proof.jpg) · [metrics](metrics.json). [Exact original 1774×887 plate](https://github.com/techrote/entsta-maps/commit/05405cd777cd67c6f9f3154c330ecd04bdefbaef), blob `22aa64db087b1c9a3519eb13b6d33f801618cfa0`. [Exact cutout and crop](https://github.com/techrote/entsta-maps/commit/f3fc33c2a31a064b90d1da197425a56e657e14de), crop blob `588ed7082f05615ec7229000168b7a406b774f71`. Donor 1484×1060 RGB blob `8e8928c694a590823589d8057ad881aa32418a55`; patch `d303eab7b9778d54faf53da4dd195cd6aaf81e7b`.
+
+Resampled donor once into the native crop and composited only within an inward-feathered hand-traced curtain gate. 84,306 RGB pixels changed; **zero changes beyond nonzero patch support**. 43,208 guard samples covering supports and sill remain exact. All three guard areas shifted in the raw donor, so do not paste it whole. Visual result: dark ribbed backing behind a brightly rimmed aperture. The old pale trace is clearly visible along the cap, two posts and the stepped ledge, so **HOLD for clean off-state**. Next use independently traced cap and ledge mattes and an edge-focused repair confined to the bright halo; retain source fasteners. This is a plausible inferred backing, not measured reconstruction or runtime/hit geometry.
+
+[Reproduce](fit.py) against source-crop.png and donor.png. Tags: flat-broadside, backing-recovery, silica, edge-overscan-needed.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Restore ONLY the bare backing behind the big central vertical icy silica curtain in this exact 500×357 side-on close-up from an orbital industrial glass refinery. Curtain occupies approximately x=104..406 y=20..330. Remove that one bright pale-blue curtain and reveal subdued dark ribbed refractory furnace tiles, nearly matte blue-black, with two small weathered horizontal bracing seams. The hidden rear panel is physically a flat detached backing, not a new room. Keep absolutely everything else exactly where it is: both brass side pillars (incl little bolts), angled rusty feet, mottled basalt cap and violet fissure, neighboring curved pipes, bottom mottled blue/bronze stepped sill with rising tabs, existing brightness and texture. Seam beneath cap and above sill should be consistent with old fixed structure and remain dark without curtain glow in the backing. No new orange lights, steel supports in front of old structure, door, deep perspective, floor replacement or text. Stop to make this a selective inpainting donor. Exact crop same viewing axis centered as input, keep real brick colors subdued.
+
+</details>
