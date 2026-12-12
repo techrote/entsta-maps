@@ -1,0 +1,30 @@
+{
+  "set_id": "brazen-evensong",
+  "west": {
+    "grid": [
+      0,
+      0
+    ],
+    "commit": "48e0acc44aa2d3b94b4be7ddb82068b9f503c765",
+    "parent_path": "batches/ongoing-concepts/2026-12-12T0800Z-brazen-evensong/brazen-evensong.png"
+  },
+  "east": {
+    "grid": [
+      1,
+      0
+    ],
+    "origin_proposal": [
+      1400,
+      1
+    ],
+    "native": [
+      1774,
+      887
+    ],
+    "edge": "west",
+    "file": "east.png"
+  },
+  "overlap_px": 374,
+  "status": "hold-duplicate-seam",
+  "qualified": false
+}
