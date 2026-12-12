@@ -1,0 +1,20 @@
+{
+  "metric_units": true,
+  "staged_anchor_pixels": {
+    "Socket_0": [
+      1285.0,
+      224.0
+    ],
+    "Socket_1": [
+      1283.0001,
+      659.0
+    ]
+  },
+  "native_camera_reference": [
+    1536,
+    1024
+  ],
+  "object_count": 122,
+  "meshes": 105,
+  "curves": 10
+}
