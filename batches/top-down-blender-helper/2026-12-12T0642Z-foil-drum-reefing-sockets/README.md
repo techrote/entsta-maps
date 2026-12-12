@@ -1,0 +1,7 @@
+# Foil Drum: reefing socket check
+
+[Exact Blender baseline](https://github.com/techrote/entsta-maps/tree/e2eee14c177ca0308524e1071c9d6509160858dc/batches/top-down-blender/2026-12-12T0612Z-foil-drum-assembly) (blend blob `147c90a030ddfc93588e392172b9b68de3022ddf`); [fixed-view reefed reference](https://github.com/techrote/entsta-maps/commit/49ec52c2166077ac0629f7ca15d5b5d15f0e04e8). The latter is an image study, not dimensional ground truth.
+
+Blender 4.3.2 reopened the pinned file and exported seven temporary empties only. GLB readback matched Blender (x,y,z) → (x,z,-y) to under 1 µm. Outer frame sockets are 8.00 m apart; model cylinder axial span is 5.33 m. All three marked foil root vertices are actual boundary vertices. The middle point is 0.677 m clear of the winding cylinder surface (distance to axis minus 0.56 m radius). The existing visible foil does not feed directly onto the drum. Attaching it directly as-is would introduce a discontinuity in a deployment animation.
+
+Next modeling pass: keep frame sockets fixed and add a short guided leader from the spool tangent to the three existing foil root marks. Test the three landmarks throughout trim and reef before changing the pinned foil silhouette. No Godot scene, animation or material equivalence qualified here. The parent source file was not modified. Reproduce from the pinned directory via `blender -b foil-drum.blend --python-exit-code 3 --python collar-check.py`.
