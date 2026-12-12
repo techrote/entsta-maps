@@ -1,0 +1,6 @@
+{"checks": {"objects": true, "collections": true, "cameras": true, "receiver": true, "external": true}, "object_count": 110, "camera_count": 3, "changes": [[["Turquoise aperture", 700.0, [0.11999999731779099, 0.6899999976158142, 1.0]], ["Turquoise aperture", 700.0, [0.515999972820282, 0.5414999723434448, 0.6085000038146973]]]]}
+Blender 4.3.2
+Read blend: "/tmp/cross1706/donor.blend"
+Read blend: "/tmp/cross1706/crosswind-warm-return.blend"
+
+Blender quit
