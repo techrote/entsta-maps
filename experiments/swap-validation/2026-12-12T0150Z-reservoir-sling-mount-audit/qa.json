@@ -1,0 +1,35 @@
+{
+  "native": [
+    1774,
+    887
+  ],
+  "crop": [
+    180,
+    220
+  ],
+  "origin": [
+    0,
+    650
+  ],
+  "shared_backing_outside_variant_union_changes": 0,
+  "approved_patch_changes": 9380,
+  "approved_patch_upper_changes": 0,
+  "fitted_slack_upper_delta": 1484,
+  "raw_taut_upper_delta": 1484,
+  "approved_patch_outside_rgba_support_changes": 0,
+  "slack_alpha_counts": [
+    31870,
+    334
+  ],
+  "taut_alpha_counts": [
+    33611,
+    293
+  ],
+  "slack_taut_aperture_alpha_at_60_105": [
+    0,
+    0
+  ],
+  "recovery_support_touching_crop_left": 0,
+  "jointly_transparent_outside_reveal_count": 27584,
+  "patch_rgb_identical_to_common_backing_plus_taut_outside_mount": true
+}
