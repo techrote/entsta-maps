@@ -1,0 +1,17 @@
+{
+  "camera_transform_exact": true,
+  "cx": 260,
+  "cy": 210,
+  "radius": 48,
+  "resolution": [
+    728,
+    442
+  ],
+  "world": [
+    -2.6571428775787354,
+    9.054909706115723,
+    -14.278159141540527
+  ],
+  "original_object_count": 108,
+  "natively_stored_donor_camera_unchanged": true
+}
