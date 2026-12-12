@@ -1,0 +1,19 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "mode": "RGB",
+  "scout_exclusion": [
+    1320,
+    420,
+    1430,
+    466
+  ],
+  "rows_with_more_than_5_over_45": 0,
+  "threshold_count_outside_scout_in_y301_541": 48,
+  "y_test": [
+    301,
+    541
+  ]
+}
