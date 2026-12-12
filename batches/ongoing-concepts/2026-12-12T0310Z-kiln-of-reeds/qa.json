@@ -1,0 +1,23 @@
+{
+  "native_donor": [
+    953,
+    1651
+  ],
+  "bounds": [
+    28,
+    373,
+    188,
+    565
+  ],
+  "changed": 28376,
+  "outside": 0,
+  "edge_corridor_cutoff": 65,
+  "old_crop_bright_and_dark_rows": [
+    6990,
+    0
+  ],
+  "new_crop_bright_and_dark_rows": [
+    0,
+    123
+  ]
+}
