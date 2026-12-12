@@ -1,0 +1,11 @@
+# Tidal Reed Array · three weathered foil faces
+
+Select only the visible central three foil surfaces low on [Tidal Reed Array](https://github.com/techrote/entsta-maps/blob/2245ed21bc0f2b920c15caa344b67849fabb1fb1/batches/ongoing-concepts/2026-12-12T1700Z-tidal-reed-array/the-tidal-reed-array.png) (1774×887, original ImageGen blob `b93cdc1930e9867f40e43362f93c30a3d56106c5`). The larger left flake and more distant machinery are deliberately outside scope. Take at native 1:1; local (0,0) maps to (340,771), extents x=[340,530), y=[771,836), support bbox local (7,3)–(189,62). Existing upper rail clamps, the low basalt obstruction and dark rupture read as fixed separate features. Glassy colors are baked appearance; no physical foil transmission was estimated.
+
+[Cutout with actual alpha](reed-foil-trio.png) · [native crop proof](native-proof.png) · [checked measurements](qc.json) · [mask coordinates](mask.py). Manual hand-trace inspected in a three-times native crop; 3× coverage downsample only for edge alpha. RGB copies exactly from the pinned PNG on every supported texel, not retouched or hallucinated. 6,395 fully opaque / 447 partial coverage / 5,508 truly transparent, no supported crop edge and no pixel in the primary flight band y=[100,460). Broadside thumbnail retains the original foreground placement; when previewing native against black/cream, keep the central two rupture gaps and notch below the upper clamp. Some antialiased dark fringe is source contamination, detailed mechanical fasteners should not be inferred from it. The lower edge is clipped in-scene by basal rock; missing hidden surface left missing intentionally.
+
+**Registered advisory visual layer, stationary only.** No backing filled, thickness, geometry, optical behavior, collision, or layer motion implied. Next separate the black support behind the rupture and the basalt occluder only if a clean off-state donor or explicitly limited fixed toggle is developed; don't translate clipped foil without recovering the obscured edges. Tags: broadside, near foil, brushed pastel opal, registered crop, alpha coverage, backing pending.
+ 
+## Git blobs
+- [reed-foil-trio.png](reed-foil-trio.png): `038ab471085f5af3abd33c97d10f07faae00f335`
+- [native-proof.png](native-proof.png): `13363945c3b6bd71c2c092822ba25f1b4db6c094`

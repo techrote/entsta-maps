@@ -1,0 +1,28 @@
+{
+  "origin": [
+    340,
+    771
+  ],
+  "extent": [
+    530,
+    836
+  ],
+  "size": [
+    190,
+    65
+  ],
+  "fully_transparent": 5508,
+  "coverage_edges": 447,
+  "fully_opaque": 6395,
+  "intersection_with_primary_flight_y100_460": 0,
+  "crop_support_bbox": [
+    7,
+    3,
+    189,
+    62
+  ],
+  "source_rgb_byte_exact_on_support": true,
+  "alpha_counts_percent_target_areas": [
+    6842
+  ]
+}
