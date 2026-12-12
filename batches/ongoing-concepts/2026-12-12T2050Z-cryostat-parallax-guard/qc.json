@@ -1,0 +1,296 @@
+{
+  "input_git_blobs": {
+    "parent.png": "a20e5be73a623d1452bb87ffc38cba168402c6c7",
+    "rotor.png": "0173b6db8c5a388cbafe2fb9afa80d4c59847b85",
+    "off.png": "044b58ef67796a279a7721524729f0a5d83a34a6"
+  },
+  "origin": [
+    208,
+    283
+  ],
+  "patch_size": [
+    72,
+    74
+  ],
+  "flight_band": [
+    421,
+    507
+  ],
+  "flight_band_changed_pixels": 0,
+  "overscan_sides_order": "left top right bottom",
+  "poses": [
+    {
+      "dx": 0,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 0,
+      "receiver_pixels_pasted_over_housing": 0,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": -1,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 0,
+      "receiver_pixels_pasted_over_housing": 8,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "dx": 1,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 0,
+      "receiver_pixels_pasted_over_housing": 10,
+      "minimum_overscan_sides_px": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": -1,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 0,
+      "receiver_pixels_pasted_over_housing": 13,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": 1,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 0,
+      "receiver_pixels_pasted_over_housing": 16,
+      "minimum_overscan_sides_px": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": -2,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 21,
+      "receiver_pixels_pasted_over_housing": 53,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "dx": 2,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 21,
+      "receiver_pixels_pasted_over_housing": 60,
+      "minimum_overscan_sides_px": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": -2,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 8,
+      "receiver_pixels_pasted_over_housing": 58,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": 2,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 18,
+      "receiver_pixels_pasted_over_housing": 62,
+      "minimum_overscan_sides_px": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": -4,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 101,
+      "receiver_pixels_pasted_over_housing": 166,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "dx": 4,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 99,
+      "receiver_pixels_pasted_over_housing": 171,
+      "minimum_overscan_sides_px": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": -4,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 73,
+      "receiver_pixels_pasted_over_housing": 154,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": 4,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 102,
+      "receiver_pixels_pasted_over_housing": 168,
+      "minimum_overscan_sides_px": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": -8,
+      "dy": 0,
+      "old_receiver_support_uncovered": 13,
+      "rotor_pixels_pasted_over_housing": 286,
+      "receiver_pixels_pasted_over_housing": 390,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "dx": 8,
+      "dy": 0,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 299,
+      "receiver_pixels_pasted_over_housing": 386,
+      "minimum_overscan_sides_px": [
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": -8,
+      "old_receiver_support_uncovered": 16,
+      "rotor_pixels_pasted_over_housing": 254,
+      "receiver_pixels_pasted_over_housing": 354,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": 8,
+      "old_receiver_support_uncovered": 0,
+      "rotor_pixels_pasted_over_housing": 290,
+      "receiver_pixels_pasted_over_housing": 389,
+      "minimum_overscan_sides_px": [
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": -12,
+      "dy": 0,
+      "old_receiver_support_uncovered": 116,
+      "rotor_pixels_pasted_over_housing": 476,
+      "receiver_pixels_pasted_over_housing": 610,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        12,
+        0
+      ]
+    },
+    {
+      "dx": 12,
+      "dy": 0,
+      "old_receiver_support_uncovered": 68,
+      "rotor_pixels_pasted_over_housing": 492,
+      "receiver_pixels_pasted_over_housing": 609,
+      "minimum_overscan_sides_px": [
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": -12,
+      "old_receiver_support_uncovered": 116,
+      "rotor_pixels_pasted_over_housing": 445,
+      "receiver_pixels_pasted_over_housing": 558,
+      "minimum_overscan_sides_px": [
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "dx": 0,
+      "dy": 12,
+      "old_receiver_support_uncovered": 86,
+      "rotor_pixels_pasted_over_housing": 475,
+      "receiver_pixels_pasted_over_housing": 605,
+      "minimum_overscan_sides_px": [
+        0,
+        12,
+        0,
+        0
+      ]
+    }
+  ]
+}
