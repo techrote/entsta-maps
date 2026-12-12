@@ -1,0 +1,16 @@
+# Burnished Drift · Sable Gossamer Step east
+
+**Draft pairwise seam trial, not a joined structural tile.** Parent [Sable Gossamer Step](https://github.com/techrote/entsta-maps/blob/3759a8f41c09e81b2f88c48a282b8f4e8371e151/batches/top-down-concepts/2026-12-12T1730Z-sable-gossamer-step/sable-gossamer-step.png), blob `a84a13af81417fc5a8f341d33f0df07871227e3b`, untouched. Reference x=[1444,1774), full height, 330×887 RGBA, blob `f4b59ea41c4b0838736ebd362f4468c4c26fbdae`. New [east tile](tile.png) 1774×887 RGBA at (+1774,0), 1:1, no resize. SHA-256 `c2cf782d70ba1c21616553c65eb3cf77b868eabeed88e1ba5bf98263675d24e4`.
+
+[Overview](overview-dark.jpg) and [native seam on cream](native-seam-light.jpg). New lower sail contour is distinct. At alpha≥64, upper rail west y=[0,13), east y=[3,25) (center +7.5px, one clipped end); lower lip west y=[342,358), east y=[412,434) (center +73px). Visibly broken lower mount. Do not shift entire tile: upper rail nearly aligns. Use as a detached pair or author a localized stepped connector.
+
+1,025,391 true-zero / 547,836 partial / 311 opaque. Common strict band across 48-px seam strip y=[510,609) (99px); alpha≤1 band y=[31,338) (307px). Whole route left x24/y410…789 to east right x1749/y0…399, four-connected distance witness radius **8 px exact alpha=0**, 98 at ≤1, 101 at ≤8. Raster, not collision. Solid opacity and seamless admission not passed. [QC](qc.json) · [audit](audit.py). Tags: detached salvage, overhead, adjacent-east, damaged foil, draft seam.
+
+## Exact request
+```
+Generate only a new original 1774×887-style wide true 90-degree NADIR adjoining eastern orbital salvage tile, for ENTROPY STATION, no angle or depth perspective. Your input is only the western neighbor's final 330×887 boundary sample; its RIGHT edge maps onto your LEFT edge at the same height. Do NOT repeat the sample composition. Two very narrow metal endpoints must continue: at y around 0 to 13 pixels (top edge), pale gray arc rail with brass turnbuckle; at y around 342 to 358 pixels, short horizontal dark grey and gold cable rail ends at left edge, continue it into a skeletal light coupler then deflect gradually down into the bottom half. Open genuinely transparent vacuum along y=40 to 330 across entire width, with plenty of turning space near right, no cables cutting this band. All remaining structure belongs mainly below y=420; after the left small bridge transition make it look distinctly different from its west neighbor, with thin broken graphite accordion ribs, lower-right copper prismatic shroud and layered translucent lilac and pale ocean-glass torn foil. Old terrestrial white corrosion burns on metal, transparent empty holes. Completely true RGBA transparency outside and between ribs, truly opaque metal, antialiasing and physically thin film alone fractional. Leave y 600–800 free precisely on the LEFT border, because western objects here stop before they reach your boundary. Strictly parallel orthographic camera directly overhead; no stars, background, shadows off the structure, text, UI, frame or labels. One suitable tile only.
+```
+## Output blobs
+- [tile.png](tile.png): `5d7f12b577f3d0837d604e31de72756631714f83`
+- [overview-dark.jpg](overview-dark.jpg): `5741c27fe8dc769f4f6cf34fc3fbac8fb242fc92`
+- [native-seam-light.jpg](native-seam-light.jpg): `149f641421fcea032e89477fedffc1658a70e4db`
