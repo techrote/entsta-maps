@@ -1,0 +1,17 @@
+{
+  "off": {
+    "changed": 2756,
+    "bright_before": 280,
+    "bright_after": 106
+  },
+  "long": {
+    "changed": 2408,
+    "bright_before": 1015,
+    "bright_after": 1007
+  },
+  "short": {
+    "changed": 2408,
+    "bright_before": 1015,
+    "bright_after": 1007
+  }
+}
