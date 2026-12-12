@@ -1,0 +1,12 @@
+{
+  "old_transforms_exact": 59,
+  "closed_added_meshes": 2,
+  "ref_datum_unchanged": true,
+  "pin_chamfer_unchanged": true,
+  "axial_samples": 181,
+  "step_m": 0.005,
+  "fixed_targets": 51,
+  "new_eye_id": "Captive pin \u2014 closed pull eye",
+  "nominal_clear_pull_eye_diameter_m": 0.288,
+  "stroke_intersections": []
+}
