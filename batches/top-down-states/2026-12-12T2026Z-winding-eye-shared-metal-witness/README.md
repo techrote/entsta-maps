@@ -1,0 +1,11 @@
+# Winding Eye · shared rigid-metal alpha witness
+
+**Draft material mask, not a completed opaque cutout.** [Open/closed on two mattes](matte-witness.jpg) · [native weight mask](shared-metal-alpha-mask.png) · [exact transform](opaque_witness.py) · [QC](qc.json).
+
+Stop the slightly translucent steel from changing across the race swap without treating every near-opaque pixel as solid. Three hand-bounded islands on actual broad metal faces receive one shared opacity correction. Only common byte-identical RGBA already at alpha ≥240, eroded five pixels away from disagreement or a protected feature, is eligible. Feather the mask inward. Both images stay 1312×1199, origin (0,0). Mask luminance is a weight toward opaque, **not** a replacement for the source alpha.
+
+- Closed [Winding Eye](https://github.com/techrote/entsta-maps/commit/04c4cf9ed07b64066b908bcf812d9f7bda33fa26), blob `43615d5541356c575a187d43844f279e18cac827`, original generated RGBA. Open [registered race state](https://github.com/techrote/entsta-maps/commit/b0d809f59249055b1ac330ed4afd78ba34a5aa12), blob `7db9ead4a2d949a55a26f240bf46d9deffe71215`, prior bounded ImageGen donor. Neither source was touched or scaled. No new generation for this mask; run the transform with these files named `closed.png` and `open.png`.
+- Active mask 15,489 pixels; alpha changes 14,694 per state and exactly opaque witnesses increase from 0 to 11,890 within the mask. RGB bytes, the zero-alpha topology, the original A/B difference mask, and all 22,622 guard cells covering six mounts and the brace remain exact. Native upper-plate crop and both thumbnail mattes show no tint change or filled hole.
+- Next trace the remaining chassis faces separately, preserving full antialiased edges. This does not fix the bore centre drift, infer hidden parts, or qualify foil, runtime, collision or motion. Tags: overhead salvage, fixed attachment, material witness, true alpha, paired state.
+
+Git blobs: `opaque_witness.py` `8c23c2cf7c5eb3c0e7c440a95cb55772e6b11c94`; `shared-metal-alpha-mask.png` `55d3e4cb4088f6e96167b0e8bdb06858a97ccbb8`; `qc.json` `31f22365f9e5c7bbebb178b4cbd9b05ba0bf6af9`; `matte-witness.jpg` `dab194442f43a2ce24d6c300fee641b5c1060387`.

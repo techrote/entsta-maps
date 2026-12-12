@@ -1,0 +1,116 @@
+{
+  "size": [
+    1312,
+    1199
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "active_pixels": 15489,
+  "guard_pixels": 22622,
+  "fully_opaque_pixels_before_after": [
+    0,
+    11890
+  ],
+  "changed_pixels": 14694,
+  "unchanged_state_difference_mask": true,
+  "rgb_unchanged": true,
+  "zero_alpha_unchanged": true,
+  "islands": [
+    {
+      "polygon": [
+        [
+          699,
+          108
+        ],
+        [
+          770,
+          108
+        ],
+        [
+          834,
+          139
+        ],
+        [
+          850,
+          171
+        ],
+        [
+          813,
+          178
+        ],
+        [
+          725,
+          148
+        ]
+      ],
+      "eligible": 6174,
+      "full_opaque_weight": 4302
+    },
+    {
+      "polygon": [
+        [
+          1084,
+          396
+        ],
+        [
+          1111,
+          416
+        ],
+        [
+          1134,
+          486
+        ],
+        [
+          1127,
+          520
+        ],
+        [
+          1102,
+          496
+        ],
+        [
+          1085,
+          464
+        ]
+      ],
+      "eligible": 3598,
+      "full_opaque_weight": 2166
+    },
+    {
+      "polygon": [
+        [
+          672,
+          1022
+        ],
+        [
+          714,
+          1034
+        ],
+        [
+          769,
+          1015
+        ],
+        [
+          817,
+          1008
+        ],
+        [
+          815,
+          1040
+        ],
+        [
+          767,
+          1081
+        ],
+        [
+          708,
+          1091
+        ]
+      ],
+      "eligible": 6659,
+      "full_opaque_weight": 4604
+    }
+  ]
+}
