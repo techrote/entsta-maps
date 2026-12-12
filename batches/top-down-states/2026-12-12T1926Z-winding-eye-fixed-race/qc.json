@@ -1,0 +1,92 @@
+{
+  "publish": "fixed-state candidate; legacy base opacity hold",
+  "full_dims": [
+    1312,
+    1199
+  ],
+  "source_bore": {
+    "centroid": [
+      640.383728964793,
+      596.0985342684128
+    ],
+    "box": [
+      300,
+      247,
+      982,
+      947
+    ],
+    "area": 367598
+  },
+  "raw_donor_bore": {
+    "centroid": [
+      641.0072983170786,
+      587.5985847270638
+    ],
+    "box": [
+      294,
+      233,
+      986,
+      948
+    ],
+    "area": 382965
+  },
+  "result_bore": {
+    "centroid": [
+      641.0072983170786,
+      587.5985847270638
+    ],
+    "box": [
+      294,
+      233,
+      986,
+      948
+    ],
+    "area": 382965
+  },
+  "ellipse_centre": [
+    640.383728964793,
+    596.0985342684128
+  ],
+  "donor_full_radius": 388,
+  "hard_original_radius": 410,
+  "brace_guard_cells": 13022,
+  "inside_support": 541058,
+  "rgba_changed": 168615,
+  "visible_changed": 161275,
+  "outside_guard_rgba_changed": 0,
+  "changed_alpha": 76755,
+  "fixed_anchor_rect_changes": [
+    [
+      647,
+      128,
+      0
+    ],
+    [
+      1106,
+      594,
+      0
+    ],
+    [
+      647,
+      1074,
+      0
+    ],
+    [
+      174,
+      593,
+      0
+    ],
+    [
+      1218,
+      125,
+      0
+    ],
+    [
+      178,
+      985,
+      0
+    ]
+  ],
+  "solid_core": 584671,
+  "exact_opaque_in_solid_core": 0
+}
