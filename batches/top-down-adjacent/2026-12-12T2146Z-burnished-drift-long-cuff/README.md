@@ -1,0 +1,22 @@
+# Burnished Drift · long cuff trial
+
+**Alternate, not a seamless mapset.** [Near seam on dark and light](before-after.jpg) · [whole pair](whole-map-preview.jpg) · [registered RGBA overlay](connector-local.png) · [native generator output](connector-generated.png). Compared with the [previous stepped sleeve](https://github.com/techrote/entsta-maps/commit/d68bd804b86194ec9e70d4976a8b2877c095c99c), the lower socket now reads as a horizontal receiver, not a vertical tab. The east pipe still visibly extends left of the new cuff. Keep both as optional overlays until art direction selects a silhouette that hides the lip.
+
+The parents remain byte-for-byte untouched: [west](https://github.com/techrote/entsta-maps/commit/3759a8f41c09e81b2f88c48a282b8f4e8371e151) `a84a13af81417fc5a8f341d33f0df07871227e3b` at (0,0), [east](https://github.com/techrote/entsta-maps/commit/e75482d7f84058bc26a1224142ca089d4e378c2b) `5d7f12b577f3d0837d604e31de72756631714f83` at (1774,0). Native 1774×887 each. The 1374×1145 generator output is unresized and has 86.35% exact zero alpha. Fitting applies only to that separate donor: visible 96×92 at global (1753,339), 320×190 output canvas at (1614,305) on transparent margins. No baked matte.
+
+At alpha ≥64: west anchor occupancy overlap 310, east 915, and zero non-anchor occupancy overlap; all 915 east witnesses are connected to the west through the overlay itself. The full join strip, x=[1750,1798), retains the 99 px completely empty aperture y=[510,609); no overlay above y=338 at that placement. In the first 24 native columns of the east pipe crop, at both alphas ≥64 the new cuff covers **78/509** east pixels, up from **5/509**. The remaining 431 are deliberately not called concealed. These are pixel and alpha witnesses, not navigation scale or physical fit.
+
+[Placement script](fit.py) · [QC](qc.json) · [local cuff witness](cuff-witness.json). Reproducer takes immutable west/east parents as west.png/east.png and the native connector-generated.png. For the local witness, AND both alpha≥64 arrays over crop y=[305,495), east x=[0,24) and overlay x=[160,184); apply to each pinned overlay. Next: shorten the east pipe lip with a separately registered occlusion patch rather than moving either tile. Tags: strict overhead, orbital salvage, offset sleeve, alternate, seam trial.
+
+## Exact ImageGen prompt
+
+Generate a single true-transparent 90-degree exact overhead orthographic science-fiction orbital industrial repair fitting. The input crop shows two stationary structures: the left beam meets our fitting horizontally, and the right horizontal pipe is 73 native pixels below it. Input is strictly socket/scale geometry and palette reference only: the output must not contain any source structures, foil, background, or the input gap scene. Shape: a short narrow gunmetal plug extending straight RIGHT from the high left contact, then a compact down-and-right roughly 45-degree offset rectangular elbow body, then a BROAD dark horizontal barrel sleeve entering the right pipe from its LEFT on the low contact. Only one bent three-part angular silhouette, no extra branch, no vertical fin extending above the low sleeve, no floating holes. Left approach should look like a narrow 16-pixel beam, right exit about 24 pixels wide proportionately. Landscape silhouette approx width 110 native units by height 92, contact-to-contact downward rise 73. Lower cuff must be an uninterrupted horizontal cylinder pointing right, with a dark fork recess on its right face so it appears to sleeve over and hide the fixed pipe lip, not balanced on top of the pipe. Brushed steel patches, muted indigo-gunmetal, two thin warm-brass clamp rings, restrained cyan seam wear, finely worn with a few hard highlights. No vertical perspective, no side view, world top-down 90 degrees, no shadows out of the sprite, no cast floor, no text, no UI, no matte or checkerboard, true zero-alpha negative space. Large blank boundary margins. It must be easy to identify the leftmost top plug and rightmost bottom sleeve in silhouette.
+
+## Output blobs
+- `connector-generated.png`: `563e85fb205ce6e90dbde3ea3c5385d7a9759062`
+- `connector-local.png`: `7fe46314fac97ad3c6793f51b324e3d1ac9424ca`
+- `before-after.jpg`: `a779974721b097187da9015e41f32626b6e4e860`
+- `whole-map-preview.jpg`: `9230dc4adc370f772d2a2adf1eb1ecd7ea9e7f23`
+- `fit.py`: `351519dd593b6a55897659a41ad5b69c318a3eb6`
+- `qc.json`: `3ebb3b02f61b556d67bb1d5b34098a43bf126418`
+- `cuff-witness.json`: `c205e87a29a8299cdbd3baf5763d4d6a490514f4`

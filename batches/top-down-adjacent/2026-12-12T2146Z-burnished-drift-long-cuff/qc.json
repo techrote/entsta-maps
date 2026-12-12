@@ -1,0 +1,85 @@
+{
+  "donor_alpha_zero": 0.8635437920710894,
+  "donor_alpha_fractional": 0.1360811832980556,
+  "donor_bbox_alpha_16_xyxy": [
+    115,
+    318,
+    1255,
+    779
+  ],
+  "overlay_origin_map_xy": [
+    1614,
+    305
+  ],
+  "sprite_offset_in_overlay_xy": [
+    139,
+    34
+  ],
+  "sprite_dimensions": [
+    96,
+    92
+  ],
+  "west_anchor_overlap_a64": 310,
+  "east_anchor_overlap_a64": 915,
+  "non_anchor_overlap_a64": 0,
+  "seam_span_samples_crop_before": [
+    [
+      440,
+      495
+    ],
+    [
+      305,
+      337
+    ],
+    [
+      367,
+      384
+    ],
+    [
+      385,
+      400
+    ]
+  ],
+  "seam_span_samples_crop_after": [
+    [
+      440,
+      495
+    ],
+    [
+      305,
+      337
+    ]
+  ],
+  "source_changes": 0,
+  "pixels_placed_above_y338": 0,
+  "crop_qa_only": true,
+  "east_anchor_connected_to_west_in_overlay_only": 915,
+  "full_strict_before": [
+    [
+      510,
+      609
+    ],
+    [
+      240,
+      337
+    ],
+    [
+      649,
+      725
+    ]
+  ],
+  "full_strict_after": [
+    [
+      510,
+      609
+    ],
+    [
+      240,
+      337
+    ],
+    [
+      649,
+      725
+    ]
+  ]
+}

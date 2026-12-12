@@ -1,0 +1,12 @@
+{
+  "previous-connector-local.png": {
+    "left_24px_east_opaque": 509,
+    "cover_a64": 5,
+    "uncovered_a64": 504
+  },
+  "connector-local.png": {
+    "left_24px_east_opaque": 509,
+    "cover_a64": 78,
+    "uncovered_a64": 431
+  }
+}
