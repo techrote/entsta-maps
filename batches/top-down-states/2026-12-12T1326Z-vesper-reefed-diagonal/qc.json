@@ -1,0 +1,25 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "alpha_zero": 1093884,
+  "alpha_partial": 478462,
+  "alpha_opaque": 1192,
+  "new_alpha_zero_target": 54475,
+  "other_fragments_changed": 546632,
+  "left_y_shoe_anchor_at_1154_38": [
+    0.8058327436447144,
+    [
+      24,
+      0
+    ]
+  ],
+  "right_end_shoe_anchor_at_1725_48": [
+    0.8172277808189392,
+    [
+      13,
+      0
+    ]
+  ]
+}
