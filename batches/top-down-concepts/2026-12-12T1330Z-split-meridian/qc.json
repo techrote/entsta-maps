@@ -1,0 +1,29 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "transparent": 691614,
+  "partial": 881891,
+  "opaque": 33,
+  "zero_component_sizes": [
+    135665,
+    114239,
+    107543,
+    104738,
+    98926,
+    34416,
+    33407
+  ],
+  "crossing_by_halfwidth": {
+    "0": [],
+    "6": [],
+    "12": [],
+    "18": [],
+    "24": []
+  },
+  "near_gate_a": 0,
+  "near_gate_b": 0,
+  "solid_core": 687603,
+  "opaque_core": 7
+}
