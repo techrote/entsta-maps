@@ -1,0 +1,15 @@
+{
+  "camera": "02 Port watch oblique",
+  "old_max_y": -0.6122862100601196,
+  "new_max_y": 0.21999937295913696,
+  "world_delta": [
+    2.319277763366699,
+    4.307229042053223,
+    8.025440216064453
+  ],
+  "unchanged_objects": 107,
+  "render_dimensions": [
+    728,
+    442
+  ]
+}
