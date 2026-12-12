@@ -1,0 +1,29 @@
+{
+  "origin": [
+    895,
+    490
+  ],
+  "size": [
+    417,
+    210
+  ],
+  "canvas": [
+    1312,
+    1199
+  ],
+  "removed_nonzero": 59783,
+  "removed_core": 31,
+  "exact_rest": true,
+  "unchanged_fixed_witnesses": [
+    [
+      106,
+      564
+    ],
+    [
+      213,
+      929
+    ]
+  ],
+  "upper_slot_alpha_median": 252.0,
+  "outside_changed": 0
+}
