@@ -1,0 +1,12 @@
+# Cryostat Choir · guarded rotor sweep
+
+**Draft fixed-camera scenic test, not a runtime animation.** [Twelve representative orientations](rotor-samples.png) · [whole flight plate](flight-review.jpg) · [all 72 measurements](qc.json) · [reproducer](sweep.py).
+
+Expanded the previous [two-pose study](https://github.com/techrote/entsta-maps/commit/de9fbfc44d8f0093dfed3f56d2a2e18eb6f8acbe) into 72 independent 5° steps, including wrap back to zero. Every pose keeps the guarded bore edge and the single 72×74 patch at (208,283); alpha outside the ellipse is zero and the delivered thumbnail's flight band y=[421,507) is exact. The central witness stays at alpha ≥252. Guarding removes 142–185 raw nonzero cells depending on angle; visible tip clearance is bounded by the mask and is not physical clearance. The number of supported pixels is 2,192–2,256; thin tips vary with orientation even though the frame itself stays fixed.
+
+Median adjacent RGB error in the bore is 14.96/255 at 5° versus 31.89/255 at 15°, with the end/start pair counted. Native-scale review shows the rigid housing is stable and the shaft remains centered. Highlights visibly rotate with the baked blade colors, a separate realism defect; smaller steps soften jumps but do not repair illumination. Next compare an angle-independent matte/relight or controlled motion-blur preview before selecting gameplay imagery. No moving collision, GPU or animation performance claim.
+
+- [Native Cryostat parent](https://github.com/techrote/entsta-maps/commit/8711235747f707b732a63a14e8ec2d7d1af70c22), 1774×887, blob `a20e5be73a623d1452bb87ffc38cba168402c6c7` as `parent.png`.
+- [Pinned rotor fit](https://github.com/techrote/entsta-maps/commit/c96c1e6fe91baea52a8344fd12953c403c46d1c6), blob `0173b6db8c5a388cbafe2fb9afa80d4c59847b85` as `rotor.png`.
+- [Bearing seat backing](https://github.com/techrote/entsta-maps/commit/8b7353537a2c99426b67bb515b608fe0bad1516c), blob `044b58ef67796a279a7721524729f0a5d83a34a6` as `off.png`. Transform is original bicubic from the single donor at each angle, not cumulative rotation, then the fitted alpha guard. No new donor and no source bytes changed.
+- Tags: side-on flight, scenic rotor, static layer fixtures, fixed clipping, baked highlights. Blobs: `sweep.py` `08afb262638fa807d906730a955d804d8d9d5b39`; `rotor-samples.png` `c41cdcc663213300c75d8d789733f357bc27adee`; `flight-review.jpg` `c24e410ce1a321dd0fe7c8babb466cf1ee1a1d3d`; `qc.json` `2d3aae27d3075d38eca4c0aeb7658234182eb877`.
