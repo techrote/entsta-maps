@@ -1,0 +1,32 @@
+{
+  "-18": {
+    "foil_samples": 17142,
+    "alpha_delta": 11021,
+    "fixed_mean_delta": 0.0014690538792203997,
+    "foil_mean_delta": 0.8682184109205461,
+    "peak95_before": 239.0,
+    "peak95_after": 240.0,
+    "near_white_before": 107,
+    "near_white_after": 107
+  },
+  "0": {
+    "foil_samples": 17499,
+    "alpha_delta": 10720,
+    "fixed_mean_delta": 0.0025308270341382923,
+    "foil_mean_delta": 0.8208659542450045,
+    "peak95_before": 241.0,
+    "peak95_after": 242.0,
+    "near_white_before": 245,
+    "near_white_after": 242
+  },
+  "18": {
+    "foil_samples": 17556,
+    "alpha_delta": 10259,
+    "fixed_mean_delta": 0.0044080890706657576,
+    "foil_mean_delta": 0.8129794182425761,
+    "peak95_before": 241.0,
+    "peak95_after": 242.0,
+    "near_white_before": 73,
+    "near_white_after": 72
+  }
+}
