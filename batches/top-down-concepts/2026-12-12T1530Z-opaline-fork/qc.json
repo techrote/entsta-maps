@@ -1,0 +1,30 @@
+{
+  "size": [
+    1672,
+    941
+  ],
+  "zero": 1134089,
+  "partial": 439035,
+  "opaque": 228,
+  "center_component": 1,
+  "center_west_east": true,
+  "alpha_bounds": [
+    0,
+    0,
+    1672,
+    941
+  ],
+  "midpoint_corridor_clear_radius_test_px": 31,
+  "pins_xy": [
+    [
+      48,
+      96
+    ],
+    [
+      1620,
+      827
+    ]
+  ],
+  "connectivity": 4,
+  "central_bore_alpha": 0
+}
