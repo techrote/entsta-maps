@@ -1,0 +1,13 @@
+# The Spindle Suture
+
+![Isolated nadir salvage concept](the-spindle-suture.png)
+
+**Status: visual study / alpha HOLD.** Two-ended orbital repair splice with a porcelain spool hub, torn opalescent foil and a bare cable bay. This is a strict overhead overlay candidate, not a change of game camera or approved production module. Latest silent comparison used other published top-down modules as inspiration only; no image entered this generation.
+
+Native ImageGen straight RGBA, 2172 × 724, untouched PNG Git blob `ae7041bf23544c72d0aa499185e9c39c1b9c7f90`. Coordinates use the native full canvas, origin upper left. Meaningful alpha ≥8 bounds [59,83,2111,642); any nonzero extends to [0,0,2152,724). Approximate pivot (1050,385); sockets visually around (85,400) and (2080,406), not measured against another module. No bake or crop applied.
+
+Reviewed thumbnail over light and dark mattes and native representative crop over dark. Measured alpha: 1,106,868 zero, 571 fully opaque, 465,089 fractional. Empty spans at (400,385) and (1590,335) are zero; foil (1510,175) is 249 and nominal solid hub (1050,375) is 252. The good silhouette/holes and iridescent tear are worth retaining as concept; neither opacity semantics nor clean outer clearance are production-qualified. Next: separately classify solid/foil coverage, remove weak outer residue, and test exact socket/rotation against a matched companion.
+
+## Exact ImageGen prompt (transparency enabled)
+
+Generate one original isolated transparent PNG foreground asset for Entropy Station, THE SPINDLE SUTURE: a delicate long orbital repair boom with a central flat porcelain spool enclosure and twin diverging skeletal rails at each end. STRICT vertical 90° nadir orthographic plan, no side faces, no vanishing points. Wide landscape with object occupying 82 percent width, entirely inside wide clear margin. Instead of a large solid sail, only a torn crescent of nearly transparent pearl ultraviolet foil laced to one outer rail, and crystal-fine half broken braided tension cords in the opposite bay. Rust dark titanium, warm pale ceramic collars and subtle teal patina; tiny reflective bolt points and tiny delicate fasteners. Make a strong asymmetric outline, both axial ends readable as mating sockets, no extra disconnected debris. Genuine native RGBA transparent background and zero alpha in every empty span and the large open gaps between beams. Partial alpha only in sail foil or antialiasing. No black or white backdrop, checkerboard, drop shadow, cast shadow beyond asset, stars, letters, UI, diagram frames. Antique orbital salvage, thin gauzy magical sheen on the remnant rather than luminous fog. Readable at thumbnail and sharply detailed at zoom. Do not include or copy any other scene.
