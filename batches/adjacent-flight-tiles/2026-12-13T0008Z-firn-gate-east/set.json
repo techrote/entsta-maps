@@ -1,0 +1,42 @@
+{
+  "set": "firn-gate",
+  "tiles": [
+    {
+      "xy": [
+        0,
+        0
+      ],
+      "commit": "a6be5c6b723696b6dc7f159fb6d6d3d11fb69701",
+      "path": "batches/ongoing-concepts/2026-12-13T0000Z-firn-gate/firn-gate.png",
+      "blob": "08326d4b2a9a954e2f118ffb6e7fb0cdfd6b34f3"
+    },
+    {
+      "xy": [
+        1,
+        0
+      ],
+      "path": "firn-gate-east.png",
+      "blob": "e3a11ac91c0a96d9ae1edd6a6fcdc73c7b081028"
+    }
+  ],
+  "adjacency": "parent east to candidate west",
+  "native_size": [
+    1774,
+    887
+  ],
+  "origin_transform_px": [
+    1774,
+    0
+  ],
+  "reference_parent_crop_xyxy_half_open": [
+    1574,
+    0,
+    1774,
+    887
+  ],
+  "open_visual_y_half_open": [
+    420,
+    600
+  ],
+  "status": "concept connection; held for seam repair"
+}
