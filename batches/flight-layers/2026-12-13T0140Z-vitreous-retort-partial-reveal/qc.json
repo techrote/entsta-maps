@@ -1,0 +1,43 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "bounds": [
+    795,
+    137,
+    1066,
+    389
+  ],
+  "pixel_changes": 51914,
+  "transparent_outside": 1520060,
+  "opaque_contact": 1553,
+  "fractional": 51925,
+  "min_active_alpha": 136,
+  "outside_delta": 0,
+  "flight_band_delta": 0,
+  "closed_replay_delta": 0,
+  "rgb_layer_delta": 0,
+  "centre": {
+    "xy": [
+      932,
+      270
+    ],
+    "original": [
+      63,
+      55,
+      35
+    ],
+    "backing": [
+      35,
+      31,
+      23
+    ],
+    "partial": [
+      49,
+      43,
+      29
+    ],
+    "alpha": 136
+  }
+}
