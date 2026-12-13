@@ -1,0 +1,36 @@
+{
+  "approach": {
+    "native": [
+      768,
+      432
+    ],
+    "visible_pixels": 213,
+    "bounds": [
+      650,
+      146,
+      680,
+      161
+    ],
+    "clearance_px": 65.11528238439882,
+    "meaningful_overlap": 0,
+    "any_alpha_overlap": 0,
+    "rgba_changes_outside_overlay": 0
+  },
+  "reverse": {
+    "native": [
+      768,
+      432
+    ],
+    "visible_pixels": 110,
+    "bounds": [
+      136,
+      93,
+      159,
+      104
+    ],
+    "clearance_px": 102.0,
+    "meaningful_overlap": 0,
+    "any_alpha_overlap": 0,
+    "rgba_changes_outside_overlay": 0
+  }
+}
