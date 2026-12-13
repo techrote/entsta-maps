@@ -1,0 +1,15 @@
+{
+  "full_size": [
+    1774,
+    887
+  ],
+  "patch_bbox": [
+    1620,
+    317,
+    1723,
+    354
+  ],
+  "changed": 2839,
+  "outside": 0,
+  "touching_flight_band": 0
+}
