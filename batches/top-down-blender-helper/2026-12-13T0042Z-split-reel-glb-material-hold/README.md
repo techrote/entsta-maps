@@ -1,0 +1,7 @@
+# Split-Reel · GLB transfer witness / materials HOLD
+
+[Exact artist donor](https://github.com/techrote/entsta-maps/commit/852f852ba0590e5cbe5677704d5335a5fbf88727), Blend blob `0c4f7bd264931e513acd264435b96c77f288a9b3`. Export a geometry/material test on a local copy, import into the scene, hide the original drawable objects and re-render with exact fixed native camera, same lamps, Cycles seed and 810×405 dimensions. [Original top, GLB return bottom](comparison.jpg) · [script](test.py) · [geometry and shader export evidence](test.json) · [pixel metrics](raster.json).
+
+All 324 drawable components returned as meshes; all three anchor translations including the non-socket damage marker agreed exactly in Blender coordinates (+X fork, +Z up). Actual roundtrip artifact 966,288 bytes. Export does **not** carry the source foil’s eight-node shader graph: only Principled and Output return. Its colour and the textured rigid colours largely wash out. Of 48,553 pixels shared as foreground at alpha >20, mean RGB disagreement 58.01/255; 14,722 alpha values changed and 91 pixels changed exact-clear membership. Shape still reads, but do not publish this default GLB as a selected rendering asset.
+
+Next try explicit authored fallback PBR base colors on rigid parts, then one foil colour/opacity texture plus an angle-tint material in the eventual engine. Keep the editable Blender shader as visual source. No engine, physics or photometric claim; negative export binary deliberately not archived.

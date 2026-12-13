@@ -1,0 +1,53 @@
+{
+  "anchors_source": {
+    "MATE_INBOUND": [
+      -3.059999942779541,
+      0.029999999329447746,
+      0.0
+    ],
+    "MATE_CENTRAL": [
+      0.0,
+      0.009999999776482582,
+      0.0
+    ],
+    "DAMAGE_FORK_NOT_A_SOCKET": [
+      4.389999866485596,
+      0.019999999552965164,
+      0.0
+    ]
+  },
+  "anchors_return": {
+    "MATE_INBOUND": [
+      -3.059999942779541,
+      0.029999999329447746,
+      0.0
+    ],
+    "MATE_CENTRAL": [
+      0.0,
+      0.009999999776482582,
+      0.0
+    ],
+    "DAMAGE_FORK_NOT_A_SOCKET": [
+      4.389999866485596,
+      0.019999999552965164,
+      0.0
+    ]
+  },
+  "max_anchor_drift": 0.0,
+  "renderable_src": 324,
+  "renderable_return": 324,
+  "source_foil_nodes": [
+    "ShaderNodeBsdfPrincipled",
+    "ShaderNodeOutputMaterial",
+    "ShaderNodeTexNoise",
+    "ShaderNodeBump",
+    "ShaderNodeLayerWeight",
+    "ShaderNodeValToRGB",
+    "ShaderNodeTexNoise",
+    "ShaderNodeMixRGB"
+  ],
+  "return_foil_nodes": [
+    "ShaderNodeBsdfPrincipled",
+    "ShaderNodeOutputMaterial"
+  ]
+}
