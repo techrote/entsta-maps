@@ -1,0 +1,26 @@
+{
+  "rest": {
+    "changed": 2014,
+    "changed_in_flight_band": 0,
+    "changed_in_opaque_rest": 0,
+    "warm_lamp_unchanged": false
+  },
+  "lift": {
+    "changed": 3135,
+    "changed_in_flight_band": 0,
+    "changed_in_opaque_rest": 748,
+    "warm_lamp_unchanged": false
+  },
+  "no_backing": {
+    "changed": 1236,
+    "changed_in_flight_band": 0,
+    "changed_in_opaque_rest": 261,
+    "warm_lamp_unchanged": true
+  },
+  "old_footprint_outside_new": {
+    "count": 607,
+    "cleans_exact_to_backing": 607,
+    "wrong_control_repeats_source": 607
+  },
+  "five_repeat_passes": true
+}
