@@ -1,0 +1,89 @@
+{
+  "top_radiator": {
+    "y": [
+      8,
+      235
+    ],
+    "repetition_RGB_MAE": 44.3177,
+    "direct_seam_RGB_MAE": 50.185,
+    "aligned_exact_pixel_fraction": 0.00674,
+    "aligned_pixels_within_3_fraction": 0.095154,
+    "reference_pixels_over30": 33353,
+    "aligned_horizontal_gradient_r": 0.00653
+  },
+  "flange": {
+    "y": [
+      238,
+      296
+    ],
+    "repetition_RGB_MAE": 30.5498,
+    "direct_seam_RGB_MAE": 55.0977,
+    "aligned_exact_pixel_fraction": 0.000862,
+    "aligned_pixels_within_3_fraction": 0.058621,
+    "reference_pixels_over30": 9226,
+    "aligned_horizontal_gradient_r": -0.02743
+  },
+  "frontal_berth": {
+    "y": [
+      302,
+      377
+    ],
+    "repetition_RGB_MAE": 18.8863,
+    "direct_seam_RGB_MAE": 33.2711,
+    "aligned_exact_pixel_fraction": 0.016933,
+    "aligned_pixels_within_3_fraction": 0.126667,
+    "reference_pixels_over30": 7635,
+    "aligned_horizontal_gradient_r": -0.02522
+  },
+  "open_route": {
+    "y": [
+      420,
+      600
+    ],
+    "repetition_RGB_MAE": 0.2122,
+    "direct_seam_RGB_MAE": 0.2759,
+    "aligned_exact_pixel_fraction": 0.683,
+    "aligned_pixels_within_3_fraction": 1.0,
+    "reference_pixels_over30": 0,
+    "aligned_horizontal_gradient_r": -0.02199
+  },
+  "lower_block": {
+    "y": [
+      607,
+      810
+    ],
+    "repetition_RGB_MAE": 21.3565,
+    "direct_seam_RGB_MAE": 18.1658,
+    "aligned_exact_pixel_fraction": 0.13,
+    "aligned_pixels_within_3_fraction": 0.224606,
+    "reference_pixels_over30": 20995,
+    "aligned_horizontal_gradient_r": -0.01441
+  },
+  "source_registration_px": [
+    1774,
+    0
+  ],
+  "same_coordinate_compare_width": 200,
+  "aperture_max_RGB": [
+    1,
+    2
+  ],
+  "independent_touch_column_y_shift_search": {
+    "top_radiator": {
+      "best_candidate_row_minus_parent_row": 20,
+      "best_direct_seam_RGB_MAE": 44.4376
+    },
+    "flange": {
+      "best_candidate_row_minus_parent_row": 19,
+      "best_direct_seam_RGB_MAE": 29.8851
+    },
+    "frontal_berth": {
+      "best_candidate_row_minus_parent_row": -16,
+      "best_direct_seam_RGB_MAE": 23.8489
+    },
+    "lower_block": {
+      "best_candidate_row_minus_parent_row": 41,
+      "best_direct_seam_RGB_MAE": 13.8358
+    }
+  }
+}
