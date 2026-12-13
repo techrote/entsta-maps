@@ -1,0 +1,26 @@
+{
+  "upper": {
+    "fractional_pixels": 24271,
+    "fractional_mae": 2.551467457734196,
+    "pixels_with_max_rgb_delta_above_8": 1182,
+    "clear_set_changed": 0,
+    "alpha_values_changed": 19399,
+    "alpha_max": 14
+  },
+  "under": {
+    "fractional_pixels": 24080,
+    "fractional_mae": 1.9284745293466223,
+    "pixels_with_max_rgb_delta_above_8": 392,
+    "clear_set_changed": 0,
+    "alpha_values_changed": 19629,
+    "alpha_max": 12
+  },
+  "nadir": {
+    "fractional_pixels": 44015,
+    "fractional_mae": 0.053436328524366694,
+    "pixels_with_max_rgb_delta_above_8": 26,
+    "clear_set_changed": 0,
+    "alpha_values_changed": 42,
+    "alpha_max": 6
+  }
+}
