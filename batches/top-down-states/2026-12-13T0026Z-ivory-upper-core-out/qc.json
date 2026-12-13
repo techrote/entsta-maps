@@ -1,0 +1,13 @@
+{
+  "roi": [
+    279,
+    282,
+    469,
+    427
+  ],
+  "changed_rgba": 27550,
+  "outside": 0,
+  "before_clear_inside": 0,
+  "after_clear_inside": 14660,
+  "raw_outside_alpha_diff": 152878
+}
