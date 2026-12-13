@@ -1,0 +1,33 @@
+{
+  "nadir_px": {
+    "MATE_INBOUND": [
+      111.0,
+      364.5
+    ],
+    "MATE_CENTRAL": [
+      570.0,
+      367.5
+    ],
+    "DAMAGE_FORK_NOT_A_SOCKET": [
+      1228.5,
+      366.0
+    ]
+  },
+  "mesh": {
+    "Sheared fork | closed hollow tube wall -1": {
+      "before": 128,
+      "after": 832,
+      "faces": 832,
+      "all_edges_manifold": true,
+      "original_end_rings_preserved": true
+    },
+    "Sheared fork | closed hollow tube wall 1": {
+      "before": 128,
+      "after": 832,
+      "faces": 832,
+      "all_edges_manifold": true,
+      "original_end_rings_preserved": true
+    }
+  },
+  "objects": 332
+}
