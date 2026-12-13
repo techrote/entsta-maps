@@ -1,0 +1,11 @@
+# Rose-Lace: native seam socket-gap study
+
+**Disposition: detached adjacency only.** Pairwise inspection, not another generated tile and not a mechanical join. Sources are the exact 1774×887 RGBA [east/parent](https://github.com/techrote/entsta-maps/blob/00b2a0249783c47676cac8fc651418fc51da4958/batches/top-down-concepts/2026-12-13T0030Z-rose-lace-traverse/rose-lace-traverse.png) blob `9841b805932e00c4c676cf97b08b362c636a27ab` at world (0,0), and [west/catcher](https://github.com/techrote/entsta-maps/blob/68b9f9e2414febfc3d0eb003c10b6223ed860779/batches/top-down-adjacent/2026-12-13T0046Z-rose-lace-west-catcher/candidate.png) blob `86c571139bfe0ddb44d82e705a28f2eca777182b` at (−1774,0). Native upper-left origins; no crop, scale or transform applied to either source file. JPEG crops are matte-only review aids. The join is x=200 in each.
+
+[Upper light](upper-light.jpg) · [upper dark](upper-dark.jpg) · [lower light](lower-light.jpg) · [lower dark](lower-dark.jpg) · [exact witnesses](fit.json) · [reproducer](witness.py)
+
+- In the upper two socket regions, nearest above-threshold pixel-center gaps are **21.93 px** (west 1758,83; east local 4,74) and **20.62 px** (west 1758,105; east local 3,113), at alpha ≥32 in their designated row bands. They meet opposite sides of a single fork shape visually, not two proven mechanical alignments.
+- At the lower branch the nearest distance in its row band is **187.52 px** (west 1616,781; east local 29,795); leave that detached even if a future upper-only connector is desired. These are minimum mask distances, not hole centers, mating measurements or geometric travel clearance.
+- At thresholds 8, 32, 128 and 220 the west has no occupied pixel in its outer 12 columns. Threshold 1 shows tiny residue. The common exactly clear interval **y=[528,729)** persists across both full 32-column border strips (201 vertical pixels at a 64-column seam test). This is stricter than the earlier 12-column witness, not a contradiction. Clear on this local band is not a continuous mapped flight route or collision test.
+
+Tags: exact-alpha witness, nadir, torn sail, detached fork, preflight. **Next:** only if the scene requires a continuous upper link, try a separate, off-by-default short coupling overlay against both upper witnesses; preserve both source PNGs and the lower gap.
