@@ -1,0 +1,14 @@
+{
+  "underside": {
+    "RGB_MAE_shared_foreground": 7.680762713442452,
+    "RGB_p95": 31.0,
+    "changed_exact_clear_membership": 737,
+    "shared_pixels": 35802
+  },
+  "grazing": {
+    "RGB_MAE_shared_foreground": 8.503478386659829,
+    "RGB_p95": 34.0,
+    "changed_exact_clear_membership": 296,
+    "shared_pixels": 25347
+  }
+}
