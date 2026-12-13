@@ -1,0 +1,7 @@
+# Lacquered Counterweight · middle loading shelf
+
+Registered 1774 × 887 RGBA at native origin (0,0). Extracts only the lower centre shelf from [the published plate](https://github.com/techrote/entsta-maps/blob/e0edf324409f31b5a5461e1f83a53a1451a849ab/batches/ongoing-concepts/2026-12-13T0200Z-lacquered-counterweight/the-lacquered-counterweight.png) (source Git blob `ee9a1a2b4aea94d7cae9646ea3fe3cccbe95ef35`). No change to the source, scale skiff, overhead structure or far layer.
+
+[RGBA](central-loading-shelf.rgba.png) · blob `104c00126fc9ddca1c9b4160d67151b7fe77e8ed` · [dark/light preview](matte-witness.jpg) · blob `f6f86b4a1d48323915bc6c9d2c39c5becab66f1b` · [measurements](qc.json) · [reproducer](split.py). Run in a scratch directory with the pinned plate as source.png, Pillow, NumPy and SciPy. Work box (495,690)–(1255,840) is half-open; visible alpha bounds (513,708)–(1237,807). Separation interpolates the local vacuum from flanking strips, retains the connected shelf, and unmixes only edge RGB. All 24,831 opaque pixels match the original exactly. Three clear rail/undershelf probes retain true alpha zero; 13,856 edge pixels have partial alpha. Full-frame thumbnail and representative dark/light mattes were visually checked.
+
+The light matte exposes some dark sharp fragments under the rail; keep this candidate over the original dark backdrop or refine that edge further before swapping across high-contrast backgrounds. This is a registered graphic, not collision, a clean replacement backing, inferred depth or runtime evidence.

@@ -1,0 +1,36 @@
+{
+  "size": [
+    1774,
+    887
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "bounded_work": [
+    495,
+    690,
+    1255,
+    840
+  ],
+  "nonzero_bounds": [
+    513,
+    708,
+    1237,
+    807
+  ],
+  "opaque_pixels": 24831,
+  "exact_opaque_RGB": 24831,
+  "fractional_pixels": 13856,
+  "alpha_zero_in_crop": 75313,
+  "replay_mae_nonzero": 0.205,
+  "rail_clear_probes": {
+    "(609, 716)": 255,
+    "(751, 716)": 0,
+    "(834, 716)": 32,
+    "(984, 716)": 0,
+    "(1114, 710)": 159,
+    "(1200, 751)": 0
+  },
+  "output_changed_outside_area": 0
+}
