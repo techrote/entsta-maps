@@ -1,0 +1,43 @@
+{
+  "angles_elevation_deg_approx_scene_xy": {
+    "15": {
+      "fractional_pixels": 8462,
+      "RGB_mean_abs": 3.764,
+      "RGB_95": 10.0,
+      "alpha_max": 14,
+      "exact_clear_membership_flips": 0
+    },
+    "33": {
+      "fractional_pixels": 17691,
+      "RGB_mean_abs": 2.497,
+      "RGB_95": 8.0,
+      "alpha_max": 12,
+      "exact_clear_membership_flips": 0
+    },
+    "55": {
+      "fractional_pixels": 26125,
+      "RGB_mean_abs": 0.284,
+      "RGB_95": 2.0,
+      "alpha_max": 12,
+      "exact_clear_membership_flips": 0
+    },
+    "75": {
+      "fractional_pixels": 30574,
+      "RGB_mean_abs": 0.058,
+      "RGB_95": 0.0,
+      "alpha_max": 9,
+      "exact_clear_membership_flips": 0
+    }
+  },
+  "gains": [
+    0,
+    0.36
+  ],
+  "engine": "Cycles CPU",
+  "resolution": [
+    440,
+    300
+  ],
+  "samples": 24,
+  "seed": 17
+}
