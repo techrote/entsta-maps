@@ -1,0 +1,28 @@
+{
+  "approach": {
+    "added_pixels": 213,
+    "box": [
+      650,
+      146,
+      680,
+      161
+    ],
+    "clearance_px": 65.11528238439882,
+    "original_alpha_differences": 0,
+    "original_rgba_differences": 442,
+    "outside_total": 442
+  },
+  "reverse": {
+    "added_pixels": 110,
+    "box": [
+      136,
+      93,
+      159,
+      104
+    ],
+    "clearance_px": 102.0,
+    "original_alpha_differences": 0,
+    "original_rgba_differences": 734,
+    "outside_total": 734
+  }
+}
