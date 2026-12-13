@@ -1,0 +1,150 @@
+{
+  "source_anchors": {
+    "MATE_INBOUND": [
+      -3.059999942779541,
+      0.029999999329447746,
+      0.0
+    ],
+    "MATE_CENTRAL": [
+      0.0,
+      0.009999999776482582,
+      0.0
+    ],
+    "DAMAGE_FORK_NOT_A_SOCKET": [
+      4.389999866485596,
+      0.019999999552965164,
+      0.0
+    ]
+  },
+  "fallback_materials": {
+    "Braided dark tensile core": {
+      "base_color_linear": [
+        0.041999999433755875,
+        0.04600000008940697,
+        0.05299999937415123,
+        1.0
+      ],
+      "Metallic": 0.33000001311302185,
+      "Roughness": 0.550000011920929,
+      "Alpha": 1.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0,
+      "Coat Weight": 0.0,
+      "Specular IOR Level": 0.5
+    },
+    "Ceramic-steel | pale blasted facing": {
+      "base_color_linear": [
+        0.3832678198814392,
+        0.37528303265571594,
+        0.3353593349456787,
+        1.0
+      ],
+      "Metallic": 0.550000011920929,
+      "Roughness": 0.4000000059604645,
+      "Alpha": 1.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0,
+      "Coat Weight": 0.0,
+      "Specular IOR Level": 0.5
+    },
+    "Graphite | oxide pitting": {
+      "base_color_linear": [
+        0.06547491252422333,
+        0.07825050503015518,
+        0.08383983373641968,
+        1.0
+      ],
+      "Metallic": 0.7200000286102295,
+      "Roughness": 0.49000000953674316,
+      "Alpha": 1.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0,
+      "Coat Weight": 0.0,
+      "Specular IOR Level": 0.5
+    },
+    "Honey bronze | load collars": {
+      "base_color_linear": [
+        0.3912525475025177,
+        0.17566439509391785,
+        0.05269932001829147,
+        1.0
+      ],
+      "Metallic": 0.7799999713897705,
+      "Roughness": 0.36000001430511475,
+      "Alpha": 1.0,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0,
+      "Coat Weight": 0.0,
+      "Specular IOR Level": 0.5
+    },
+    "Opaline foil | translucent holographic film": {
+      "base_color_linear": [
+        0.36,
+        0.28,
+        0.38,
+        1
+      ],
+      "Metallic": 0.3499999940395355,
+      "Roughness": 0.3799999952316284,
+      "Alpha": 0.6700000166893005,
+      "IOR": 1.5,
+      "Transmission Weight": 0.0,
+      "Coat Weight": 0.25,
+      "Specular IOR Level": 0.5
+    }
+  },
+  "returns": {
+    "default": {
+      "count": 324,
+      "max_anchor_drift": 0.0,
+      "bytes": 966288,
+      "anchors": {
+        "MATE_INBOUND": [
+          -3.059999942779541,
+          0.029999999329447746,
+          0.0
+        ],
+        "MATE_CENTRAL": [
+          0.0,
+          0.009999999776482582,
+          0.0
+        ],
+        "DAMAGE_FORK_NOT_A_SOCKET": [
+          4.389999866485596,
+          0.019999999552965164,
+          0.0
+        ]
+      },
+      "foil_nodes": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ]
+    },
+    "fallback": {
+      "count": 324,
+      "max_anchor_drift": 0.0,
+      "bytes": 966584,
+      "anchors": {
+        "MATE_INBOUND": [
+          -3.059999942779541,
+          0.029999999329447746,
+          0.0
+        ],
+        "MATE_CENTRAL": [
+          0.0,
+          0.009999999776482582,
+          0.0
+        ],
+        "DAMAGE_FORK_NOT_A_SOCKET": [
+          4.389999866485596,
+          0.019999999552965164,
+          0.0
+        ]
+      },
+      "foil_nodes": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ]
+    }
+  }
+}

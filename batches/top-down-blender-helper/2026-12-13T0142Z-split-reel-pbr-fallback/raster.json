@@ -1,0 +1,16 @@
+{
+  "default": {
+    "shared_foreground": 48553,
+    "RGB_MAE": 58.011533787819495,
+    "RGB_P95": 131.0,
+    "changed_alpha": 14722,
+    "clear_membership": 91
+  },
+  "fallback": {
+    "shared_foreground": 48562,
+    "RGB_MAE": 8.331322158615103,
+    "RGB_P95": 27.0,
+    "changed_alpha": 14722,
+    "clear_membership": 81
+  }
+}
