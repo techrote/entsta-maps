@@ -1,0 +1,7 @@
+# Crosswind approach · where a drift-stage marker can fit
+
+[Pinned editable scene and both rendered cameras](https://github.com/techrote/entsta-maps/commit/f186715253c7e798c20d907b78b2b92361745035), Blend blob `81c2847baeac45ce46a2dc15dca9bbfa3a1e8252`, native 768×432 witnesses. [Matched view placement sheet](placement.jpg) · [World positions and projected boxes](placement.json).
+
+Projected hypothetical 0.64 m boxes onto both cameras using the actual Blender perspective transform. Screened projected box pixels against existing alpha ≥16 on the exact two native renders. 54 sample placements exceed 18 px clear margin in both views. Three separated alternatives are shown, **not** a set to add together. I’d choose #2 at (3,−5,2): it extends the existing drift markers toward the upper-right in the approach, but remains left of the sail in reverse (minimum gaps 53 and 88 px). Use a small dark partial radiator vane with one edge highlight so it cues depth without competing with the torn foil. #1 is safe but nearer the right frame edge; #3 competes with the sail’s outer edge in reverse. The boxes do not imply collision, phase motion, material optical equivalence or world-scale calibration.
+
+[Blender camera reprojection](survey.py) · [PNG alpha and ranking](choose.py). File inputs `scene.blend`, `approach.png` and `reverse.png` come from the pinned package. No change to actual cameras, foil, asset, lights or source renders. 
